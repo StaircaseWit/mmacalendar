@@ -40,7 +40,7 @@
       "age": 30,
       "record": "9-6-0",
       "style": "Striker",
-      "checkedAt": "2026-10-30T13:00:53.522Z"
+      "checkedAt": "2026-11-30T19:21:12.228Z"
     },
     "https://www.onefc.com/athletes/hyu/": {
       "country": "Japan",
@@ -88,8 +88,8 @@
       "country": "Japan",
       "age": 20,
       "record": "5-1-0",
-      "style": null,
-      "checkedAt": "2026-09-13T12:47:10.519Z"
+      "style": "Striker",
+      "checkedAt": "2026-11-30T19:21:12.228Z"
     },
     "https://www.onefc.com/athletes/zhao-zhengdong/": {
       "country": "China",
@@ -320,7 +320,7 @@
       "age": 26,
       "record": "4-3-0",
       "style": "Striker",
-      "checkedAt": "2026-10-30T13:00:53.522Z"
+      "checkedAt": "2026-11-30T19:21:12.228Z"
     },
     "https://www.onefc.com/athletes/ryohei-kurosawa/": {
       "country": "Japan",
@@ -348,7 +348,7 @@
       "age": 24,
       "record": "3-2-0",
       "style": "Striker",
-      "checkedAt": "2026-10-30T13:00:53.522Z"
+      "checkedAt": "2026-11-30T19:21:12.228Z"
     },
     "https://www.onefc.com/athletes/hector-almonacid/": {
       "country": "Argentina",
@@ -962,9 +962,9 @@
     "https://www.onefc.com/athletes/petsuphan-lookmuangpet/": {
       "country": "Thailand",
       "age": 25,
-      "record": "2-0-0",
+      "record": "2-1-0",
       "style": null,
-      "checkedAt": "2026-09-16T11:41:28.093Z"
+      "checkedAt": "2026-11-30T19:21:12.228Z"
     },
     "https://www.onefc.com/athletes/mahar-thway/": {
       "country": "Myanmar [Burma]",
@@ -1200,9 +1200,9 @@
     "https://www.onefc.com/athletes/nuapayak-jitmuangnon/": {
       "country": "Thailand",
       "age": 16,
-      "record": "0-1-0",
+      "record": "1-1-0",
       "style": null,
-      "checkedAt": "2026-09-21T12:54:10.490Z"
+      "checkedAt": "2026-11-30T19:21:12.228Z"
     },
     "https://www.onefc.com/athletes/suajan-sor-isarachot/": {
       "country": "Thailand",
@@ -1228,9 +1228,9 @@
     "https://www.onefc.com/athletes/ma-zhenzhao/": {
       "country": "China",
       "age": null,
-      "record": null,
+      "record": "1-0-0",
       "style": null,
-      "checkedAt": "2026-09-21T12:54:10.490Z"
+      "checkedAt": "2026-11-30T19:21:12.228Z"
     },
     "https://www.onefc.com/athletes/samransing-sitchalongsak/": {
       "country": "Thailand",
@@ -1263,9 +1263,9 @@
     "https://www.onefc.com/athletes/yuya-shibata/": {
       "country": "Japan",
       "age": 32,
-      "record": "1-0-0",
+      "record": "2-0-0",
       "style": null,
-      "checkedAt": "2026-09-21T12:54:10.490Z"
+      "checkedAt": "2026-11-30T19:21:12.228Z"
     },
     "https://www.onefc.com/athletes/duangbuppha-o-sansuk/": {
       "country": "Norway / Thailand",
@@ -2336,7 +2336,7 @@
       "age": 31,
       "record": "2-2-0",
       "style": "Striker",
-      "checkedAt": "2026-10-30T13:00:53.522Z"
+      "checkedAt": "2026-11-30T19:21:12.228Z"
     },
     "https://www.onefc.com/athletes/maurice-abevi/": {
       "country": "Switzerland",
@@ -2960,6 +2960,111 @@
       "record": "1-0-0",
       "style": null,
       "checkedAt": "2026-11-27T16:44:11.269Z"
+    },
+    "https://www.onefc.com/athletes/nongbeer-sor-sakkasem/": {
+      "country": "Thailand",
+      "age": 26,
+      "record": null,
+      "style": null,
+      "checkedAt": "2026-11-30T19:21:12.228Z"
+    },
+    "https://www.onefc.com/athletes/turar-duisekhan/": {
+      "country": "Kazakhstan",
+      "age": null,
+      "record": null,
+      "style": null,
+      "checkedAt": "2026-11-30T19:21:12.228Z"
+    },
+    "https://www.onefc.com/athletes/oliver-axelsson/": {
+      "country": "Sweden",
+      "age": 30,
+      "record": "2-0-0",
+      "style": null,
+      "checkedAt": "2026-11-30T19:21:12.228Z"
+    },
+    "https://www.onefc.com/athletes/eduard-khubezhov/": {
+      "country": "Russia",
+      "age": 28,
+      "record": null,
+      "style": null,
+      "checkedAt": "2026-11-30T19:21:12.228Z"
+    },
+    "https://www.onefc.com/athletes/kumanthong-jitmuangnon/": {
+      "country": "Thailand",
+      "age": null,
+      "record": null,
+      "style": null,
+      "checkedAt": "2026-11-30T19:21:12.228Z"
+    },
+    "https://www.onefc.com/athletes/berkbarn-lookmuangpet/": {
+      "country": "Thailand",
+      "age": null,
+      "record": null,
+      "style": null,
+      "checkedAt": "2026-11-30T19:21:12.228Z"
+    },
+    "https://www.onefc.com/athletes/oscar-marquez/": {
+      "country": "Spain",
+      "age": null,
+      "record": null,
+      "style": null,
+      "checkedAt": "2026-11-30T19:21:12.228Z"
+    },
+    "https://www.onefc.com/athletes/julian-mayorga/": {
+      "country": "United States",
+      "age": 22,
+      "record": "1-1-0",
+      "style": null,
+      "checkedAt": "2026-11-30T19:21:12.228Z"
+    },
+    "https://www.onefc.com/athletes/gabriel-pereira/": {
+      "country": "Venezuela",
+      "age": 27,
+      "record": "3-1-0",
+      "style": null,
+      "checkedAt": "2026-11-30T19:21:12.228Z"
+    },
+    "https://www.onefc.com/athletes/walid-sakhraji/": {
+      "country": "France / Morocco",
+      "age": 25,
+      "record": "1-2-0",
+      "style": null,
+      "checkedAt": "2026-11-30T19:21:12.228Z"
+    },
+    "https://www.onefc.com/athletes/cherry-duangjaiphor/": {
+      "country": "Thailand",
+      "age": null,
+      "record": null,
+      "style": null,
+      "checkedAt": "2026-11-30T19:21:12.228Z"
+    },
+    "https://www.onefc.com/athletes/ilyas-musaev/": {
+      "country": "Russia",
+      "age": null,
+      "record": "4-6-0",
+      "style": null,
+      "checkedAt": "2026-11-30T19:21:12.228Z"
+    },
+    "https://www.onefc.com/athletes/lauri-suomela/": {
+      "country": "Finland",
+      "age": 31,
+      "record": null,
+      "style": null,
+      "checkedAt": "2026-11-30T19:21:12.228Z"
+    },
+    "https://www.onefc.com/athletes/diogo-reis/": {
+      "country": "Brazil",
+      "age": 24,
+      "record": "3-0-0",
+      "style": "Grappler",
+      "checkedAt": "2026-11-30T19:21:12.228Z"
+    },
+    "https://www.onefc.com/athletes/bebeto-oliveira/": {
+      "country": "Brazil",
+      "age": 32,
+      "record": null,
+      "style": "All-rounder",
+      "checkedAt": "2026-11-30T19:21:12.228Z"
     }
   }
 }

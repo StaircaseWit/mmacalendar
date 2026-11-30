@@ -1126,10 +1126,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:pfl-returns-to-dubai@mma-calendar-pfl
 DTSTAMP:20260913T144507Z
-LAST-MODIFIED:20261127T164411Z
-SEQUENCE:19
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
+LAST-MODIFIED:20261130T192112Z
+SEQUENCE:20
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
 TRANSP:TRANSPARENT
 SUMMARY:PFL Dubai
 DESCRIPTION:Professional Fighters League · Complete Event · 2 announced b
@@ -1172,10 +1172,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:pfl-san-juan-2027@mma-calendar-pfl
 DTSTAMP:20261127T164411Z
-LAST-MODIFIED:20261127T164411Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
+LAST-MODIFIED:20261130T192112Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
 TRANSP:TRANSPARENT
 SUMMARY:PFL San Juan
 DESCRIPTION:Professional Fighters League · Complete Event · 1 announced b
@@ -1194,32 +1194,35 @@ END:VEVENT
 BEGIN:VEVENT
 UID:pflmena-12@mma-calendar-pfl
 DTSTAMP:20261005T144716Z
-LAST-MODIFIED:20261118T154408Z
-SEQUENCE:6
+LAST-MODIFIED:20261130T192112Z
+SEQUENCE:7
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 TRANSP:TRANSPARENT
 SUMMARY:PFL MENA 12
-DESCRIPTION:Professional Fighters League · Complete Event · 8 announced b
+DESCRIPTION:Professional Fighters League · Complete Event · 9 announced b
  outs\n📍 Dhahran Expo\, Khobar\, Saudi Arabia\nCard times have not been 
  announced. This date-only entry will update automatically.\n\n------------
  --------------------\n𝗕𝗢𝗨𝗧𝗦\n------------------------------
- --\n\n🥊 8. 𝗔𝗯𝗱𝗲𝗹𝗸𝗿𝗶𝗺 𝗭𝗼𝘂𝗮𝗱 
+ --\n\n🥊 9. 𝗔𝗯𝗱𝗲𝗹𝗸𝗿𝗶𝗺 𝗭𝗼𝘂𝗮𝗱 
  🇩🇿 vs. 𝗕𝗮𝗱𝗿𝗲𝗱𝗱𝗶𝗻𝗲 𝗗𝗶𝗮𝗻𝗶
   🇲🇦\n• 170lbs/77kg Welterweight · Finals\n• Zouad: 9-2-0\n• D
- iani: 12-4-0 | 30yo\n\n🥊 7. 𝗠𝗼𝗵𝗮𝗺𝗺𝗮𝗱 𝗙𝗮
+ iani: 12-4-0 | 30yo\n\n🥊 8. 𝗠𝗼𝗵𝗮𝗺𝗺𝗮𝗱 𝗙𝗮
  𝗵𝗺𝗶 🇮🇶 vs. 𝗬𝗹𝗶𝗲𝘀 𝗗𝗷𝗶𝗿𝗼𝘂
  𝗻\n• 155lbs/70kg Lightweight · Finals\n• Fahmi: 6-1-0 | 31yo\n• 
- Djiroun: 26-9-0\n\n🥊 6. 𝗘𝗹𝗶𝗮𝘀 𝗕𝗼𝘂𝗱𝗲𝗴
+ Djiroun: 26-9-0\n\n🥊 7. 𝗘𝗹𝗶𝗮𝘀 𝗕𝗼𝘂𝗱𝗲𝗴
  𝘇𝗱𝗮𝗺𝗲 🇩🇿 vs. 𝗠𝗲𝗵𝗱𝗶 𝗦𝗮𝗮𝗱
  𝗶 🇹🇳\n• 145lbs/66kg Featherweight · Finals\n• Boudegzdame: 2
- 1-9-0 | 33yo\n• Saadi: 8-2-0 | 33yo\n\n🥊 5. 𝗔𝗵𝗺𝗲𝗱 𝗔
+ 1-9-0 | 33yo\n• Saadi: 8-2-0 | 33yo\n\n🥊 6. 𝗔𝗵𝗺𝗲𝗱 𝗔
  𝗹𝗯𝗿𝗮𝗵𝗶𝗺 🇸🇦 vs. 𝗛𝗮𝘀𝘀𝗮𝗻 𝗔
  𝗵𝗺𝗲𝗱 𝗠𝗼𝘂𝘀𝘁𝗮𝗳𝗮 🇪🇬\n• 170lbs/77k
  g Welterweight\n• Albrahim: 1-0-0 | 30yo\n• Moustafa: 4-1-0 | 22yo\n\n
- 🥊 4. 𝗠𝗮𝗹𝗶𝗸 𝗕𝗮𝘀𝗮𝗵𝗲𝗹 🇸🇦 vs. 
+ 🥊 5. 𝗠𝗮𝗹𝗶𝗸 𝗕𝗮𝘀𝗮𝗵𝗲𝗹 🇸🇦 vs. 
  𝗔𝗵𝗺𝗲𝗱 𝗧𝗮𝗵𝗮 🇪🇬\n• 125lbs/57kg Flyweight\
- n• Basahel: 4-0-0 | 25yo\n• Taha: 3-1-0 | 23yo\n\n🥊 3. 𝗙𝗮𝘁
+ n• Basahel: 4-0-0 | 25yo\n• Taha: 3-1-0 | 23yo\n\n🥊 4. 𝗧𝗮𝗹
+ 𝗮𝗹 𝗔𝗹𝗾𝗮𝗹𝗹𝗮𝗳 🇰🇼 vs. 𝗠𝗼𝗮𝗮
+ 𝘇 𝗔𝗹𝘁𝗮𝗱𝗺𝗼𝗿𝗶 🇸🇾\n• Catchweight\n• A
+ lqallaf: 0-0-0 | 28yo\n• Altadmori: 0-0-0 | 29yo\n\n🥊 3. 𝗙𝗮𝘁
  𝗶𝗺𝗮 𝗔𝗹 𝗔𝗺𝗺𝗮𝗿𝗶 🇸🇦 vs. 𝗔𝗻𝗻
  𝗮 𝗪𝗮𝗸𝗶𝗺 🇱🇧\n• Amateur Catchweight\n• Ammari: 1
  -0-0 | 18yo\n• Wakim: 0-0-0 | 26yo\n\n🥊 2. 𝗛𝗮𝗺𝗮𝗱 𝗠

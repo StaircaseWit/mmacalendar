@@ -11674,7 +11674,7 @@
   {
     "uid": "6a968cbcd3539b67790ecd55",
     "start": "20261127T113011Z",
-    "end": "20261127T163011Z",
+    "end": "20261127T162911Z",
     "summary": "ONE Friday Fights 180 & The Inner Circle 40",
     "location": "Lumpinee Stadium, Bangkok",
     "description": "Join us for an electrifying night of action at https://watch.onefc.com/events/one-friday-fights-180\n\nDenkriangkrai Mavinn Muaythai vs. Thway Lin Htet | Muay Thai | Strawweight\n\nSaencherngnoi Tor Muangsema vs. Petthanawat Sor Jaruwan | Muay Thai | Featherweight\n\nJaxson Hayman vs. Sixten Larsson | Muay Thai | Lightweight\n\nAlistair Fitzharris vs. Bhupen Mutum | Mixed Martial Arts | Flyweight\n\nPanpet Sor Dechapan vs. Youssef Erraji | Muay Thai | Flyweight\n\nArti Khatri vs. Norika Ryu | Mixed Martial Arts | Atomweight\n\nEfe Caliskan vs. Fuga Onodera | Muay Thai | Featherweight\n\nChen Jiayi vs. Taku  Takaiwa | Kickboxing | Flyweight\n\nYodkhunpon vs. Detchawalit Silkmuaythai | Muay Thai | Bantamweight\n\nWorapon Lukjaoporongtom vs. Kongklai Sor Sommai | Muay Thai | Bantamweight\n\nRungrawee Tingnotepadriew PK vs. Harry Purvis | Muay Thai | Lightweight\n\nTom Keogh vs. Abdelali Zahidi | Muay Thai | Featherweight\n\nPetprapaporn Sor Dechapan vs. Enzo Clarisse | Muay Thai | Strawweight\n\nDownload the ONE Super App Now!",
@@ -12010,9 +12010,25 @@
         "blueAge": 24,
         "blueRecord": "10-3-0",
         "blueStyle": "Striker",
-        "redOdds": null,
-        "blueOdds": null,
-        "oddsHistory": []
+        "redOdds": "+105",
+        "blueOdds": "-138",
+        "oddsHistory": [
+          {
+            "checkedAt": "2026-11-30T19:21:12.228Z",
+            "eventName": "ONE Samurai 6",
+            "sourceUrl": "https://www.bestfightodds.com/events/one-championship-4479",
+            "promotion": "one",
+            "eventId": "6a854312744b2bfc37290f0c",
+            "odds": {
+              "hiromi wajima": "+105",
+              "mohammad siasarani": "-138"
+            },
+            "names": {
+              "hiromi wajima": "Hiromi Wajima",
+              "mohammad siasarani": "Mohammad Siasarani"
+            }
+          }
+        ]
       },
       {
         "redName": "Taiju Shiratori",
@@ -12027,9 +12043,25 @@
         "blueAge": 24,
         "blueRecord": "1-0-0",
         "blueStyle": "Striker",
-        "redOdds": null,
-        "blueOdds": null,
-        "oddsHistory": []
+        "redOdds": "-200",
+        "blueOdds": "+150",
+        "oddsHistory": [
+          {
+            "checkedAt": "2026-11-30T19:21:12.228Z",
+            "eventName": "ONE Samurai 6",
+            "sourceUrl": "https://www.bestfightodds.com/events/one-championship-4479",
+            "promotion": "one",
+            "eventId": "6a854312744b2bfc37290f0c",
+            "odds": {
+              "taiju shiratori": "-200",
+              "shota tezuka": "+150"
+            },
+            "names": {
+              "taiju shiratori": "Taiju Shiratori",
+              "shota tezuka": "Shota Tezuka"
+            }
+          }
+        ]
       },
       {
         "redName": "Ryuya Okuwaki",
@@ -12062,9 +12094,25 @@
         "redStyle": "Grappler",
         "blueAge": 34,
         "blueRecord": "2-1-0",
-        "redOdds": null,
-        "blueOdds": null,
-        "oddsHistory": []
+        "redOdds": "-163",
+        "blueOdds": "+120",
+        "oddsHistory": [
+          {
+            "checkedAt": "2026-11-30T19:21:12.228Z",
+            "eventName": "ONE Samurai 6",
+            "sourceUrl": "https://www.bestfightodds.com/events/one-championship-4479",
+            "promotion": "one",
+            "eventId": "6a854312744b2bfc37290f0c",
+            "odds": {
+              "hiroba minowa": "-163",
+              "fabio henrique": "+120"
+            },
+            "names": {
+              "hiroba minowa": "Hiroba Minowa",
+              "fabio henrique": "Fabio Henrique"
+            }
+          }
+        ]
       },
       {
         "redName": "Ranma",
@@ -12080,9 +12128,25 @@
         "blueAge": 23,
         "blueRecord": "1-1-0",
         "blueStyle": "Striker",
-        "redOdds": null,
-        "blueOdds": null,
-        "oddsHistory": []
+        "redOdds": "-163",
+        "blueOdds": "+120",
+        "oddsHistory": [
+          {
+            "checkedAt": "2026-11-30T19:21:12.228Z",
+            "eventName": "ONE Samurai 6",
+            "sourceUrl": "https://www.bestfightodds.com/events/one-championship-4479",
+            "promotion": "one",
+            "eventId": "6a854312744b2bfc37290f0c",
+            "odds": {
+              "ranma": "-163",
+              "masahito okuyama": "+120"
+            },
+            "names": {
+              "ranma": "Ranma",
+              "masahito okuyama": "Masahito Okuyama"
+            }
+          }
+        ]
       },
       {
         "redName": "Misaki",
@@ -12098,9 +12162,25 @@
         "blueAge": 28,
         "blueRecord": "4-0-0",
         "blueStyle": "Striker",
-        "redOdds": null,
-        "blueOdds": null,
-        "oddsHistory": []
+        "redOdds": "-188",
+        "blueOdds": "+140",
+        "oddsHistory": [
+          {
+            "checkedAt": "2026-11-30T19:21:12.228Z",
+            "eventName": "ONE Samurai 6",
+            "sourceUrl": "https://www.bestfightodds.com/events/one-championship-4479",
+            "promotion": "one",
+            "eventId": "6a854312744b2bfc37290f0c",
+            "odds": {
+              "misaki": "-188",
+              "duangdawnoi looksaikongdin": "+140"
+            },
+            "names": {
+              "misaki": "Misaki",
+              "duangdawnoi looksaikongdin": "Duangdawnoi Looksaikongdin"
+            }
+          }
+        ]
       },
       {
         "redName": "Taiga Orii",
@@ -12113,9 +12193,25 @@
         "redRecord": "2-0-0",
         "blueAge": 27,
         "blueRecord": "0-1-0",
-        "redOdds": null,
-        "blueOdds": null,
-        "oddsHistory": []
+        "redOdds": "-250",
+        "blueOdds": "+175",
+        "oddsHistory": [
+          {
+            "checkedAt": "2026-11-30T19:21:12.228Z",
+            "eventName": "ONE Samurai 6",
+            "sourceUrl": "https://www.bestfightodds.com/events/one-championship-4479",
+            "promotion": "one",
+            "eventId": "6a854312744b2bfc37290f0c",
+            "odds": {
+              "taiga orii": "-250",
+              "ryo hirayama": "+175"
+            },
+            "names": {
+              "taiga orii": "Taiga Orii",
+              "ryo hirayama": "Ryo Hirayama"
+            }
+          }
+        ]
       },
       {
         "redName": "Sora Tanazawa",
@@ -12131,9 +12227,25 @@
         "blueAge": 22,
         "blueRecord": "1-0-0",
         "blueStyle": "Striker",
-        "redOdds": null,
-        "blueOdds": null,
-        "oddsHistory": []
+        "redOdds": "-225",
+        "blueOdds": "+163",
+        "oddsHistory": [
+          {
+            "checkedAt": "2026-11-30T19:21:12.228Z",
+            "eventName": "ONE Samurai 6",
+            "sourceUrl": "https://www.bestfightodds.com/events/one-championship-4479",
+            "promotion": "one",
+            "eventId": "6a854312744b2bfc37290f0c",
+            "odds": {
+              "sora tanazawa": "-225",
+              "shosuke iwanaga": "+163"
+            },
+            "names": {
+              "sora tanazawa": "Sora Tanazawa",
+              "shosuke iwanaga": "Shosuke Iwanaga"
+            }
+          }
+        ]
       },
       {
         "redName": "Kojiro Shiba",
@@ -12154,23 +12266,137 @@
     "end": "20261204T163008Z",
     "summary": "ONE Friday Fights 181 & The Inner Circle 41",
     "location": "Lumpinee Stadium, Bangkok",
-    "description": "Join us for an electrifying night of action at https://watch.onefc.com/events/one-friday-fights-181\n\nSongchainoi Kiatsongrit vs. Rifdean Masdor | Muay Thai | Atomweight\n\nLamnamoonlek Torfunfarm vs. Panpayak Jitmuangnon | Kickboxing | Flyweight\n\nYonis Anane vs. Abdessamie Rhenimi | Muay Thai | Flyweight\n\nDownload the ONE Super App Now!",
+    "description": "Join us for an electrifying night of action at https://watch.onefc.com/events/one-friday-fights-181\n\nPetsangwan Sor Samarngarment vs. Jomhod Wor Auracha | Muay Thai | Strawweight\n\nNuapayak Jitmuangnon vs. Petsuphan Lookmuangpet | Muay Thai | Flyweight\n\nKompikart PK Saenchai vs. Marley Zwanenberg | Muay Thai | Lightweight\n\nNongbeer Sor Sakkasem vs. Turar Duisekhan | Muay Thai | Flyweight\n\nOliver Axelsson vs. Eduard Khubezhov | Mixed Martial Arts | Featherweight\n\nKumanthong Jitmuangnon vs. Berkbarn Lookmuangpet | Muay Thai | Flyweight\n\nOscar Marquez vs. Julian Mayorga | Mixed Martial Arts | Featherweight\n\nGabriel Pereira vs. Yuya Shibata | Kickboxing | Featherweight\n\nWalid  Sakhraji vs. Kosei Yoshida | Kickboxing | Bantamweight\n\nLamnamoonlek Torfunfarm vs. Panpayak Jitmuangnon | Kickboxing | Flyweight\n\nGingsanglek Wor Kumchamnarn  vs. Petmuangsri Torfunfarm | Muay Thai | Flyweight\n\nYonis Anane vs. Abdessamie Rhenimi | Muay Thai | Flyweight\n\nCherry Duangjaiphor vs. Ma Zhenzhao | Muay Thai | Strawweight\n\nIlyas Musaev vs. Lauri Suomela | Muay Thai | Bantamweight\n\nDownload the ONE Super App Now!",
     "url": "https://watch.onefc.com/events/one-friday-fights-181",
     "status": "CONFIRMED",
     "bouts": [
       {
-        "redName": "Songchainoi Kiatsongrit",
-        "blueName": "Rifdean Masdor",
-        "details": "Atomweight Muay Thai",
-        "redProfileUrl": "https://www.onefc.com/athletes/songchainoi-kiatsongrit/",
-        "blueProfileUrl": "https://www.onefc.com/athletes/rifdean-masdor/",
-        "redCountry": "Thailand",
-        "blueCountry": "Malaysia",
-        "redAge": 26,
-        "redRecord": "10-4-0",
+        "redName": "Petsangwan Sor Samarngarment",
+        "blueName": "Jomhod Wor Auracha",
+        "details": "Strawweight Muay Thai",
         "redStyle": "Striker",
-        "blueAge": 24,
-        "blueRecord": "7-2-0",
+        "blueStyle": "Striker",
+        "redOdds": null,
+        "blueOdds": null,
+        "oddsHistory": []
+      },
+      {
+        "redName": "Nuapayak Jitmuangnon",
+        "blueName": "Petsuphan Lookmuangpet",
+        "details": "Flyweight Muay Thai",
+        "redProfileUrl": "https://www.onefc.com/athletes/nuapayak-jitmuangnon/",
+        "blueProfileUrl": "https://www.onefc.com/athletes/petsuphan-lookmuangpet/",
+        "redCountry": "Thailand",
+        "blueCountry": "Thailand",
+        "redAge": 16,
+        "redRecord": "1-1-0",
+        "redStyle": "Striker",
+        "blueAge": 25,
+        "blueRecord": "2-1-0",
+        "blueStyle": "Striker",
+        "redOdds": null,
+        "blueOdds": null,
+        "oddsHistory": []
+      },
+      {
+        "redName": "Kompikart PK Saenchai",
+        "blueName": "Marley Zwanenberg",
+        "details": "Lightweight Muay Thai",
+        "redStyle": "Striker",
+        "blueStyle": "Striker",
+        "redOdds": null,
+        "blueOdds": null,
+        "oddsHistory": []
+      },
+      {
+        "redName": "Nongbeer Sor Sakkasem",
+        "blueName": "Turar Duisekhan",
+        "details": "Flyweight Muay Thai",
+        "redProfileUrl": "https://www.onefc.com/athletes/nongbeer-sor-sakkasem/",
+        "blueProfileUrl": "https://www.onefc.com/athletes/turar-duisekhan/",
+        "redCountry": "Thailand",
+        "blueCountry": "Kazakhstan",
+        "redAge": 26,
+        "redStyle": "Striker",
+        "blueStyle": "Striker",
+        "redOdds": null,
+        "blueOdds": null,
+        "oddsHistory": []
+      },
+      {
+        "redName": "Oliver Axelsson",
+        "blueName": "Eduard Khubezhov",
+        "details": "Featherweight MMA",
+        "redProfileUrl": "https://www.onefc.com/athletes/oliver-axelsson/",
+        "blueProfileUrl": "https://www.onefc.com/athletes/eduard-khubezhov/",
+        "redCountry": "Sweden",
+        "blueCountry": "Russia",
+        "redAge": 30,
+        "redRecord": "2-0-0",
+        "blueAge": 28,
+        "redOdds": null,
+        "blueOdds": null,
+        "oddsHistory": []
+      },
+      {
+        "redName": "Kumanthong Jitmuangnon",
+        "blueName": "Berkbarn Lookmuangpet",
+        "details": "Flyweight Muay Thai",
+        "redProfileUrl": "https://www.onefc.com/athletes/kumanthong-jitmuangnon/",
+        "blueProfileUrl": "https://www.onefc.com/athletes/berkbarn-lookmuangpet/",
+        "redCountry": "Thailand",
+        "blueCountry": "Thailand",
+        "redStyle": "Striker",
+        "blueStyle": "Striker",
+        "redOdds": null,
+        "blueOdds": null,
+        "oddsHistory": []
+      },
+      {
+        "redName": "Oscar Marquez",
+        "blueName": "Julian Mayorga",
+        "details": "Featherweight MMA",
+        "redProfileUrl": "https://www.onefc.com/athletes/oscar-marquez/",
+        "blueProfileUrl": "https://www.onefc.com/athletes/julian-mayorga/",
+        "redCountry": "Spain",
+        "blueCountry": "United States",
+        "blueAge": 22,
+        "blueRecord": "1-1-0",
+        "redOdds": null,
+        "blueOdds": null,
+        "oddsHistory": []
+      },
+      {
+        "redName": "Gabriel Pereira",
+        "blueName": "Yuya Shibata",
+        "details": "Featherweight Kickboxing",
+        "redProfileUrl": "https://www.onefc.com/athletes/gabriel-pereira/",
+        "blueProfileUrl": "https://www.onefc.com/athletes/yuya-shibata/",
+        "redCountry": "Venezuela",
+        "blueCountry": "Japan",
+        "redAge": 27,
+        "redRecord": "3-1-0",
+        "redStyle": "Striker",
+        "blueAge": 32,
+        "blueRecord": "2-0-0",
+        "blueStyle": "Striker",
+        "redOdds": null,
+        "blueOdds": null,
+        "oddsHistory": []
+      },
+      {
+        "redName": "Walid Sakhraji",
+        "blueName": "Kosei Yoshida",
+        "details": "Bantamweight Kickboxing",
+        "redProfileUrl": "https://www.onefc.com/athletes/walid-sakhraji/",
+        "blueProfileUrl": "https://www.onefc.com/athletes/kosei-yoshida/",
+        "redCountry": "France / Morocco",
+        "blueCountry": "Japan",
+        "redAge": 25,
+        "redRecord": "1-2-0",
+        "redStyle": "Striker",
+        "blueAge": 20,
+        "blueRecord": "5-1-0",
         "blueStyle": "Striker",
         "redOdds": null,
         "blueOdds": null,
@@ -12195,6 +12421,16 @@
         "oddsHistory": []
       },
       {
+        "redName": "Gingsanglek Wor Kumchamnarn",
+        "blueName": "Petmuangsri Torfunfarm",
+        "details": "Flyweight Muay Thai",
+        "redStyle": "Striker",
+        "blueStyle": "Striker",
+        "redOdds": null,
+        "blueOdds": null,
+        "oddsHistory": []
+      },
+      {
         "redName": "Yonis Anane",
         "blueName": "Abdessamie Rhenimi",
         "details": "Flyweight Muay Thai",
@@ -12207,6 +12443,37 @@
         "redStyle": "Striker",
         "blueAge": 20,
         "blueRecord": "2-3-0",
+        "blueStyle": "Striker",
+        "redOdds": null,
+        "blueOdds": null,
+        "oddsHistory": []
+      },
+      {
+        "redName": "Cherry Duangjaiphor",
+        "blueName": "Ma Zhenzhao",
+        "details": "Strawweight Muay Thai",
+        "redProfileUrl": "https://www.onefc.com/athletes/cherry-duangjaiphor/",
+        "blueProfileUrl": "https://www.onefc.com/athletes/ma-zhenzhao/",
+        "redCountry": "Thailand",
+        "blueCountry": "China",
+        "redStyle": "Striker",
+        "blueRecord": "1-0-0",
+        "blueStyle": "Striker",
+        "redOdds": null,
+        "blueOdds": null,
+        "oddsHistory": []
+      },
+      {
+        "redName": "Ilyas Musaev",
+        "blueName": "Lauri Suomela",
+        "details": "Bantamweight Muay Thai",
+        "redProfileUrl": "https://www.onefc.com/athletes/ilyas-musaev/",
+        "blueProfileUrl": "https://www.onefc.com/athletes/lauri-suomela/",
+        "redCountry": "Russia",
+        "blueCountry": "Finland",
+        "redRecord": "4-6-0",
+        "redStyle": "Striker",
+        "blueAge": 31,
         "blueStyle": "Striker",
         "redOdds": null,
         "blueOdds": null,
@@ -12350,7 +12617,7 @@
     "end": "20261219T080017Z",
     "summary": "ONE Fight Night 50",
     "location": "Lumpinee Stadium, Bangkok",
-    "description": "Join us for an electrifying night of action at https://watch.onefc.com/events/one-fight-night-50\n\nRicardo Bravo vs. Bampara Kouyate | Muay Thai | Featherweight\n\nSuablack Tor Pran49 vs. Jordan  Estupinan | Muay Thai | Flyweight\n\nMaurice  Abevi vs. Dzhabir Dzhabrailov | Mixed Martial Arts | Welterweight\n\nDownload the ONE Super App Now!",
+    "description": "Join us for an electrifying night of action at https://watch.onefc.com/events/one-fight-night-50\n\nRicardo Bravo vs. Bampara Kouyate | Muay Thai | Featherweight\n\nDiogo Reis vs. Bebeto Oliveira | Flyweight World Championship\n\nSuablack Tor Pran49 vs. Jordan  Estupinan | Muay Thai | Flyweight\n\nAntonio  Cesar vs. Viet Anh Do | Mixed Martial Arts | Flyweight\n\nSelina  Flores vs. Kana | Muay Thai | Atomweight\n\nPedro Dantas vs. Adlan Umarov | Mixed Martial Arts | Featherweight\n\nFerrari Fairtex vs. Denis Souza Jr | Kickboxing | Bantamweight\n\nMaurice  Abevi vs. Dzhabir Dzhabrailov | Mixed Martial Arts | Welterweight\n\nDownload the ONE Super App Now!",
     "url": "https://watch.onefc.com/events/one-fight-night-50",
     "status": "CONFIRMED",
     "bouts": [
@@ -12358,16 +12625,33 @@
         "redName": "Ricardo Bravo",
         "blueName": "Bampara Kouyate",
         "details": "Featherweight Muay Thai",
-        "redProfileUrl": "https://www.onefc.com/athletes/bampara-kouyate/",
-        "blueProfileUrl": "https://www.onefc.com/athletes/ricardo-bravo/",
-        "redCountry": "France / Mali",
-        "blueCountry": "Argentina",
-        "redAge": 31,
-        "redRecord": "2-2-0",
+        "redProfileUrl": "https://www.onefc.com/athletes/ricardo-bravo/",
+        "blueProfileUrl": "https://www.onefc.com/athletes/bampara-kouyate/",
+        "redCountry": "Argentina",
+        "blueCountry": "France / Mali",
+        "redAge": 26,
+        "redRecord": "4-3-0",
         "redStyle": "Striker",
-        "blueAge": 26,
-        "blueRecord": "4-3-0",
+        "blueAge": 31,
+        "blueRecord": "2-2-0",
         "blueStyle": "Striker",
+        "redOdds": null,
+        "blueOdds": null,
+        "oddsHistory": []
+      },
+      {
+        "redName": "Diogo Reis",
+        "blueName": "Bebeto Oliveira",
+        "details": "Flyweight Submission Grappling World Championship",
+        "redProfileUrl": "https://www.onefc.com/athletes/diogo-reis/",
+        "blueProfileUrl": "https://www.onefc.com/athletes/bebeto-oliveira/",
+        "redCountry": "Brazil",
+        "blueCountry": "Brazil",
+        "redAge": 24,
+        "redRecord": "3-0-0",
+        "redStyle": "Grappler",
+        "blueAge": 32,
+        "blueStyle": "Grappler",
         "redOdds": null,
         "blueOdds": null,
         "oddsHistory": []
@@ -12391,9 +12675,64 @@
         "oddsHistory": []
       },
       {
+        "redName": "Antonio Cesar",
+        "blueName": "Viet Anh Do",
+        "details": "Flyweight MMA",
+        "redProfileUrl": "https://www.onefc.com/athletes/antonio-cesar/",
+        "blueProfileUrl": "https://www.onefc.com/athletes/viet-anh-do/",
+        "redCountry": "Brazil",
+        "blueCountry": "New Zealand / Vietnam",
+        "redAge": 22,
+        "redRecord": "1-0-0",
+        "redOdds": null,
+        "blueOdds": null,
+        "oddsHistory": []
+      },
+      {
+        "redName": "Selina Flores",
+        "blueName": "Kana",
+        "details": "Atomweight Muay Thai",
+        "redProfileUrl": "https://www.onefc.com/athletes/selina-flores/",
+        "blueProfileUrl": "https://www.onefc.com/athletes/kana/",
+        "redCountry": "United States",
+        "blueCountry": "Japan",
+        "redAge": 28,
+        "redRecord": "1-1-0",
+        "redStyle": "Striker",
+        "blueStyle": "Striker",
+        "redOdds": null,
+        "blueOdds": null,
+        "oddsHistory": []
+      },
+      {
+        "redName": "Pedro Dantas",
+        "blueName": "Adlan Umarov",
+        "details": "Featherweight MMA",
+        "redProfileUrl": "https://www.onefc.com/athletes/pedro-dantas/",
+        "blueProfileUrl": "https://www.onefc.com/athletes/adlan-umarov/",
+        "redCountry": "Brazil",
+        "blueCountry": "Kazakhstan",
+        "redAge": 23,
+        "redRecord": "1-2-0",
+        "redStyle": "Striker",
+        "redOdds": null,
+        "blueOdds": null,
+        "oddsHistory": []
+      },
+      {
+        "redName": "Ferrari Fairtex",
+        "blueName": "Denis Souza Jr",
+        "details": "Bantamweight Kickboxing",
+        "redStyle": "Striker",
+        "blueStyle": "Striker",
+        "redOdds": null,
+        "blueOdds": null,
+        "oddsHistory": []
+      },
+      {
         "redName": "Maurice Abevi",
         "blueName": "Dzhabir Dzhabrailov",
-        "details": "Welterweight Mixed Martial Arts",
+        "details": "Welterweight MMA",
         "redProfileUrl": "https://www.onefc.com/athletes/maurice-abevi/",
         "blueProfileUrl": "https://www.onefc.com/athletes/dzhabir-dzhabrailov/",
         "redCountry": "Switzerland",

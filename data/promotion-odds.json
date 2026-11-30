@@ -1,5 +1,5 @@
 {
-  "lastCheckedAt": "2026-11-27T16:44:11.269Z",
+  "lastCheckedAt": "2026-11-30T19:21:12.228Z",
   "fights": {
     "one::693657db2fbf6a23229602bf::selina flores--stamp fairtex": [
       {
@@ -4598,6 +4598,125 @@
         "names": {
           "petprapaporn sor dechapan": "Petprapaporn Sor Dechapan",
           "enzo clarisse": "Enzo Clarisse"
+        }
+      }
+    ],
+    "one::6a854312744b2bfc37290f0c::hiromi wajima--mohammad siasarani": [
+      {
+        "checkedAt": "2026-11-30T19:21:12.228Z",
+        "eventName": "ONE Samurai 6",
+        "sourceUrl": "https://www.bestfightodds.com/events/one-championship-4479",
+        "promotion": "one",
+        "eventId": "6a854312744b2bfc37290f0c",
+        "odds": {
+          "hiromi wajima": "+105",
+          "mohammad siasarani": "-138"
+        },
+        "names": {
+          "hiromi wajima": "Hiromi Wajima",
+          "mohammad siasarani": "Mohammad Siasarani"
+        }
+      }
+    ],
+    "one::6a854312744b2bfc37290f0c::shota tezuka--taiju shiratori": [
+      {
+        "checkedAt": "2026-11-30T19:21:12.228Z",
+        "eventName": "ONE Samurai 6",
+        "sourceUrl": "https://www.bestfightodds.com/events/one-championship-4479",
+        "promotion": "one",
+        "eventId": "6a854312744b2bfc37290f0c",
+        "odds": {
+          "taiju shiratori": "-200",
+          "shota tezuka": "+150"
+        },
+        "names": {
+          "taiju shiratori": "Taiju Shiratori",
+          "shota tezuka": "Shota Tezuka"
+        }
+      }
+    ],
+    "one::6a854312744b2bfc37290f0c::fabio henrique--hiroba minowa": [
+      {
+        "checkedAt": "2026-11-30T19:21:12.228Z",
+        "eventName": "ONE Samurai 6",
+        "sourceUrl": "https://www.bestfightodds.com/events/one-championship-4479",
+        "promotion": "one",
+        "eventId": "6a854312744b2bfc37290f0c",
+        "odds": {
+          "hiroba minowa": "-163",
+          "fabio henrique": "+120"
+        },
+        "names": {
+          "hiroba minowa": "Hiroba Minowa",
+          "fabio henrique": "Fabio Henrique"
+        }
+      }
+    ],
+    "one::6a854312744b2bfc37290f0c::masahito okuyama--ranma": [
+      {
+        "checkedAt": "2026-11-30T19:21:12.228Z",
+        "eventName": "ONE Samurai 6",
+        "sourceUrl": "https://www.bestfightodds.com/events/one-championship-4479",
+        "promotion": "one",
+        "eventId": "6a854312744b2bfc37290f0c",
+        "odds": {
+          "ranma": "-163",
+          "masahito okuyama": "+120"
+        },
+        "names": {
+          "ranma": "Ranma",
+          "masahito okuyama": "Masahito Okuyama"
+        }
+      }
+    ],
+    "one::6a854312744b2bfc37290f0c::duangdawnoi looksaikongdin--misaki": [
+      {
+        "checkedAt": "2026-11-30T19:21:12.228Z",
+        "eventName": "ONE Samurai 6",
+        "sourceUrl": "https://www.bestfightodds.com/events/one-championship-4479",
+        "promotion": "one",
+        "eventId": "6a854312744b2bfc37290f0c",
+        "odds": {
+          "misaki": "-188",
+          "duangdawnoi looksaikongdin": "+140"
+        },
+        "names": {
+          "misaki": "Misaki",
+          "duangdawnoi looksaikongdin": "Duangdawnoi Looksaikongdin"
+        }
+      }
+    ],
+    "one::6a854312744b2bfc37290f0c::ryo hirayama--taiga orii": [
+      {
+        "checkedAt": "2026-11-30T19:21:12.228Z",
+        "eventName": "ONE Samurai 6",
+        "sourceUrl": "https://www.bestfightodds.com/events/one-championship-4479",
+        "promotion": "one",
+        "eventId": "6a854312744b2bfc37290f0c",
+        "odds": {
+          "taiga orii": "-250",
+          "ryo hirayama": "+175"
+        },
+        "names": {
+          "taiga orii": "Taiga Orii",
+          "ryo hirayama": "Ryo Hirayama"
+        }
+      }
+    ],
+    "one::6a854312744b2bfc37290f0c::shosuke iwanaga--sora tanazawa": [
+      {
+        "checkedAt": "2026-11-30T19:21:12.228Z",
+        "eventName": "ONE Samurai 6",
+        "sourceUrl": "https://www.bestfightodds.com/events/one-championship-4479",
+        "promotion": "one",
+        "eventId": "6a854312744b2bfc37290f0c",
+        "odds": {
+          "sora tanazawa": "-225",
+          "shosuke iwanaga": "+163"
+        },
+        "names": {
+          "sora tanazawa": "Sora Tanazawa",
+          "shosuke iwanaga": "Shosuke Iwanaga"
         }
       }
     ]

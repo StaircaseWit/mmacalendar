@@ -40,7 +40,7 @@
       "familyName": "Bahamondes",
       "record": "18-7-0",
       "fightingStyle": "Freestyle",
-      "checkedAt": "2026-11-23T18:17:02.229Z"
+      "checkedAt": "2026-11-30T19:21:12.228Z"
     },
     "https://www.ufc.com/athlete/drakkar-klose": {
       "birthDate": "1988-03-09",
@@ -430,9 +430,9 @@
     "https://www.ufc.com/athlete/robert-bryczek": {
       "birthDate": "1990-07-04",
       "familyName": "Bryczek",
-      "record": "18-7-0",
+      "record": "18-8-0",
       "fightingStyle": "Boxing",
-      "checkedAt": "2026-09-21T12:54:10.490Z"
+      "checkedAt": "2026-11-30T19:21:12.228Z"
     },
     "https://www.ufc.com/athlete/rodolfo-vieira": {
       "birthDate": "1989-09-25",
@@ -607,7 +607,7 @@
       "familyName": "Soldic",
       "record": "22-4-0",
       "fightingStyle": "MMA",
-      "checkedAt": "2026-11-23T18:17:02.229Z"
+      "checkedAt": "2026-11-30T19:21:12.228Z"
     },
     "https://www.ufc.com/athlete/ateba-gautier": {
       "birthDate": "2002-04-10",
@@ -796,7 +796,7 @@
       "familyName": "Bonfim",
       "record": "20-1-0",
       "fightingStyle": "Striker",
-      "checkedAt": "2026-11-23T18:17:02.229Z"
+      "checkedAt": "2026-11-30T19:21:12.228Z"
     },
     "https://www.ufc.com/athlete/fares-ziam": {
       "birthDate": "1997-03-21",
@@ -1426,7 +1426,7 @@
       "familyName": "Rodriguez",
       "record": "20-6-0",
       "fightingStyle": "Freestyle",
-      "checkedAt": "2026-11-23T18:17:02.229Z"
+      "checkedAt": "2026-11-30T19:21:12.228Z"
     },
     "https://www.ufc.com/athlete/jan-blachowicz": {
       "birthDate": "1983-02-24",
@@ -2490,7 +2490,7 @@
       "familyName": "Njokuani",
       "record": "26-12-0",
       "fightingStyle": "MMA",
-      "checkedAt": "2026-11-23T18:17:02.229Z"
+      "checkedAt": "2026-11-30T19:21:12.228Z"
     },
     "https://www.ufc.com/athlete/elise-reed": {
       "birthDate": "1992-12-05",
@@ -3267,21 +3267,21 @@
       "familyName": "Rodriguez",
       "record": "21-5-0",
       "fightingStyle": "Freestyle",
-      "checkedAt": "2026-11-23T18:17:02.229Z"
+      "checkedAt": "2026-11-30T19:21:12.228Z"
     },
     "https://www.ufc.com/athlete/steve-garcia": {
       "birthDate": "1992-05-22",
       "familyName": "Garcia",
       "record": "19-6-0",
       "fightingStyle": "Freestyle",
-      "checkedAt": "2026-11-23T18:17:02.229Z"
+      "checkedAt": "2026-11-30T19:21:12.228Z"
     },
     "https://www.ufc.com/athlete/sean-brady": {
       "birthDate": "1992-11-23",
       "familyName": "Brady",
       "record": "19-2-0",
       "fightingStyle": "Jiu-Jitsu",
-      "checkedAt": "2026-11-23T18:17:02.229Z"
+      "checkedAt": "2026-11-30T19:21:12.228Z"
     },
     "https://www.ufc.com/athlete/alik-lorenz": {
       "birthDate": "1997-01-25",
@@ -3562,6 +3562,13 @@
       "record": "7-3-0",
       "fightingStyle": "MMA",
       "checkedAt": "2026-11-25T17:18:01.789Z"
+    },
+    "https://www.ufc.com/athlete/anvarbek-daniyalbekov": {
+      "birthDate": "1995-05-27",
+      "familyName": "Daniyalbekov",
+      "record": "14-1-0",
+      "fightingStyle": "Striker",
+      "checkedAt": "2026-11-30T19:21:12.228Z"
     }
   }
 }
