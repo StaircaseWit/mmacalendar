@@ -462,7 +462,7 @@
       "birthDate": "1999-05-25",
       "record": "9-1-0",
       "style": null,
-      "checkedAt": "2026-11-02T16:02:26.576Z"
+      "checkedAt": "2026-12-03T07:32:27.666Z"
     },
     "https://pflmma.com/africa-fighter/abdelrahman-mohamed": {
       "name": "Abdelrahman Mohamed",
@@ -534,7 +534,7 @@
       "birthDate": "2000-02-14",
       "record": "6-2-1",
       "style": null,
-      "checkedAt": "2026-11-02T16:02:26.576Z"
+      "checkedAt": "2026-12-03T07:32:27.666Z"
     },
     "https://pflmma.com/africa-fighter/annet-kiiza": {
       "name": "Annet Kiiza",
@@ -809,12 +809,12 @@
       "checkedAt": "2026-11-06T14:21:26.351Z"
     },
     "https://pflmma.com/wt-fighter/ciaran-clarke": {
-      "name": "Ciaran Clarke",
+      "name": "Ciarán Clarke",
       "countryCode": "IE",
       "birthDate": "1995-05-24",
       "record": "10-1-0",
       "style": null,
-      "checkedAt": "2026-09-13T10:10:12.597Z"
+      "checkedAt": "2026-12-03T07:32:27.666Z"
     },
     "https://pflmma.com/wt-fighter/sergio-cossio": {
       "name": "Sergio Cossio",
@@ -1574,7 +1574,7 @@
       "birthDate": null,
       "record": "5-3-0",
       "style": null,
-      "checkedAt": "2026-11-02T16:02:26.576Z"
+      "checkedAt": "2026-12-03T07:32:27.666Z"
     },
     "https://pflmma.com/africa-fighter/styve-ngono": {
       "name": "Styve Ngono",
@@ -2556,17 +2556,17 @@
       "name": "Shem Rock",
       "countryCode": null,
       "birthDate": "1993-11-04",
-      "record": "12-3-1",
+      "record": "12-4-1",
       "style": null,
-      "checkedAt": "2026-11-02T16:02:26.576Z"
+      "checkedAt": "2026-12-03T07:32:27.666Z"
     },
     "https://pflmma.com/wt-fighter/connor-hughes": {
       "name": "Connor Hughes",
       "countryCode": "GB",
       "birthDate": "1997-06-04",
-      "record": "12-3-0",
+      "record": "13-3-0",
       "style": null,
-      "checkedAt": "2026-11-02T16:02:26.576Z"
+      "checkedAt": "2026-12-03T07:32:27.666Z"
     },
     "https://pflmma.com/mena-fighter/alridah-alnemer": {
       "name": "Alridah Alnemer",
@@ -2750,7 +2750,7 @@
       "birthDate": "1998-11-08",
       "record": "7-2-0",
       "style": null,
-      "checkedAt": "2026-11-02T16:02:26.576Z"
+      "checkedAt": "2026-12-03T07:32:27.666Z"
     },
     "https://pflmma.com/africa-fighter/sephora-kiala": {
       "name": "Sephora Kiala",
@@ -2758,7 +2758,7 @@
       "birthDate": null,
       "record": "4-0-1",
       "style": null,
-      "checkedAt": "2026-11-02T16:02:26.576Z"
+      "checkedAt": "2026-12-03T07:32:27.666Z"
     },
     "https://pflmma.com/africa-fighter/ridouan-errami": {
       "name": "Ridouan Errami",
@@ -2766,7 +2766,7 @@
       "birthDate": null,
       "record": "5-0-0",
       "style": null,
-      "checkedAt": "2026-11-02T16:02:26.576Z"
+      "checkedAt": "2026-12-03T07:32:27.666Z"
     },
     "https://pflmma.com/wt-fighter/saygid-izagakhmaev": {
       "name": "Saygid Izagakhmaev",
@@ -2967,6 +2967,14 @@
       "record": "0-0-0",
       "style": null,
       "checkedAt": "2026-11-30T19:21:12.228Z"
+    },
+    "https://pflmma.com/wt-fighter/gocha-shainidze": {
+      "name": "Gocha Shainidze",
+      "countryCode": null,
+      "birthDate": null,
+      "record": "10-0-0",
+      "style": null,
+      "checkedAt": "2026-12-03T07:32:27.666Z"
     }
   }
 }
