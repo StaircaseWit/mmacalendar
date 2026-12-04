@@ -1,5 +1,5 @@
 {
-  "lastCheckedAt": "2026-11-30T19:21:12.228Z",
+  "lastCheckedAt": "2026-12-04T14:56:01.423Z",
   "fights": {
     "ufc-fight-night-september-12-2026::edgar chairez--tim elliott": [
       {
@@ -2139,6 +2139,19 @@
           "charles oliveira": "Charles Oliveira",
           "diego lopes": "Diego Lopes"
         }
+      },
+      {
+        "checkedAt": "2026-12-04T14:56:01.423Z",
+        "eventName": "UFC 335: Oliveira vs Lopes",
+        "sourceUrl": "https://www.bestfightodds.com/events/ufc-335-4394",
+        "odds": {
+          "charles oliveira": "-127",
+          "diego lopes": "+126"
+        },
+        "names": {
+          "charles oliveira": "Charles Oliveira",
+          "diego lopes": "Diego Lopes"
+        }
       }
     ],
     "ufc-335::alex pereira--sergei pavlovich": [
@@ -2227,6 +2240,19 @@
         "odds": {
           "alex pereira": "+163",
           "sergei pavlovich": "-163"
+        },
+        "names": {
+          "alex pereira": "Alex Pereira",
+          "sergei pavlovich": "Sergei Pavlovich"
+        }
+      },
+      {
+        "checkedAt": "2026-12-04T14:56:01.423Z",
+        "eventName": "UFC 335: Oliveira vs Lopes",
+        "sourceUrl": "https://www.bestfightodds.com/events/ufc-335-4394",
+        "odds": {
+          "alex pereira": "+163",
+          "sergei pavlovich": "-170"
         },
         "names": {
           "alex pereira": "Alex Pereira",
@@ -4958,6 +4984,19 @@
           "ian machado garry": "Ian Machado Garry",
           "yaroslav amosov": "Yaroslav Amosov"
         }
+      },
+      {
+        "checkedAt": "2026-12-04T14:56:01.423Z",
+        "eventName": "UFC Fight Night: Adesanya vs Kopylov",
+        "sourceUrl": "https://www.bestfightodds.com/events/ufc-saudi-arabia-4453",
+        "odds": {
+          "ian machado garry": "-150",
+          "yaroslav amosov": "+144"
+        },
+        "names": {
+          "ian machado garry": "Ian Machado Garry",
+          "yaroslav amosov": "Yaroslav Amosov"
+        }
       }
     ],
     "ufc-fight-night-february-06-2027::bogdan guskov--robert whittaker": [
@@ -5085,6 +5124,19 @@
           "bruno silva": "Bruno Silva",
           "jafel filho": "Jafel Filho"
         }
+      },
+      {
+        "checkedAt": "2026-12-04T14:56:01.423Z",
+        "eventName": "UFC Fight Night: Adesanya vs Kopylov",
+        "sourceUrl": "https://www.bestfightodds.com/events/ufc-saudi-arabia-4453",
+        "odds": {
+          "bruno silva": "+117",
+          "jafel filho": "-122"
+        },
+        "names": {
+          "bruno silva": "Bruno Silva",
+          "jafel filho": "Jafel Filho"
+        }
       }
     ],
     "ufc-fight-night-december-05-2026::ivan gnizditskiy--uran satybaldiev": [
@@ -5121,6 +5173,19 @@
         "odds": {
           "uran satybaldiev": "-132",
           "ivan gnizditskiy": "+127"
+        },
+        "names": {
+          "uran satybaldiev": "Uran Satybaldiev",
+          "ivan gnizditskiy": "Ivan Gnizditskiy"
+        }
+      },
+      {
+        "checkedAt": "2026-12-04T14:56:01.423Z",
+        "eventName": "UFC Fight Night: Adesanya vs Kopylov",
+        "sourceUrl": "https://www.bestfightodds.com/events/ufc-saudi-arabia-4453",
+        "odds": {
+          "uran satybaldiev": "-138",
+          "ivan gnizditskiy": "+133"
         },
         "names": {
           "uran satybaldiev": "Uran Satybaldiev",
@@ -5167,6 +5232,19 @@
           "marco tulio": "Marco Tulio",
           "junyong park": "JunYong Park"
         }
+      },
+      {
+        "checkedAt": "2026-12-04T14:56:01.423Z",
+        "eventName": "UFC Fight Night: Adesanya vs Kopylov",
+        "sourceUrl": "https://www.bestfightodds.com/events/ufc-saudi-arabia-4453",
+        "odds": {
+          "marco tulio": "-175",
+          "junyong park": "+163"
+        },
+        "names": {
+          "marco tulio": "Marco Tulio",
+          "junyong park": "JunYong Park"
+        }
       }
     ],
     "ufc-fight-night-december-05-2026::mahammadali osmanli--pavel andrusca": [
@@ -5202,6 +5280,19 @@
         "sourceUrl": "https://www.bestfightodds.com/events/ufc-saudi-arabia-4453",
         "odds": {
           "pavel andrusca": "-122",
+          "mahammadali osmanli": "+122"
+        },
+        "names": {
+          "pavel andrusca": "Pavel Andrusca",
+          "mahammadali osmanli": "Mahammadali Osmanli"
+        }
+      },
+      {
+        "checkedAt": "2026-12-04T14:56:01.423Z",
+        "eventName": "UFC Fight Night: Adesanya vs Kopylov",
+        "sourceUrl": "https://www.bestfightodds.com/events/ufc-saudi-arabia-4453",
+        "odds": {
+          "pavel andrusca": "-127",
           "mahammadali osmanli": "+122"
         },
         "names": {
@@ -5249,6 +5340,19 @@
           "modestino rodrigues": "Modestino Rodrigues",
           "matthieu duclos": "Matthieu Duclos"
         }
+      },
+      {
+        "checkedAt": "2026-12-04T14:56:01.423Z",
+        "eventName": "UFC Fight Night: Adesanya vs Kopylov",
+        "sourceUrl": "https://www.bestfightodds.com/events/ufc-saudi-arabia-4453",
+        "odds": {
+          "modestino rodrigues": "+113",
+          "matthieu duclos": "-117"
+        },
+        "names": {
+          "modestino rodrigues": "Modestino Rodrigues",
+          "matthieu duclos": "Matthieu Duclos"
+        }
       }
     ],
     "ufc-fight-night-december-05-2026::abdul hussein--hecher sosa": [
@@ -5285,6 +5389,19 @@
         "odds": {
           "abdul hussein": "-163",
           "hecher sosa": "+170"
+        },
+        "names": {
+          "abdul hussein": "Abdul Hussein",
+          "hecher sosa": "Hecher Sosa"
+        }
+      },
+      {
+        "checkedAt": "2026-12-04T14:56:01.423Z",
+        "eventName": "UFC Fight Night: Adesanya vs Kopylov",
+        "sourceUrl": "https://www.bestfightodds.com/events/ufc-saudi-arabia-4453",
+        "odds": {
+          "abdul hussein": "-175",
+          "hecher sosa": "+178"
         },
         "names": {
           "abdul hussein": "Abdul Hussein",
@@ -5359,6 +5476,19 @@
           "levan chokheli": "Levan Chokheli",
           "islam dulatov": "Islam Dulatov"
         }
+      },
+      {
+        "checkedAt": "2026-12-04T14:56:01.423Z",
+        "eventName": "UFC Fight Night: Adesanya vs Kopylov",
+        "sourceUrl": "https://www.bestfightodds.com/events/ufc-saudi-arabia-4453",
+        "odds": {
+          "levan chokheli": "+144",
+          "islam dulatov": "-150"
+        },
+        "names": {
+          "levan chokheli": "Levan Chokheli",
+          "islam dulatov": "Islam Dulatov"
+        }
       }
     ],
     "ufc-fight-night-december-05-2026::akbar abdullaev--mairon santos": [
@@ -5382,6 +5512,19 @@
         "odds": {
           "mairon santos": "+285",
           "akbar abdullaev": "-295"
+        },
+        "names": {
+          "mairon santos": "Mairon Santos",
+          "akbar abdullaev": "Akbar Abdullaev"
+        }
+      },
+      {
+        "checkedAt": "2026-12-04T14:56:01.423Z",
+        "eventName": "UFC Fight Night: Adesanya vs Kopylov",
+        "sourceUrl": "https://www.bestfightodds.com/events/ufc-saudi-arabia-4453",
+        "odds": {
+          "mairon santos": "+270",
+          "akbar abdullaev": "-285"
         },
         "names": {
           "mairon santos": "Mairon Santos",
@@ -5428,6 +5571,19 @@
           "magomed tuchalov": "Magomed Tuchalov",
           "ion cutelaba": "Ion Cutelaba"
         }
+      },
+      {
+        "checkedAt": "2026-12-04T14:56:01.423Z",
+        "eventName": "UFC Fight Night: Adesanya vs Kopylov",
+        "sourceUrl": "https://www.bestfightodds.com/events/ufc-saudi-arabia-4453",
+        "odds": {
+          "magomed tuchalov": "-163",
+          "ion cutelaba": "+156"
+        },
+        "names": {
+          "magomed tuchalov": "Magomed Tuchalov",
+          "ion cutelaba": "Ion Cutelaba"
+        }
       }
     ],
     "ufc-fight-night-december-05-2026::gabriel santos--luke riley": [
@@ -5451,6 +5607,19 @@
         "odds": {
           "luke riley": "-117",
           "gabriel santos": "+116"
+        },
+        "names": {
+          "luke riley": "Luke Riley",
+          "gabriel santos": "Gabriel Santos"
+        }
+      },
+      {
+        "checkedAt": "2026-12-04T14:56:01.423Z",
+        "eventName": "UFC Fight Night: Adesanya vs Kopylov",
+        "sourceUrl": "https://www.bestfightodds.com/events/ufc-saudi-arabia-4453",
+        "odds": {
+          "luke riley": "-117",
+          "gabriel santos": "+113"
         },
         "names": {
           "luke riley": "Luke Riley",
@@ -5484,6 +5653,19 @@
           "mateusz rebecki": "Mateusz Rębecki",
           "elves brener": "Elves Brener"
         }
+      },
+      {
+        "checkedAt": "2026-12-04T14:56:01.423Z",
+        "eventName": "UFC Fight Night: Adesanya vs Kopylov",
+        "sourceUrl": "https://www.bestfightodds.com/events/ufc-saudi-arabia-4453",
+        "odds": {
+          "mateusz rebecki": "-133",
+          "elves brener": "+127"
+        },
+        "names": {
+          "mateusz rebecki": "Mateusz Rębecki",
+          "elves brener": "Elves Brener"
+        }
       }
     ],
     "ufc-fight-night-january-23-2027::gabriel bonfim--sean brady": [
@@ -5498,6 +5680,156 @@
         "names": {
           "sean brady": "Sean Brady",
           "gabriel bonfim": "Gabriel Bonfim"
+        }
+      }
+    ],
+    "ufc-fight-night-december-05-2026::anvarbek daniyalbekov--robert bryczek": [
+      {
+        "checkedAt": "2026-12-04T14:56:01.423Z",
+        "eventName": "UFC Fight Night: Adesanya vs Kopylov",
+        "sourceUrl": "https://www.bestfightodds.com/events/ufc-saudi-arabia-4453",
+        "odds": {
+          "anvarbek daniyalbekov": "-270",
+          "robert bryczek": "+257"
+        },
+        "names": {
+          "anvarbek daniyalbekov": "Anvarbek Daniyalbekov",
+          "robert bryczek": "Robert Bryczek"
+        }
+      }
+    ],
+    "ufc-fight-night-december-05-2026::israel adesanya--roman kopylov": [
+      {
+        "checkedAt": "2026-12-04T14:56:01.423Z",
+        "eventName": "UFC Fight Night: Adesanya vs Kopylov",
+        "sourceUrl": "https://www.bestfightodds.com/events/ufc-saudi-arabia-4453",
+        "odds": {
+          "israel adesanya": "-163",
+          "roman kopylov": "+152"
+        },
+        "names": {
+          "israel adesanya": "Israel Adesanya",
+          "roman kopylov": "Roman Kopylov"
+        }
+      }
+    ],
+    "ufc-335::junior tafa--quentin pasley": [
+      {
+        "checkedAt": "2026-12-04T14:56:01.423Z",
+        "eventName": "UFC 335: Oliveira vs Lopes",
+        "sourceUrl": "https://www.bestfightodds.com/events/ufc-335-4394",
+        "odds": {
+          "quentin pasley": "-317",
+          "junior tafa": "+300"
+        },
+        "names": {
+          "quentin pasley": "Quentin Pasley",
+          "junior tafa": "Junior Tafa"
+        }
+      }
+    ],
+    "ufc-335::jacqueline cavalcanti--michelle montague": [
+      {
+        "checkedAt": "2026-12-04T14:56:01.423Z",
+        "eventName": "UFC 335: Oliveira vs Lopes",
+        "sourceUrl": "https://www.bestfightodds.com/events/ufc-335-4394",
+        "odds": {
+          "jacqueline cavalcanti": "+122",
+          "michelle montague": "-127"
+        },
+        "names": {
+          "jacqueline cavalcanti": "Jacqueline Cavalcanti",
+          "michelle montague": "Michelle Montague"
+        }
+      }
+    ],
+    "ufc-335::nilson rojas--roque conceicao": [
+      {
+        "checkedAt": "2026-12-04T14:56:01.423Z",
+        "eventName": "UFC 335: Oliveira vs Lopes",
+        "sourceUrl": "https://www.bestfightodds.com/events/ufc-335-4393",
+        "odds": {
+          "roque conceicao": "-213",
+          "nilson rojas": "+203"
+        },
+        "names": {
+          "roque conceicao": "Roque Conceicao",
+          "nilson rojas": "Nilson Rojas"
+        }
+      }
+    ],
+    "ufc-335::chase hooper--chris padilla": [
+      {
+        "checkedAt": "2026-12-04T14:56:01.423Z",
+        "eventName": "UFC 335: Oliveira vs Lopes",
+        "sourceUrl": "https://www.bestfightodds.com/events/ufc-335-4393",
+        "odds": {
+          "chase hooper": "+203",
+          "chris padilla": "-213"
+        },
+        "names": {
+          "chase hooper": "Chase Hooper",
+          "chris padilla": "Chris Padilla"
+        }
+      }
+    ],
+    "ufc-335::chris gutierrez--cody haddon": [
+      {
+        "checkedAt": "2026-12-04T14:56:01.423Z",
+        "eventName": "UFC 335: Oliveira vs Lopes",
+        "sourceUrl": "https://www.bestfightodds.com/events/ufc-335-4393",
+        "odds": {
+          "chris gutierrez": "+285",
+          "cody haddon": "-300"
+        },
+        "names": {
+          "chris gutierrez": "Chris Gutierrez",
+          "cody haddon": "Cody Haddon"
+        }
+      }
+    ],
+    "ufc-335::brandon moreno--charles johnson": [
+      {
+        "checkedAt": "2026-12-04T14:56:01.423Z",
+        "eventName": "UFC 335: Oliveira vs Lopes",
+        "sourceUrl": "https://www.bestfightodds.com/events/ufc-335-4394",
+        "odds": {
+          "brandon moreno": "-205",
+          "charles johnson": "+203"
+        },
+        "names": {
+          "brandon moreno": "Brandon Moreno",
+          "charles johnson": "Charles Johnson"
+        }
+      }
+    ],
+    "ufc-335::chris ewert--damian pinas": [
+      {
+        "checkedAt": "2026-12-04T14:56:01.423Z",
+        "eventName": "UFC 335: Oliveira vs Lopes",
+        "sourceUrl": "https://www.bestfightodds.com/events/ufc-335-4394",
+        "odds": {
+          "damian pinas": "-525",
+          "chris ewert": "+500"
+        },
+        "names": {
+          "damian pinas": "Damian Pinas",
+          "chris ewert": "Chris Ewert"
+        }
+      }
+    ],
+    "ufc-335::ethyn ewing--kyler phillips": [
+      {
+        "checkedAt": "2026-12-04T14:56:01.423Z",
+        "eventName": "UFC 335: Oliveira vs Lopes",
+        "sourceUrl": "https://www.bestfightodds.com/events/ufc-335-4394",
+        "odds": {
+          "kyler phillips": "+230",
+          "ethyn ewing": "-233"
+        },
+        "names": {
+          "kyler phillips": "Kyler Phillips",
+          "ethyn ewing": "Ethyn Ewing"
         }
       }
     ]

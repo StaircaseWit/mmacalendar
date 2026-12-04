@@ -619,9 +619,9 @@
     "https://www.ufc.com/athlete/roman-kopylov": {
       "birthDate": "1992-05-04",
       "familyName": "Kopylov",
-      "record": "15-5-0",
+      "record": "16-5-0",
       "fightingStyle": null,
-      "checkedAt": "2026-09-28T14:01:47.609Z"
+      "checkedAt": "2026-12-04T14:56:01.423Z"
     },
     "https://www.ufc.com/athlete/imanol-rodriguez": {
       "birthDate": "1999-11-15",
@@ -1148,40 +1148,12 @@
       "fightingStyle": "Boxer",
       "checkedAt": "2026-11-02T16:02:26.576Z"
     },
-    "https://www.ufc.com/athlete/valter-walker": {
-      "birthDate": "1997-12-14",
-      "familyName": "Walker",
-      "record": "16-1-0",
-      "fightingStyle": "MMA",
-      "checkedAt": "2026-09-13T08:04:44.499Z"
-    },
-    "https://www.ufc.com/athlete/dustin-jacoby": {
-      "birthDate": "1988-04-04",
-      "familyName": "Jacoby",
-      "record": "22-10-1",
-      "fightingStyle": "Freestyle",
-      "checkedAt": "2026-09-13T08:04:44.499Z"
-    },
-    "https://www.ufc.com/athlete/muhammad-said": {
-      "birthDate": "1996-01-10",
-      "familyName": "Saidov",
-      "record": "10-0-0",
-      "fightingStyle": "Striker",
-      "checkedAt": "2026-09-13T08:04:44.499Z"
-    },
     "https://www.ufc.com/athlete/sam-patterson": {
       "birthDate": "1996-04-30",
       "familyName": "Patterson",
       "record": "15-3-1",
       "fightingStyle": "MMA",
       "checkedAt": "2026-11-27T16:44:11.269Z"
-    },
-    "https://www.ufc.com/athlete/santiago-ponzinibbio": {
-      "birthDate": "1986-09-26",
-      "familyName": "Ponzinibbio",
-      "record": "31-10-0",
-      "fightingStyle": "Striker",
-      "checkedAt": "2026-09-13T08:04:44.499Z"
     },
     "https://www.ufc.com/athlete/magomed-tuchalov": {
       "birthDate": "1999-12-30",
@@ -1204,13 +1176,6 @@
       "fightingStyle": "Wrestling",
       "checkedAt": "2026-10-21T11:55:56.716Z"
     },
-    "https://www.ufc.com/athlete/cody-gibson": {
-      "birthDate": "1987-09-11",
-      "familyName": "Gibson",
-      "record": "22-13-0",
-      "fightingStyle": "MMA",
-      "checkedAt": "2026-09-13T08:04:44.499Z"
-    },
     "https://www.ufc.com/athlete/abdul-hussein": {
       "birthDate": "1997-08-02",
       "familyName": "Hussein",
@@ -1218,26 +1183,12 @@
       "fightingStyle": "Brazilian Jiu-Jitsu",
       "checkedAt": "2026-12-03T07:32:27.666Z"
     },
-    "https://www.ufc.com/athlete/magomed-ankalaev": {
-      "birthDate": "1992-06-02",
-      "familyName": "Ankalaev",
-      "record": "22-2-1",
-      "fightingStyle": "MMA",
-      "checkedAt": "2026-09-13T08:04:44.499Z"
-    },
     "https://www.ufc.com/athlete/bogdan-guskov": {
       "birthDate": "1992-09-12",
       "familyName": "Guskov",
       "record": "18-3-0",
       "fightingStyle": "MMA",
       "checkedAt": "2026-11-27T16:44:11.269Z"
-    },
-    "https://www.ufc.com/athlete/steve-erceg": {
-      "birthDate": "1995-07-27",
-      "familyName": "Erceg",
-      "record": "14-5-0",
-      "fightingStyle": "MMA",
-      "checkedAt": "2026-09-13T08:04:44.499Z"
     },
     "https://www.ufc.com/athlete/magomed-zaynukov": {
       "birthDate": "1995-01-02",
@@ -1253,13 +1204,6 @@
       "fightingStyle": "Striker",
       "checkedAt": "2026-10-21T11:55:56.716Z"
     },
-    "https://www.ufc.com/athlete/damian-rzepecki": {
-      "birthDate": "2001-11-23",
-      "familyName": "Rzepecki",
-      "record": "10-1-0",
-      "fightingStyle": "Wrestling",
-      "checkedAt": "2026-09-13T08:04:44.499Z"
-    },
     "https://www.ufc.com/athlete/rizvan-kuniev": {
       "birthDate": "1992-03-10",
       "familyName": "Kuniev",
@@ -1267,26 +1211,12 @@
       "fightingStyle": null,
       "checkedAt": "2026-10-21T11:55:56.716Z"
     },
-    "https://www.ufc.com/athlete/tyrell-fortune": {
-      "birthDate": "1990-07-04",
-      "familyName": "Fortune",
-      "record": "18-4-0",
-      "fightingStyle": null,
-      "checkedAt": "2026-09-13T08:04:44.499Z"
-    },
     "https://www.ufc.com/athlete/abubakar-vagaev": {
       "birthDate": "1993-04-14",
       "familyName": "Vagaev",
       "record": "25-4-0",
       "fightingStyle": null,
       "checkedAt": "2026-10-23T11:44:22.443Z"
-    },
-    "https://www.ufc.com/athlete/saygid-izagakhmaev": {
-      "birthDate": "1994-09-03",
-      "familyName": "Izagakhmaev",
-      "record": "22-4-0",
-      "fightingStyle": "Sambo",
-      "checkedAt": "2026-09-13T08:04:44.499Z"
     },
     "https://www.ufc.com/athlete/ismael-bonfim": {
       "birthDate": "1995-12-28",
@@ -1299,55 +1229,6 @@
       "birthDate": "1997-09-17",
       "familyName": "Sola",
       "record": "13-1-1",
-      "fightingStyle": "Karate",
-      "checkedAt": "2026-09-13T08:04:44.499Z"
-    },
-    "https://www.ufc.com/athlete/tofiq-musayev": {
-      "birthDate": "1989-12-15",
-      "familyName": "Musayev",
-      "record": "24-6-0",
-      "fightingStyle": "Kickboxer",
-      "checkedAt": "2026-09-13T08:04:44.499Z"
-    },
-    "https://www.ufc.com/athlete/michael-oliveira": {
-      "birthDate": "1998-01-21",
-      "familyName": "Oliveira",
-      "record": "10-0-0",
-      "fightingStyle": "Kickboxer",
-      "checkedAt": "2026-09-13T08:04:44.499Z"
-    },
-    "https://www.ufc.com/athlete/oban-elliott": {
-      "birthDate": "1997-12-19",
-      "familyName": "Elliott",
-      "record": "12-5-0",
-      "fightingStyle": "MMA",
-      "checkedAt": "2026-09-13T08:04:44.499Z"
-    },
-    "https://www.ufc.com/athlete/borislav-nikolic": {
-      "birthDate": "1993-01-29",
-      "familyName": "Nikolic",
-      "record": "17-2-0",
-      "fightingStyle": null,
-      "checkedAt": "2026-09-13T08:04:44.499Z"
-    },
-    "https://www.ufc.com/athlete/mark-vologdin": {
-      "birthDate": "2000-04-18",
-      "familyName": "Vologdin",
-      "record": "12-5-2",
-      "fightingStyle": "Karate",
-      "checkedAt": "2026-09-13T08:04:44.499Z"
-    },
-    "https://www.ufc.com/athlete/dennis-buzukja": {
-      "birthDate": "1997-10-01",
-      "familyName": "Buzukja",
-      "record": "12-7-0",
-      "fightingStyle": "MMA",
-      "checkedAt": "2026-09-13T08:04:44.499Z"
-    },
-    "https://www.ufc.com/athlete/bogdan-grad": {
-      "birthDate": "1995-09-28",
-      "familyName": "Grad",
-      "record": "16-4-0",
       "fightingStyle": "Karate",
       "checkedAt": "2026-09-13T08:04:44.499Z"
     },
@@ -1365,47 +1246,12 @@
       "fightingStyle": "Brazilian Jiu-Jitsu",
       "checkedAt": "2026-12-03T07:32:27.666Z"
     },
-    "https://www.ufc.com/athlete/kyle-prepolec": {
-      "birthDate": "1989-08-30",
-      "familyName": "Prepolec",
-      "record": "18-11-0",
-      "fightingStyle": "Grappler",
-      "checkedAt": "2026-09-13T08:04:44.499Z"
-    },
-    "https://www.ufc.com/athlete/hailey-cowan": {
-      "birthDate": "1992-02-12",
-      "familyName": "Cowan",
-      "record": "7-6-0",
-      "fightingStyle": "Freestyle",
-      "checkedAt": "2026-09-13T08:04:44.499Z"
-    },
-    "https://www.ufc.com/athlete/jovan-leka": {
-      "birthDate": "2002-03-15",
-      "familyName": "Leka",
-      "record": "14-2-0",
-      "fightingStyle": "Striker",
-      "checkedAt": "2026-09-13T08:04:44.499Z"
-    },
-    "https://www.ufc.com/athlete/alexander-poppeck": {
-      "birthDate": "1992-04-06",
-      "familyName": "Poppeck",
-      "record": "21-6-0",
-      "fightingStyle": null,
-      "checkedAt": "2026-09-13T08:04:44.499Z"
-    },
     "https://www.ufc.com/athlete/marina-spasic": {
       "birthDate": "1994-07-11",
       "familyName": "Spasic",
       "record": "7-2-0",
       "fightingStyle": "Striker",
       "checkedAt": "2026-12-03T07:32:27.666Z"
-    },
-    "https://www.ufc.com/athlete/stephanie-bruna-luciano": {
-      "birthDate": "1999-12-16",
-      "familyName": "Bruna Luciano",
-      "record": "8-2-1",
-      "fightingStyle": "Muay Thai",
-      "checkedAt": "2026-09-13T08:04:44.499Z"
     },
     "https://www.ufc.com/athlete/uros-medic": {
       "birthDate": "1993-04-25",
@@ -1414,40 +1260,12 @@
       "fightingStyle": "MMA",
       "checkedAt": "2026-11-13T14:39:03.976Z"
     },
-    "https://www.ufc.com/athlete/aleksandar-rakic": {
-      "birthDate": "1992-02-06",
-      "familyName": "Rakic",
-      "record": "15-6-0",
-      "fightingStyle": "Freestyle",
-      "checkedAt": "2026-09-13T08:04:44.499Z"
-    },
     "https://www.ufc.com/athlete/daniel-rodriguez": {
       "birthDate": "1986-12-31",
       "familyName": "Rodriguez",
       "record": "20-6-0",
       "fightingStyle": "Freestyle",
       "checkedAt": "2026-11-30T19:21:12.228Z"
-    },
-    "https://www.ufc.com/athlete/jan-blachowicz": {
-      "birthDate": "1983-02-24",
-      "familyName": "Blachowicz",
-      "record": "29-12-2",
-      "fightingStyle": "MMA",
-      "checkedAt": "2026-09-13T08:04:44.499Z"
-    },
-    "https://www.ufc.com/athlete/marcin-tybura": {
-      "birthDate": "1985-11-09",
-      "familyName": "Tybura",
-      "record": "27-12-0",
-      "fightingStyle": "MMA",
-      "checkedAt": "2026-09-13T08:04:44.499Z"
-    },
-    "https://www.ufc.com/athlete/dusko-todorovic": {
-      "birthDate": "1994-05-19",
-      "familyName": "Todorovic",
-      "record": "13-7-0",
-      "fightingStyle": "MMA",
-      "checkedAt": "2026-09-13T08:04:44.499Z"
     },
     "https://www.ufc.com/athlete/robert-valentin-frey": {
       "birthDate": "1995-03-31",
@@ -1462,13 +1280,6 @@
       "record": "14-4-0",
       "fightingStyle": "Boxer",
       "checkedAt": "2026-12-03T07:32:27.666Z"
-    },
-    "https://www.ufc.com/athlete/milos-janicic": {
-      "birthDate": "1997-05-03",
-      "familyName": "Janicic",
-      "record": "19-4-0",
-      "fightingStyle": "Boxing",
-      "checkedAt": "2026-09-13T08:04:44.499Z"
     },
     "https://www.ufc.com/athlete/noah-gugnon": {
       "birthDate": "2000-10-18",
@@ -2464,26 +2275,12 @@
       "fightingStyle": "MMA",
       "checkedAt": "2026-09-13T08:10:04.621Z"
     },
-    "https://www.ufc.com/athlete/ludovit-klein": {
-      "birthDate": "1995-02-22",
-      "familyName": "Klein",
-      "record": "24-6-1",
-      "fightingStyle": "Boxing",
-      "checkedAt": "2026-09-13T08:10:04.621Z"
-    },
     "https://www.ufc.com/athlete/gilbert-urbina": {
       "birthDate": "1996-04-05",
       "familyName": "Urbina",
       "record": "8-5-0",
       "fightingStyle": "MMA",
       "checkedAt": "2026-11-27T16:44:11.269Z"
-    },
-    "https://www.ufc.com/athlete/mike-davis": {
-      "birthDate": "1992-10-07",
-      "familyName": "Davis",
-      "record": "12-4-0",
-      "fightingStyle": "MMA",
-      "checkedAt": "2026-09-13T08:10:04.621Z"
     },
     "https://www.ufc.com/athlete/chidi-njokuani": {
       "birthDate": "1988-12-31",
@@ -3150,13 +2947,6 @@
       "fightingStyle": "Freestyle",
       "checkedAt": "2026-11-27T16:44:11.269Z"
     },
-    "https://www.ufc.com/athlete/shara-magomedov": {
-      "birthDate": "1994-05-16",
-      "familyName": "Magomedov",
-      "record": "17-1-0",
-      "fightingStyle": null,
-      "checkedAt": "2026-12-03T07:32:27.666Z"
-    },
     "https://www.ufc.com/athlete/israel-adesanya": {
       "birthDate": "1989-07-22",
       "familyName": "Adesanya",
@@ -3316,13 +3106,6 @@
       "familyName": "Ewing",
       "record": "10-2-0",
       "fightingStyle": "MMA",
-      "checkedAt": "2026-12-03T07:32:27.666Z"
-    },
-    "https://www.ufc.com/athlete/baisangur-susurkaev": {
-      "birthDate": "2001-01-08",
-      "familyName": "Susurkaev",
-      "record": "12-0-0",
-      "fightingStyle": "Striker",
       "checkedAt": "2026-12-03T07:32:27.666Z"
     },
     "https://www.ufc.com/athlete/louis-lee-scott": {
@@ -3590,6 +3373,13 @@
       "record": "22-6-2",
       "fightingStyle": "Freestyle",
       "checkedAt": "2026-12-03T07:32:27.666Z"
+    },
+    "https://www.ufc.com/athlete/christopher-ewert": {
+      "birthDate": "1993-09-06",
+      "familyName": "Ewert",
+      "record": "7-1-0",
+      "fightingStyle": "Striker",
+      "checkedAt": "2026-12-04T14:56:01.423Z"
     }
   }
 }

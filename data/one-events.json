@@ -12259,9 +12259,25 @@
         "redAge": 30,
         "redRecord": "2-0-0",
         "blueAge": 28,
-        "redOdds": null,
-        "blueOdds": null,
-        "oddsHistory": []
+        "redOdds": "-120",
+        "blueOdds": "-110",
+        "oddsHistory": [
+          {
+            "checkedAt": "2026-12-04T14:56:01.423Z",
+            "eventName": "ONE Friday Fights 181 & The Inner Circle 41",
+            "sourceUrl": "https://www.bestfightodds.com/events/one-friday-fights-181-4482",
+            "promotion": "one",
+            "eventId": "6a968cef10c90c3a3d15f993",
+            "odds": {
+              "oliver axelsson": "-120",
+              "eduard khubezhov": "-110"
+            },
+            "names": {
+              "oliver axelsson": "Oliver Axelsson",
+              "eduard khubezhov": "Eduard Khubezhov"
+            }
+          }
+        ]
       },
       {
         "redName": "Kumanthong Jitmuangnon",
@@ -12287,9 +12303,25 @@
         "blueCountry": "United States",
         "blueAge": 22,
         "blueRecord": "1-1-0",
-        "redOdds": null,
-        "blueOdds": null,
-        "oddsHistory": []
+        "redOdds": "-188",
+        "blueOdds": "+140",
+        "oddsHistory": [
+          {
+            "checkedAt": "2026-12-04T14:56:01.423Z",
+            "eventName": "ONE Friday Fights 181 & The Inner Circle 41",
+            "sourceUrl": "https://www.bestfightodds.com/events/one-friday-fights-181-4482",
+            "promotion": "one",
+            "eventId": "6a968cef10c90c3a3d15f993",
+            "odds": {
+              "oscar marquez": "-188",
+              "julian mayorga": "+140"
+            },
+            "names": {
+              "oscar marquez": "Oscar Marquez",
+              "julian mayorga": "Julian Mayorga"
+            }
+          }
+        ]
       },
       {
         "redName": "Walid Sakhraji",
@@ -12305,13 +12337,29 @@
         "blueAge": 20,
         "blueRecord": "5-1-0",
         "blueStyle": "Striker",
-        "redOdds": null,
-        "blueOdds": null,
-        "oddsHistory": []
+        "redOdds": "+240",
+        "blueOdds": "-350",
+        "oddsHistory": [
+          {
+            "checkedAt": "2026-12-04T14:56:01.423Z",
+            "eventName": "ONE Friday Fights 181 & The Inner Circle 41",
+            "sourceUrl": "https://www.bestfightodds.com/events/one-friday-fights-181-4482",
+            "promotion": "one",
+            "eventId": "6a968cef10c90c3a3d15f993",
+            "odds": {
+              "walid sakhraji": "+240",
+              "kosei yoshida": "-350"
+            },
+            "names": {
+              "walid sakhraji": "Walid Sakhraji",
+              "kosei yoshida": "Kosei Yoshida"
+            }
+          }
+        ]
       },
       {
-        "redName": "Panpayak Jitmuangnon",
-        "blueName": "Lamnamoonlek TDed99",
+        "redName": "Lamnamoonlek TDed99",
+        "blueName": "Panpayak Jitmuangnon",
         "details": "Flyweight Kickboxing",
         "redProfileUrl": "https://www.onefc.com/athletes/panpayak/",
         "blueProfileUrl": "https://www.onefc.com/athletes/lamnamoonlek-tded99/",
@@ -12323,9 +12371,25 @@
         "blueAge": 28,
         "blueRecord": "4-2-0",
         "blueStyle": "Striker",
-        "redOdds": null,
-        "blueOdds": null,
-        "oddsHistory": []
+        "redOdds": "-120",
+        "blueOdds": "-110",
+        "oddsHistory": [
+          {
+            "checkedAt": "2026-12-04T14:56:01.423Z",
+            "eventName": "ONE Friday Fights 181 & The Inner Circle 41",
+            "sourceUrl": "https://www.bestfightodds.com/events/one-friday-fights-181-4482",
+            "promotion": "one",
+            "eventId": "6a968cef10c90c3a3d15f993",
+            "odds": {
+              "lamnamoonlek tded99": "-120",
+              "panpayak jitmuangnon": "-110"
+            },
+            "names": {
+              "lamnamoonlek tded99": "Lamnamoonlek TDed99",
+              "panpayak jitmuangnon": "Panpayak Jitmuangnon"
+            }
+          }
+        ]
       },
       {
         "redName": "Gingsanglek Wor Kumchamnarn",
@@ -12341,9 +12405,25 @@
         "blueAge": 23,
         "blueRecord": "5-3-0",
         "blueStyle": "Striker",
-        "redOdds": null,
-        "blueOdds": null,
-        "oddsHistory": []
+        "redOdds": "-163",
+        "blueOdds": "+120",
+        "oddsHistory": [
+          {
+            "checkedAt": "2026-12-04T14:56:01.423Z",
+            "eventName": "ONE Friday Fights 181 & The Inner Circle 41",
+            "sourceUrl": "https://www.bestfightodds.com/events/one-friday-fights-181-4482",
+            "promotion": "one",
+            "eventId": "6a968cef10c90c3a3d15f993",
+            "odds": {
+              "gingsanglek wor kumchamnarn": "-163",
+              "petmuangsri tded99": "+120"
+            },
+            "names": {
+              "gingsanglek wor kumchamnarn": "Gingsanglek Wor Kumchamnarn",
+              "petmuangsri tded99": "Petmuangsri TDed99"
+            }
+          }
+        ]
       },
       {
         "redName": "Yonis Anane",
@@ -12359,9 +12439,25 @@
         "blueAge": 20,
         "blueRecord": "2-3-0",
         "blueStyle": "Striker",
-        "redOdds": null,
-        "blueOdds": null,
-        "oddsHistory": []
+        "redOdds": "-138",
+        "blueOdds": "+105",
+        "oddsHistory": [
+          {
+            "checkedAt": "2026-12-04T14:56:01.423Z",
+            "eventName": "ONE Friday Fights 181 & The Inner Circle 41",
+            "sourceUrl": "https://www.bestfightodds.com/events/one-friday-fights-181-4482",
+            "promotion": "one",
+            "eventId": "6a968cef10c90c3a3d15f993",
+            "odds": {
+              "yonis anane": "-138",
+              "abdessamie rhenimi": "+105"
+            },
+            "names": {
+              "yonis anane": "Yonis Anane",
+              "abdessamie rhenimi": "Abdessamie Rhenimi"
+            }
+          }
+        ]
       },
       {
         "redName": "Cherry Duangjaiphor",
@@ -12390,9 +12486,25 @@
         "redStyle": "Striker",
         "blueAge": 31,
         "blueStyle": "Striker",
-        "redOdds": null,
-        "blueOdds": null,
-        "oddsHistory": []
+        "redOdds": "-188",
+        "blueOdds": "+140",
+        "oddsHistory": [
+          {
+            "checkedAt": "2026-12-04T14:56:01.423Z",
+            "eventName": "ONE Friday Fights 181 & The Inner Circle 41",
+            "sourceUrl": "https://www.bestfightodds.com/events/one-friday-fights-181-4482",
+            "promotion": "one",
+            "eventId": "6a968cef10c90c3a3d15f993",
+            "odds": {
+              "ilyas musaev": "-188",
+              "lauri suomela": "+140"
+            },
+            "names": {
+              "ilyas musaev": "Ilyas Musaev",
+              "lauri suomela": "Lauri Suomela"
+            }
+          }
+        ]
       }
     ],
     "detailsUrl": "https://www.onefc.com/events/one-friday-fights-181/"
@@ -12716,7 +12828,7 @@
       {
         "redName": "Avazbek Kholmirzaev",
         "blueName": "Yuya Wakamatsu",
-        "details": "Flyweight MMA World Championship",
+        "details": "Flyweight World Championship",
         "redProfileUrl": "https://www.onefc.com/athletes/avazbek-kholmirzaev/",
         "blueProfileUrl": "https://www.onefc.com/athletes/yuya-wakamatsu/",
         "redCountry": "Uzbekistan",

@@ -1,5 +1,5 @@
 {
-  "lastCheckedAt": "2026-11-30T19:21:12.228Z",
+  "lastCheckedAt": "2026-12-04T14:56:01.423Z",
   "fights": {
     "one::693657db2fbf6a23229602bf::selina flores--stamp fairtex": [
       {
@@ -4717,6 +4717,125 @@
         "names": {
           "sora tanazawa": "Sora Tanazawa",
           "shosuke iwanaga": "Shosuke Iwanaga"
+        }
+      }
+    ],
+    "one::6a968cef10c90c3a3d15f993::eduard khubezhov--oliver axelsson": [
+      {
+        "checkedAt": "2026-12-04T14:56:01.423Z",
+        "eventName": "ONE Friday Fights 181 & The Inner Circle 41",
+        "sourceUrl": "https://www.bestfightodds.com/events/one-friday-fights-181-4482",
+        "promotion": "one",
+        "eventId": "6a968cef10c90c3a3d15f993",
+        "odds": {
+          "oliver axelsson": "-120",
+          "eduard khubezhov": "-110"
+        },
+        "names": {
+          "oliver axelsson": "Oliver Axelsson",
+          "eduard khubezhov": "Eduard Khubezhov"
+        }
+      }
+    ],
+    "one::6a968cef10c90c3a3d15f993::julian mayorga--oscar marquez": [
+      {
+        "checkedAt": "2026-12-04T14:56:01.423Z",
+        "eventName": "ONE Friday Fights 181 & The Inner Circle 41",
+        "sourceUrl": "https://www.bestfightodds.com/events/one-friday-fights-181-4482",
+        "promotion": "one",
+        "eventId": "6a968cef10c90c3a3d15f993",
+        "odds": {
+          "oscar marquez": "-188",
+          "julian mayorga": "+140"
+        },
+        "names": {
+          "oscar marquez": "Oscar Marquez",
+          "julian mayorga": "Julian Mayorga"
+        }
+      }
+    ],
+    "one::6a968cef10c90c3a3d15f993::kosei yoshida--walid sakhraji": [
+      {
+        "checkedAt": "2026-12-04T14:56:01.423Z",
+        "eventName": "ONE Friday Fights 181 & The Inner Circle 41",
+        "sourceUrl": "https://www.bestfightodds.com/events/one-friday-fights-181-4482",
+        "promotion": "one",
+        "eventId": "6a968cef10c90c3a3d15f993",
+        "odds": {
+          "walid sakhraji": "+240",
+          "kosei yoshida": "-350"
+        },
+        "names": {
+          "walid sakhraji": "Walid Sakhraji",
+          "kosei yoshida": "Kosei Yoshida"
+        }
+      }
+    ],
+    "one::6a968cef10c90c3a3d15f993::lamnamoonlek tded99--panpayak jitmuangnon": [
+      {
+        "checkedAt": "2026-12-04T14:56:01.423Z",
+        "eventName": "ONE Friday Fights 181 & The Inner Circle 41",
+        "sourceUrl": "https://www.bestfightodds.com/events/one-friday-fights-181-4482",
+        "promotion": "one",
+        "eventId": "6a968cef10c90c3a3d15f993",
+        "odds": {
+          "lamnamoonlek tded99": "-120",
+          "panpayak jitmuangnon": "-110"
+        },
+        "names": {
+          "lamnamoonlek tded99": "Lamnamoonlek TDed99",
+          "panpayak jitmuangnon": "Panpayak Jitmuangnon"
+        }
+      }
+    ],
+    "one::6a968cef10c90c3a3d15f993::gingsanglek wor kumchamnarn--petmuangsri tded99": [
+      {
+        "checkedAt": "2026-12-04T14:56:01.423Z",
+        "eventName": "ONE Friday Fights 181 & The Inner Circle 41",
+        "sourceUrl": "https://www.bestfightodds.com/events/one-friday-fights-181-4482",
+        "promotion": "one",
+        "eventId": "6a968cef10c90c3a3d15f993",
+        "odds": {
+          "gingsanglek wor kumchamnarn": "-163",
+          "petmuangsri tded99": "+120"
+        },
+        "names": {
+          "gingsanglek wor kumchamnarn": "Gingsanglek Wor Kumchamnarn",
+          "petmuangsri tded99": "Petmuangsri TDed99"
+        }
+      }
+    ],
+    "one::6a968cef10c90c3a3d15f993::abdessamie rhenimi--yonis anane": [
+      {
+        "checkedAt": "2026-12-04T14:56:01.423Z",
+        "eventName": "ONE Friday Fights 181 & The Inner Circle 41",
+        "sourceUrl": "https://www.bestfightodds.com/events/one-friday-fights-181-4482",
+        "promotion": "one",
+        "eventId": "6a968cef10c90c3a3d15f993",
+        "odds": {
+          "yonis anane": "-138",
+          "abdessamie rhenimi": "+105"
+        },
+        "names": {
+          "yonis anane": "Yonis Anane",
+          "abdessamie rhenimi": "Abdessamie Rhenimi"
+        }
+      }
+    ],
+    "one::6a968cef10c90c3a3d15f993::ilyas musaev--lauri suomela": [
+      {
+        "checkedAt": "2026-12-04T14:56:01.423Z",
+        "eventName": "ONE Friday Fights 181 & The Inner Circle 41",
+        "sourceUrl": "https://www.bestfightodds.com/events/one-friday-fights-181-4482",
+        "promotion": "one",
+        "eventId": "6a968cef10c90c3a3d15f993",
+        "odds": {
+          "ilyas musaev": "-188",
+          "lauri suomela": "+140"
+        },
+        "names": {
+          "ilyas musaev": "Ilyas Musaev",
+          "lauri suomela": "Lauri Suomela"
         }
       }
     ]

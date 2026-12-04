@@ -3222,12 +3222,12 @@
         "order": 11,
         "section": "Main Card",
         "red": {
-          "name": "スダリオ剛",
-          "profileUrl": "https://jp.rizinff.com/_tags/%E3%82%B9%E3%83%80%E3%83%AA%E3%82%AA%E5%89%9B",
-          "style": null,
-          "countryCode": null,
-          "birthDate": null,
-          "record": null,
+          "name": "Tsuyoshi Sudario",
+          "profileUrl": "https://jp.rizinff.com/_tags/%E3%82%B9%E3%82%BF%E3%82%99%E3%83%AA%E3%82%AA%E5%89%9B",
+          "style": "All-rounder",
+          "countryCode": "JP",
+          "birthDate": "1997-05-13",
+          "record": "10-4-0",
           "odds": null
         },
         "blue": {
@@ -3462,7 +3462,7 @@
         "order": 1,
         "section": "Main Card",
         "red": {
-          "name": "Yukinori Akazawa",
+          "name": "Christian Akira Matsuo",
           "profileUrl": "https://jp.rizinff.com/_tags/%E6%9D%BE%E5%B0%BE%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%81%E3%83%A3%E3%83%B3%E3%82%A2%E3%82%AD%E3%83%A9",
           "style": "Grappler",
           "countryCode": "JP",
@@ -3502,6 +3502,31 @@
           "odds": null
         },
         "details": "66kg Featherweight · RIZIN MMA · 3 × 5 min rounds",
+        "oddsHistory": [],
+        "note": "Removed from the official RIZIN card"
+      },
+      {
+        "order": 11,
+        "section": "Main Card",
+        "red": {
+          "name": "スダリオ剛",
+          "profileUrl": "https://jp.rizinff.com/_tags/%E3%82%B9%E3%83%80%E3%83%AA%E3%82%AA%E5%89%9B",
+          "style": null,
+          "countryCode": null,
+          "birthDate": null,
+          "record": null,
+          "odds": null
+        },
+        "blue": {
+          "name": "King Edokpolo",
+          "profileUrl": "https://jp.rizinff.com/_tags/%E3%82%A8%E3%83%89%E3%83%9D%E3%83%AD%E3%82%AD%E3%83%B3%E3%82%B0",
+          "style": "All-rounder",
+          "countryCode": "JP",
+          "birthDate": "2001-02-08",
+          "record": "3-0-0",
+          "odds": null
+        },
+        "details": "120kg Heavyweight · RIZIN MMA · 3 × 5 min rounds",
         "oddsHistory": [],
         "note": "Removed from the official RIZIN card"
       }
