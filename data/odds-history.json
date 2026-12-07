@@ -1,5 +1,5 @@
 {
-  "lastCheckedAt": "2026-12-04T14:56:01.423Z",
+  "lastCheckedAt": "2026-12-07T19:44:31.888Z",
   "fights": {
     "ufc-fight-night-september-12-2026::edgar chairez--tim elliott": [
       {
@@ -2152,6 +2152,19 @@
           "charles oliveira": "Charles Oliveira",
           "diego lopes": "Diego Lopes"
         }
+      },
+      {
+        "checkedAt": "2026-12-07T19:44:31.888Z",
+        "eventName": "UFC 335: Oliveira vs Lopes",
+        "sourceUrl": "https://www.bestfightodds.com/events/ufc-335-4394",
+        "odds": {
+          "charles oliveira": "-133",
+          "diego lopes": "+127"
+        },
+        "names": {
+          "charles oliveira": "Charles Oliveira",
+          "diego lopes": "Diego Lopes"
+        }
       }
     ],
     "ufc-335::alex pereira--sergei pavlovich": [
@@ -2252,6 +2265,19 @@
         "sourceUrl": "https://www.bestfightodds.com/events/ufc-335-4394",
         "odds": {
           "alex pereira": "+163",
+          "sergei pavlovich": "-170"
+        },
+        "names": {
+          "alex pereira": "Alex Pereira",
+          "sergei pavlovich": "Sergei Pavlovich"
+        }
+      },
+      {
+        "checkedAt": "2026-12-07T19:44:31.888Z",
+        "eventName": "UFC 335: Oliveira vs Lopes",
+        "sourceUrl": "https://www.bestfightodds.com/events/ufc-335-4394",
+        "odds": {
+          "alex pereira": "+165",
           "sergei pavlovich": "-170"
         },
         "names": {
@@ -5681,6 +5707,19 @@
           "sean brady": "Sean Brady",
           "gabriel bonfim": "Gabriel Bonfim"
         }
+      },
+      {
+        "checkedAt": "2026-12-07T19:44:31.888Z",
+        "eventName": "UFC Fight Night: Brady vs Bonfim",
+        "sourceUrl": "https://www.bestfightodds.com/events/ufc-vegas-125-4477",
+        "odds": {
+          "sean brady": "+125",
+          "gabriel bonfim": "-150"
+        },
+        "names": {
+          "sean brady": "Sean Brady",
+          "gabriel bonfim": "Gabriel Bonfim"
+        }
       }
     ],
     "ufc-fight-night-december-05-2026::anvarbek daniyalbekov--robert bryczek": [
@@ -5726,6 +5765,19 @@
           "quentin pasley": "Quentin Pasley",
           "junior tafa": "Junior Tafa"
         }
+      },
+      {
+        "checkedAt": "2026-12-07T19:44:31.888Z",
+        "eventName": "UFC 335: Oliveira vs Lopes",
+        "sourceUrl": "https://www.bestfightodds.com/events/ufc-335-4393",
+        "odds": {
+          "quentin pasley": "-335",
+          "junior tafa": "+317"
+        },
+        "names": {
+          "quentin pasley": "Quentin Pasley",
+          "junior tafa": "Junior Tafa"
+        }
       }
     ],
     "ufc-335::jacqueline cavalcanti--michelle montague": [
@@ -5736,6 +5788,19 @@
         "odds": {
           "jacqueline cavalcanti": "+122",
           "michelle montague": "-127"
+        },
+        "names": {
+          "jacqueline cavalcanti": "Jacqueline Cavalcanti",
+          "michelle montague": "Michelle Montague"
+        }
+      },
+      {
+        "checkedAt": "2026-12-07T19:44:31.888Z",
+        "eventName": "UFC 335: Oliveira vs Lopes",
+        "sourceUrl": "https://www.bestfightodds.com/events/ufc-335-4393",
+        "odds": {
+          "jacqueline cavalcanti": "+156",
+          "michelle montague": "-155"
         },
         "names": {
           "jacqueline cavalcanti": "Jacqueline Cavalcanti",
@@ -5756,6 +5821,19 @@
           "roque conceicao": "Roque Conceicao",
           "nilson rojas": "Nilson Rojas"
         }
+      },
+      {
+        "checkedAt": "2026-12-07T19:44:31.888Z",
+        "eventName": "UFC 335: Oliveira vs Lopes",
+        "sourceUrl": "https://www.bestfightodds.com/events/ufc-335-4393",
+        "odds": {
+          "roque conceicao": "-203",
+          "nilson rojas": "+194"
+        },
+        "names": {
+          "roque conceicao": "Roque Conceicao",
+          "nilson rojas": "Nilson Rojas"
+        }
       }
     ],
     "ufc-335::chase hooper--chris padilla": [
@@ -5766,6 +5844,19 @@
         "odds": {
           "chase hooper": "+203",
           "chris padilla": "-213"
+        },
+        "names": {
+          "chase hooper": "Chase Hooper",
+          "chris padilla": "Chris Padilla"
+        }
+      },
+      {
+        "checkedAt": "2026-12-07T19:44:31.888Z",
+        "eventName": "UFC 335: Oliveira vs Lopes",
+        "sourceUrl": "https://www.bestfightodds.com/events/ufc-335-4393",
+        "odds": {
+          "chase hooper": "+180",
+          "chris padilla": "-170"
         },
         "names": {
           "chase hooper": "Chase Hooper",
@@ -5786,6 +5877,19 @@
           "chris gutierrez": "Chris Gutierrez",
           "cody haddon": "Cody Haddon"
         }
+      },
+      {
+        "checkedAt": "2026-12-07T19:44:31.888Z",
+        "eventName": "UFC 335: Oliveira vs Lopes",
+        "sourceUrl": "https://www.bestfightodds.com/events/ufc-335-4393",
+        "odds": {
+          "chris gutierrez": "+300",
+          "cody haddon": "-317"
+        },
+        "names": {
+          "chris gutierrez": "Chris Gutierrez",
+          "cody haddon": "Cody Haddon"
+        }
       }
     ],
     "ufc-335::brandon moreno--charles johnson": [
@@ -5796,6 +5900,19 @@
         "odds": {
           "brandon moreno": "-205",
           "charles johnson": "+203"
+        },
+        "names": {
+          "brandon moreno": "Brandon Moreno",
+          "charles johnson": "Charles Johnson"
+        }
+      },
+      {
+        "checkedAt": "2026-12-07T19:44:31.888Z",
+        "eventName": "UFC 335: Oliveira vs Lopes",
+        "sourceUrl": "https://www.bestfightodds.com/events/ufc-335-4394",
+        "odds": {
+          "brandon moreno": "-223",
+          "charles johnson": "+213"
         },
         "names": {
           "brandon moreno": "Brandon Moreno",
@@ -5816,6 +5933,19 @@
           "damian pinas": "Damian Pinas",
           "chris ewert": "Chris Ewert"
         }
+      },
+      {
+        "checkedAt": "2026-12-07T19:44:31.888Z",
+        "eventName": "UFC 335: Oliveira vs Lopes",
+        "sourceUrl": "https://www.bestfightodds.com/events/ufc-335-4393",
+        "odds": {
+          "damian pinas": "-733",
+          "chris ewert": "+669"
+        },
+        "names": {
+          "damian pinas": "Damian Pinas",
+          "chris ewert": "Chris Ewert"
+        }
       }
     ],
     "ufc-335::ethyn ewing--kyler phillips": [
@@ -5830,6 +5960,34 @@
         "names": {
           "kyler phillips": "Kyler Phillips",
           "ethyn ewing": "Ethyn Ewing"
+        }
+      },
+      {
+        "checkedAt": "2026-12-07T19:44:31.888Z",
+        "eventName": "UFC 335: Oliveira vs Lopes",
+        "sourceUrl": "https://www.bestfightodds.com/events/ufc-335-4394",
+        "odds": {
+          "kyler phillips": "+245",
+          "ethyn ewing": "-257"
+        },
+        "names": {
+          "kyler phillips": "Kyler Phillips",
+          "ethyn ewing": "Ethyn Ewing"
+        }
+      }
+    ],
+    "ufc-335::john yannis--malcolm wellmaker": [
+      {
+        "checkedAt": "2026-12-07T19:44:31.888Z",
+        "eventName": "UFC 335: Oliveira vs Lopes",
+        "sourceUrl": "https://www.bestfightodds.com/events/ufc-335-4393",
+        "odds": {
+          "malcolm wellmaker": "-163",
+          "john yannis": "+156"
+        },
+        "names": {
+          "malcolm wellmaker": "Malcolm Wellmaker",
+          "john yannis": "John Yannis"
         }
       }
     ]

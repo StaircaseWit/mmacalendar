@@ -11,351 +11,21 @@ X-APPLE-CALENDAR-COLOR:#D8070C
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:ufc-fight-night-december-05-2026-fight-13252@ufc-detailed-calendar
-DTSTAMP:20261111T142813Z
-LAST-MODIFIED:20261204T145601Z
-SEQUENCE:7
-DTSTART:20261205T174000Z
-DTEND:20261205T181000Z
-SUMMARY:🥊 8. Uran Satybaldiev vs. Ivan Gnizditskiy (estimated)
-DESCRIPTION:Estimated bout time · UFC · Prelims\nThe scheduled time may m
- ove as earlier fights finish.\n• 205lbs/93kg Light Heavyweight\n• Saty
- baldiev: 9-1-0 | 32yo | MMA | -138 (1.72)\n• Gnizditskiy: 7-0-0 | 30yo |
-  Striker | +133 (2.33)\n• Odds history:\n  ◦ 27 Nov: Satybaldiev 🟢 
- -108 (1.93) | Gnizditskiy 🔴 +104 (2.04)\n  ◦ 30 Nov: Satybaldiev 🟢
-  -132 (1.76) | Gnizditskiy 🔴 +127 (2.27)\n  ◦ 4 Dec: Satybaldiev 🟢
-  -138 (1.72) | Gnizditskiy 🔴 +133 (2.33)\n  ◦ Earlier changes: see fu
- ll odds log\nEvent: UFC Fight Night: Adesanya vs Kopylov\nSource: https://
- www.ufc.com/event/ufc-fight-night-december-05-2026\nMain calendar: https:/
- /staircasewit.github.io/mmacalendar/ufc.ics\nEvent status: Scheduled
-LOCATION:The Venue\, Riyadh\, Saudi Arabia
-URL:https://www.ufc.com/event/ufc-fight-night-december-05-2026
-CATEGORIES:UFC,Estimated Fight,Prelims
-RELATED-TO:ufc-fight-night-december-05-2026-prelims@ufc-detailed-calendar
-STATUS:TENTATIVE
-END:VEVENT
-BEGIN:VEVENT
-UID:ufc-fight-night-december-05-2026-fight-13256@ufc-detailed-calendar
-DTSTAMP:20261111T142813Z
-LAST-MODIFIED:20261204T145601Z
-SEQUENCE:6
-DTSTART:20261205T171500Z
-DTEND:20261205T174500Z
-SUMMARY:🥊 7. Abdul Hussein vs. Hecher Sosa (estimated)
-DESCRIPTION:Estimated bout time · UFC · Prelims\nThe scheduled time may m
- ove as earlier fights finish.\n• 135lbs/61kg Bantamweight\n• Hussein: 
- 16-2-0 | 29yo | Brazilian Jiu-Jitsu | -175 (1.57)\n• Sosa: 15-1-0 | 31yo
-  | MMA | +178 (2.78)\n• Odds history:\n  ◦ 27 Nov: Hussein 🟢 -163 (
- 1.61) | Sosa 🔴 +156 (2.56)\n  ◦ 30 Nov: Hussein 🟢 -163 (1.61) | So
- sa 🔴 +170 (2.70)\n  ◦ 4 Dec: Hussein 🟢 -175 (1.57) | Sosa 🔴 +17
- 8 (2.78)\n  ◦ Earlier changes: see full odds log\nEvent: UFC Fight Night
- : Adesanya vs Kopylov\nSource: https://www.ufc.com/event/ufc-fight-night-d
- ecember-05-2026\nMain calendar: https://staircasewit.github.io/mmacalendar
- /ufc.ics\nEvent status: Scheduled
-LOCATION:The Venue\, Riyadh\, Saudi Arabia
-URL:https://www.ufc.com/event/ufc-fight-night-december-05-2026
-CATEGORIES:UFC,Estimated Fight,Prelims
-RELATED-TO:ufc-fight-night-december-05-2026-prelims@ufc-detailed-calendar
-STATUS:TENTATIVE
-END:VEVENT
-BEGIN:VEVENT
-UID:ufc-fight-night-december-05-2026-fight-13287@ufc-detailed-calendar
-DTSTAMP:20261125T171801Z
-LAST-MODIFIED:20261204T145601Z
-SEQUENCE:3
-DTSTART:20261205T165500Z
-DTEND:20261205T172500Z
-SUMMARY:🥊 6. Mateusz Rębecki vs. Elves Brener (estimated)
-DESCRIPTION:Estimated bout time · UFC · Prelims\nThe scheduled time may m
- ove as earlier fights finish.\n• 155lbs/70kg Lightweight\n• Rebecki: 2
- 1-5-0 | 34yo | Brazilian Jiu-Jitsu | -133 (1.75)\n• Brener: 17-6-0 | 29y
- o | Jiu-Jitsu | +127 (2.27)\n• Odds history:\n  ◦ 27 Nov: Rebecki 🟢
-  -134 (1.75) | Brener 🔴 +120 (2.20)\n  ◦ 30 Nov: Rebecki 🟢 -122 (1
- .82) | Brener 🔴 +120 (2.20)\n  ◦ 4 Dec: Rebecki 🟢 -133 (1.75) | Br
- ener 🔴 +127 (2.27)\nEvent: UFC Fight Night: Adesanya vs Kopylov\nSource
- : https://www.ufc.com/event/ufc-fight-night-december-05-2026\nMain calenda
- r: https://staircasewit.github.io/mmacalendar/ufc.ics\nEvent status: Sched
- uled
-LOCATION:The Venue\, Riyadh\, Saudi Arabia
-URL:https://www.ufc.com/event/ufc-fight-night-december-05-2026
-CATEGORIES:UFC,Estimated Fight,Prelims
-RELATED-TO:ufc-fight-night-december-05-2026-prelims@ufc-detailed-calendar
-STATUS:TENTATIVE
-END:VEVENT
-BEGIN:VEVENT
-UID:ufc-fight-night-december-05-2026-fight-13255@ufc-detailed-calendar
-DTSTAMP:20261111T142813Z
-LAST-MODIFIED:20261204T145601Z
-SEQUENCE:7
-DTSTART:20261205T163000Z
-DTEND:20261205T170000Z
-SUMMARY:🥊 5. Modestino Rodrigues vs. Matthieu Duclos (estimated)
-DESCRIPTION:Estimated bout time · UFC · Prelims\nThe scheduled time may m
- ove as earlier fights finish.\n• 185lbs/84kg Middleweight\n• Rodrigues
- : 8-1-0 | 23yo | Kickboxer | +113 (2.13)\n• Duclos: 11-3-0 | 31yo | MMA 
- | -117 (1.85)\n• Odds history:\n  ◦ 27 Nov: Rodrigues 🔴 +144 (2.44)
-  | Duclos 🟢 -143 (1.70)\n  ◦ 30 Nov: Rodrigues 🔴 +122 (2.22) | Duc
- los 🟢 -127 (1.79)\n  ◦ 4 Dec: Rodrigues 🔴 +113 (2.13) | Duclos 
- 🟢 -117 (1.85)\n  ◦ Earlier changes: see full odds log\nEvent: UFC Fig
- ht Night: Adesanya vs Kopylov\nSource: https://www.ufc.com/event/ufc-fight
- -night-december-05-2026\nMain calendar: https://staircasewit.github.io/mma
- calendar/ufc.ics\nEvent status: Scheduled
-LOCATION:The Venue\, Riyadh\, Saudi Arabia
-URL:https://www.ufc.com/event/ufc-fight-night-december-05-2026
-CATEGORIES:UFC,Estimated Fight,Prelims
-RELATED-TO:ufc-fight-night-december-05-2026-prelims@ufc-detailed-calendar
-STATUS:TENTATIVE
-END:VEVENT
-BEGIN:VEVENT
-UID:ufc-fight-night-december-05-2026-fight-13251@ufc-detailed-calendar
-DTSTAMP:20261111T142813Z
-LAST-MODIFIED:20261204T145601Z
-SEQUENCE:6
-DTSTART:20261205T161000Z
-DTEND:20261205T164000Z
-SUMMARY:🥊 4. Bruno Silva vs. Jafel Filho (estimated)
-DESCRIPTION:Estimated bout time · UFC · Prelims\nThe scheduled time may m
- ove as earlier fights finish.\n• 125lbs/57kg Flyweight\n• Silva: 15-9-
- 2 | 36yo | Grappler | +117 (2.17)\n• Filho: 17-5-0 | 33yo | Grappler | -
- 122 (1.82)\n• Odds history:\n  ◦ 27 Nov: Silva 🔴 +118 (2.18) | Filh
- o 🟢 -127 (1.79)\n  ◦ 30 Nov: Silva 🔴 +118 (2.18) | Filho 🟢 -117
-  (1.85)\n  ◦ 4 Dec: Silva 🔴 +117 (2.17) | Filho 🟢 -122 (1.82)\n  
- ◦ Earlier changes: see full odds log\nEvent: UFC Fight Night: Adesanya v
- s Kopylov\nSource: https://www.ufc.com/event/ufc-fight-night-december-05-2
- 026\nMain calendar: https://staircasewit.github.io/mmacalendar/ufc.ics\nEv
- ent status: Scheduled
-LOCATION:The Venue\, Riyadh\, Saudi Arabia
-URL:https://www.ufc.com/event/ufc-fight-night-december-05-2026
-CATEGORIES:UFC,Estimated Fight,Prelims
-RELATED-TO:ufc-fight-night-december-05-2026-prelims@ufc-detailed-calendar
-STATUS:TENTATIVE
-END:VEVENT
-BEGIN:VEVENT
-UID:ufc-fight-night-december-05-2026-fight-13254@ufc-detailed-calendar
-DTSTAMP:20261111T142813Z
-LAST-MODIFIED:20261204T145601Z
-SEQUENCE:6
-DTSTART:20261205T154500Z
-DTEND:20261205T161500Z
-SUMMARY:🥊 3. Pavel Andrusca vs. Mahammadali Osmanli (estimated)
-DESCRIPTION:Estimated bout time · UFC · Prelims\nThe scheduled time may m
- ove as earlier fights finish.\n• 135lbs/61kg Bantamweight\n• Andrusca:
-  9-0-0 | 24yo | -127 (1.79)\n• Osmanli: 13-2-0 | 22yo | MMA | +122 (2.22
- )\n• Odds history:\n  ◦ 27 Nov: Andrusca 🟢 -113 (1.88) | Osmanli 
- 🔴 +110 (2.10)\n  ◦ 30 Nov: Andrusca 🟢 -122 (1.82) | Osmanli 🔴 +
- 122 (2.22)\n  ◦ 4 Dec: Andrusca 🟢 -127 (1.79) | Osmanli 🔴 +122 (2.
- 22)\n  ◦ Earlier changes: see full odds log\nEvent: UFC Fight Night: Ade
- sanya vs Kopylov\nSource: https://www.ufc.com/event/ufc-fight-night-decemb
- er-05-2026\nMain calendar: https://staircasewit.github.io/mmacalendar/ufc.
- ics\nEvent status: Scheduled
-LOCATION:The Venue\, Riyadh\, Saudi Arabia
-URL:https://www.ufc.com/event/ufc-fight-night-december-05-2026
-CATEGORIES:UFC,Estimated Fight,Prelims
-RELATED-TO:ufc-fight-night-december-05-2026-prelims@ufc-detailed-calendar
-STATUS:TENTATIVE
-END:VEVENT
-BEGIN:VEVENT
-UID:ufc-fight-night-december-05-2026-fight-13253@ufc-detailed-calendar
-DTSTAMP:20261111T142813Z
-LAST-MODIFIED:20261204T145601Z
-SEQUENCE:6
-DTSTART:20261205T152500Z
-DTEND:20261205T155500Z
-SUMMARY:🥊 2. Marco Tulio vs. JunYong Park (estimated)
-DESCRIPTION:Estimated bout time · UFC · Prelims\nThe scheduled time may m
- ove as earlier fights finish.\n• 185lbs/84kg Middleweight\n• Tulio: 14
- -3-0 | 32yo | Striker | -175 (1.57)\n• Park: 19-7-0 | 35yo | Boxing | +1
- 63 (2.63)\n• Odds history:\n  ◦ 27 Nov: Tulio 🟢 -175 (1.57) | Park 
- 🔴 +170 (2.70)\n  ◦ 30 Nov: Tulio 🟢 -163 (1.61) | Park 🔴 +156 (2
- .56)\n  ◦ 4 Dec: Tulio 🟢 -175 (1.57) | Park 🔴 +163 (2.63)\n  ◦ E
- arlier changes: see full odds log\nEvent: UFC Fight Night: Adesanya vs Kop
- ylov\nSource: https://www.ufc.com/event/ufc-fight-night-december-05-2026\n
- Main calendar: https://staircasewit.github.io/mmacalendar/ufc.ics\nEvent s
- tatus: Scheduled
-LOCATION:The Venue\, Riyadh\, Saudi Arabia
-URL:https://www.ufc.com/event/ufc-fight-night-december-05-2026
-CATEGORIES:UFC,Estimated Fight,Prelims
-RELATED-TO:ufc-fight-night-december-05-2026-prelims@ufc-detailed-calendar
-STATUS:TENTATIVE
-END:VEVENT
-BEGIN:VEVENT
-UID:ufc-fight-night-december-05-2026-fight-13304@ufc-detailed-calendar
-DTSTAMP:20261130T192112Z
-LAST-MODIFIED:20261204T145601Z
-SEQUENCE:1
-DTSTART:20261205T150000Z
-DTEND:20261205T153000Z
-SUMMARY:🥊 1. Anvarbek Daniyalbekov vs. Robert Bryczek (estimated)
-DESCRIPTION:Estimated bout time · UFC · Prelims\nThe scheduled time may m
- ove as earlier fights finish.\n• 185lbs/84kg Middleweight\n• Daniyalbe
- kov: 14-1-0 | 31yo | Striker | -270 (1.37)\n• Bryczek: 18-8-0 | 36yo | B
- oxing | +257 (3.57)\n• Odds history:\n  ◦ 4 Dec: Daniyalbekov 🟢 -27
- 0 (1.37) | Bryczek 🔴 +257 (3.57)\nEvent: UFC Fight Night: Adesanya vs K
- opylov\nSource: https://www.ufc.com/event/ufc-fight-night-december-05-2026
- \nMain calendar: https://staircasewit.github.io/mmacalendar/ufc.ics\nEvent
-  status: Scheduled
-LOCATION:The Venue\, Riyadh\, Saudi Arabia
-URL:https://www.ufc.com/event/ufc-fight-night-december-05-2026
-CATEGORIES:UFC,Estimated Fight,Prelims
-RELATED-TO:ufc-fight-night-december-05-2026-prelims@ufc-detailed-calendar
-STATUS:TENTATIVE
-END:VEVENT
-BEGIN:VEVENT
-UID:ufc-fight-night-december-05-2026-fight-13307@ufc-detailed-calendar
-DTSTAMP:20261204T145601Z
-LAST-MODIFIED:20261204T145601Z
-SEQUENCE:0
-DTSTART:20261205T203000Z
-DTEND:20261205T210000Z
-SUMMARY:🥊 6. Israel Adesanya vs. Roman Kopylov (estimated)
-DESCRIPTION:Estimated bout time · UFC · Main Card\nThe scheduled time may
-  move as earlier fights finish.\n• 185lbs/84kg Middleweight\n• Adesany
- a: 24-6-0 | 37yo | Freestyle | -163 (1.61)\n• Kopylov: 16-5-0 | 34yo | +
- 152 (2.52)\n• Odds history:\n  ◦ 4 Dec: Adesanya 🟢 -163 (1.61) | Ko
- pylov 🔴 +152 (2.52)\nEvent: UFC Fight Night: Adesanya vs Kopylov\nSourc
- e: https://www.ufc.com/event/ufc-fight-night-december-05-2026\nMain calend
- ar: https://staircasewit.github.io/mmacalendar/ufc.ics\nEvent status: Sche
- duled
-LOCATION:The Venue\, Riyadh\, Saudi Arabia
-URL:https://www.ufc.com/event/ufc-fight-night-december-05-2026
-CATEGORIES:UFC,Estimated Fight,Main Card
-RELATED-TO:ufc-fight-night-december-05-2026-main-card@ufc-detailed-calendar
-STATUS:TENTATIVE
-END:VEVENT
-BEGIN:VEVENT
-UID:ufc-fight-night-december-05-2026-fight-13246@ufc-detailed-calendar
-DTSTAMP:20261111T142813Z
-LAST-MODIFIED:20261204T145601Z
-SEQUENCE:8
-DTSTART:20261205T200000Z
-DTEND:20261205T203000Z
-SUMMARY:🥊 5. Ian Machado Garry vs. Yaroslav Amosov (estimated)
-DESCRIPTION:Estimated bout time · UFC · Main Card\nThe scheduled time may
-  move as earlier fights finish.\n• 170lbs/77kg Welterweight\n• Machado
-  Garry: 17-2-0 | 29yo | -150 (1.67)\n• Amosov: 30-1-0 | 33yo | +144 (2.4
- 4)\n• Odds history:\n  ◦ 27 Nov: Machado Garry 🟢 -163 (1.61) | Amos
- ov 🔴 +160 (2.60)\n  ◦ 30 Nov: Machado Garry 🟢 -160 (1.63) | Amosov
-  🔴 +156 (2.56)\n  ◦ 4 Dec: Machado Garry 🟢 -150 (1.67) | Amosov 
- 🔴 +144 (2.44)\n  ◦ Earlier changes: see full odds log\nEvent: UFC Fig
- ht Night: Adesanya vs Kopylov\nSource: https://www.ufc.com/event/ufc-fight
- -night-december-05-2026\nMain calendar: https://staircasewit.github.io/mma
- calendar/ufc.ics\nEvent status: Scheduled
-LOCATION:The Venue\, Riyadh\, Saudi Arabia
-URL:https://www.ufc.com/event/ufc-fight-night-december-05-2026
-CATEGORIES:UFC,Estimated Fight,Main Card
-RELATED-TO:ufc-fight-night-december-05-2026-main-card@ufc-detailed-calendar
-STATUS:TENTATIVE
-END:VEVENT
-BEGIN:VEVENT
-UID:ufc-fight-night-december-05-2026-fight-13286@ufc-detailed-calendar
-DTSTAMP:20261125T171801Z
-LAST-MODIFIED:20261204T145601Z
-SEQUENCE:4
-DTSTART:20261205T193000Z
-DTEND:20261205T200000Z
-SUMMARY:🥊 4. Luke Riley vs. Gabriel Santos (estimated)
-DESCRIPTION:Estimated bout time · UFC · Main Card\nThe scheduled time may
-  move as earlier fights finish.\n• 145lbs/66kg Featherweight\n• Riley:
-  14-0-0 | 27yo | Striker | -117 (1.85)\n• Santos: 12-2-0 | 30yo | MMA | 
- +113 (2.13)\n• Odds history:\n  ◦ 27 Nov: Riley 🟢 -143 (1.70) | San
- tos 🔴 +133 (2.33)\n  ◦ 30 Nov: Riley 🟢 -117 (1.85) | Santos 🔴 +
- 116 (2.16)\n  ◦ 4 Dec: Riley 🟢 -117 (1.85) | Santos 🔴 +113 (2.13)\
- nEvent: UFC Fight Night: Adesanya vs Kopylov\nSource: https://www.ufc.com/
- event/ufc-fight-night-december-05-2026\nMain calendar: https://staircasewi
- t.github.io/mmacalendar/ufc.ics\nEvent status: Scheduled
-LOCATION:The Venue\, Riyadh\, Saudi Arabia
-URL:https://www.ufc.com/event/ufc-fight-night-december-05-2026
-CATEGORIES:UFC,Estimated Fight,Main Card
-RELATED-TO:ufc-fight-night-december-05-2026-main-card@ufc-detailed-calendar
-STATUS:TENTATIVE
-END:VEVENT
-BEGIN:VEVENT
-UID:ufc-fight-night-december-05-2026-fight-13248@ufc-detailed-calendar
-DTSTAMP:20261111T142813Z
-LAST-MODIFIED:20261204T145601Z
-SEQUENCE:7
-DTSTART:20261205T190000Z
-DTEND:20261205T193000Z
-SUMMARY:🥊 3. Levan Chokheli vs. Islam Dulatov (estimated)
-DESCRIPTION:Estimated bout time · UFC · Main Card\nThe scheduled time may
-  move as earlier fights finish.\n• 170lbs/77kg Welterweight\n• Chokhel
- i: 15-3-0 | 30yo | MMA | +144 (2.44)\n• Dulatov: 12-1-0 | 28yo | MMA | -
- 150 (1.67)\n• Odds history:\n  ◦ 27 Nov: Chokheli 🔴 +163 (2.63) | D
- ulatov 🟢 -163 (1.61)\n  ◦ 30 Nov: Chokheli 🔴 +156 (2.56) | Dulatov
-  🟢 -155 (1.65)\n  ◦ 4 Dec: Chokheli 🔴 +144 (2.44) | Dulatov 🟢 -
- 150 (1.67)\n  ◦ Earlier changes: see full odds log\nEvent: UFC Fight Nig
- ht: Adesanya vs Kopylov\nSource: https://www.ufc.com/event/ufc-fight-night
- -december-05-2026\nMain calendar: https://staircasewit.github.io/mmacalend
- ar/ufc.ics\nEvent status: Scheduled
-LOCATION:The Venue\, Riyadh\, Saudi Arabia
-URL:https://www.ufc.com/event/ufc-fight-night-december-05-2026
-CATEGORIES:UFC,Estimated Fight,Main Card
-RELATED-TO:ufc-fight-night-december-05-2026-main-card@ufc-detailed-calendar
-STATUS:TENTATIVE
-END:VEVENT
-BEGIN:VEVENT
-UID:ufc-fight-night-december-05-2026-fight-13249@ufc-detailed-calendar
-DTSTAMP:20261111T142813Z
-LAST-MODIFIED:20261204T145601Z
-SEQUENCE:5
-DTSTART:20261205T183000Z
-DTEND:20261205T190000Z
-SUMMARY:🥊 2. Mairon Santos vs. Akbar Abdullaev (estimated)
-DESCRIPTION:Estimated bout time · UFC · Main Card\nThe scheduled time may
-  move as earlier fights finish.\n• 155lbs/70kg Lightweight\n• Santos: 
- 18-1-0 | 26yo | Striker | +270 (3.70)\n• Abdullaev: 14-0-0 | 29yo | Muay
-  Thai | -285 (1.35)\n• Odds history:\n  ◦ 23 Nov: Santos 🔴 +257 (3.
- 57) | Abdullaev 🟢 -270 (1.37)\n  ◦ 30 Nov: Santos 🔴 +285 (3.85) | 
- Abdullaev 🟢 -295 (1.34)\n  ◦ 4 Dec: Santos 🔴 +270 (3.70) | Abdulla
- ev 🟢 -285 (1.35)\nEvent: UFC Fight Night: Adesanya vs Kopylov\nSource: 
- https://www.ufc.com/event/ufc-fight-night-december-05-2026\nMain calendar:
-  https://staircasewit.github.io/mmacalendar/ufc.ics\nEvent status: Schedul
- ed
-LOCATION:The Venue\, Riyadh\, Saudi Arabia
-URL:https://www.ufc.com/event/ufc-fight-night-december-05-2026
-CATEGORIES:UFC,Estimated Fight,Main Card
-RELATED-TO:ufc-fight-night-december-05-2026-main-card@ufc-detailed-calendar
-STATUS:TENTATIVE
-END:VEVENT
-BEGIN:VEVENT
-UID:ufc-fight-night-december-05-2026-fight-13250@ufc-detailed-calendar
-DTSTAMP:20261111T142813Z
-LAST-MODIFIED:20261204T145601Z
-SEQUENCE:5
-DTSTART:20261205T180000Z
-DTEND:20261205T183000Z
-SUMMARY:🥊 1. Magomed Tuchalov vs. Ion Cutelaba (estimated)
-DESCRIPTION:Estimated bout time · UFC · Main Card\nThe scheduled time may
-  move as earlier fights finish.\n• 205lbs/93kg Light Heavyweight\n• Tu
- chalov: 7-0-0 | 26yo | Striker | -163 (1.61)\n• Cutelaba: 20-12-1 | 32yo
-  | Sambo | +156 (2.56)\n• Odds history:\n  ◦ 27 Nov: Tuchalov 🟢 -15
- 6 (1.64) | Cutelaba 🔴 +150 (2.50)\n  ◦ 30 Nov: Tuchalov 🟢 -170 (1.
- 59) | Cutelaba 🔴 +163 (2.63)\n  ◦ 4 Dec: Tuchalov 🟢 -163 (1.61) | 
- Cutelaba 🔴 +156 (2.56)\n  ◦ Earlier changes: see full odds log\nEvent
- : UFC Fight Night: Adesanya vs Kopylov\nSource: https://www.ufc.com/event/
- ufc-fight-night-december-05-2026\nMain calendar: https://staircasewit.gith
- ub.io/mmacalendar/ufc.ics\nEvent status: Scheduled
-LOCATION:The Venue\, Riyadh\, Saudi Arabia
-URL:https://www.ufc.com/event/ufc-fight-night-december-05-2026
-CATEGORIES:UFC,Estimated Fight,Main Card
-RELATED-TO:ufc-fight-night-december-05-2026-main-card@ufc-detailed-calendar
-STATUS:TENTATIVE
-END:VEVENT
-BEGIN:VEVENT
 UID:ufc-335-fight-13223@ufc-detailed-calendar
 DTSTAMP:20261016T112942Z
-LAST-MODIFIED:20261204T145601Z
-SEQUENCE:4
-DTSTART:20261212T232000Z
-DTEND:20261212T235000Z
-SUMMARY:🥊 3. Quentin Pasley vs. Junior Tafa (estimated)
+LAST-MODIFIED:20261207T194431Z
+SEQUENCE:5
+DTSTART:20261212T233000Z
+DTEND:20261213T000000Z
+SUMMARY:🥊 4. Quentin Pasley vs. Junior Tafa (estimated)
 DESCRIPTION:Estimated bout time · UFC · Early Prelims\nThe scheduled time
   may move as earlier fights finish.\n• 205lbs/93kg Light Heavyweight\n
- • Pasley: 1-0-0 | 25yo | -317 (1.32)\n• Tafa: 7-6-0 | 30yo | Kickboxer
-  | +300 (4.00)\n• Odds history:\n  ◦ 4 Dec: Pasley 🟢 -317 (1.32) | 
- Tafa 🔴 +300 (4.00)\nEvent: UFC 335: Oliveira vs Lopes\nSource: https://
- www.ufc.com/event/ufc-335\nMain calendar: https://staircasewit.github.io/m
- macalendar/ufc.ics\nEvent status: Scheduled
+ • Pasley: 1-0-0 | 25yo | -335 (1.30)\n• Tafa: 7-6-0 | 30yo | Kickboxer
+  | +317 (4.17)\n• Odds history:\n  ◦ 4 Dec: Pasley 🟢 -317 (1.32) | 
+ Tafa 🔴 +300 (4.00)\n  ◦ 7 Dec: Pasley 🟢 -335 (1.30) | Tafa 🔴 +3
+ 17 (4.17)\nEvent: UFC 335: Oliveira vs Lopes\nSource: https://www.ufc.com/
+ event/ufc-335\nMain calendar: https://staircasewit.github.io/mmacalendar/u
+ fc.ics\nEvent status: Scheduled
 LOCATION:T-Mobile Arena\, Las Vegas\, United States
 URL:https://www.ufc.com/event/ufc-335
 CATEGORIES:UFC,Estimated Fight,Early Prelims
@@ -365,18 +35,40 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ufc-335-fight-13288@ufc-detailed-calendar
 DTSTAMP:20261130T192112Z
-LAST-MODIFIED:20261204T145601Z
-SEQUENCE:1
-DTSTART:20261212T224000Z
-DTEND:20261212T231000Z
-SUMMARY:🥊 2. Jacqueline Cavalcanti vs. Michelle Montague (estimated)
+LAST-MODIFIED:20261207T194431Z
+SEQUENCE:2
+DTSTART:20261212T230000Z
+DTEND:20261212T233000Z
+SUMMARY:🥊 3. Jacqueline Cavalcanti vs. Michelle Montague (estimated)
 DESCRIPTION:Estimated bout time · UFC · Early Prelims\nThe scheduled time
   may move as earlier fights finish.\n• 135lbs/61kg Women's Bantamweight\
- n• Cavalcanti: 10-2-0 | 29yo | Striker | +122 (2.22)\n• Montague: 8-0-
- 0 | 33yo | Wrestling | -127 (1.79)\n• Odds history:\n  ◦ 4 Dec: Cavalc
- anti 🔴 +122 (2.22) | Montague 🟢 -127 (1.79)\nEvent: UFC 335: Oliveir
- a vs Lopes\nSource: https://www.ufc.com/event/ufc-335\nMain calendar: http
- s://staircasewit.github.io/mmacalendar/ufc.ics\nEvent status: Scheduled
+ n• Cavalcanti: 10-2-0 | 29yo | Striker | +156 (2.56)\n• Montague: 8-0-
+ 0 | 33yo | Wrestling | -155 (1.65)\n• Odds history:\n  ◦ 4 Dec: Cavalc
+ anti 🔴 +122 (2.22) | Montague 🟢 -127 (1.79)\n  ◦ 7 Dec: Cavalcanti
+  🔴 +156 (2.56) | Montague 🟢 -155 (1.65)\nEvent: UFC 335: Oliveira vs
+  Lopes\nSource: https://www.ufc.com/event/ufc-335\nMain calendar: https://
+ staircasewit.github.io/mmacalendar/ufc.ics\nEvent status: Scheduled
+LOCATION:T-Mobile Arena\, Las Vegas\, United States
+URL:https://www.ufc.com/event/ufc-335
+CATEGORIES:UFC,Estimated Fight,Early Prelims
+RELATED-TO:ufc-335-early-prelims@ufc-detailed-calendar
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:ufc-335-fight-13309@ufc-detailed-calendar
+DTSTAMP:20261207T194431Z
+LAST-MODIFIED:20261207T194431Z
+SEQUENCE:0
+DTSTART:20261212T223000Z
+DTEND:20261212T230000Z
+SUMMARY:🥊 2. Malcolm Wellmaker vs. John Yannis (estimated)
+DESCRIPTION:Estimated bout time · UFC · Early Prelims\nThe scheduled time
+  may move as earlier fights finish.\n• 145lbs/66kg Featherweight\n• We
+ llmaker: 10-3-0 | 32yo | Striker | -163 (1.61)\n• Yannis: 10-5-0 | 32yo 
+ | Freestyle | +156 (2.56)\n• Odds history:\n  ◦ 7 Dec: Wellmaker 🟢 
+ -163 (1.61) | Yannis 🔴 +156 (2.56)\nEvent: UFC 335: Oliveira vs Lopes\n
+ Source: https://www.ufc.com/event/ufc-335\nMain calendar: https://staircas
+ ewit.github.io/mmacalendar/ufc.ics\nEvent status: Scheduled
 LOCATION:T-Mobile Arena\, Las Vegas\, United States
 URL:https://www.ufc.com/event/ufc-335
 CATEGORIES:UFC,Estimated Fight,Early Prelims
@@ -386,18 +78,19 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ufc-335-fight-13289@ufc-detailed-calendar
 DTSTAMP:20261130T192112Z
-LAST-MODIFIED:20261204T145601Z
-SEQUENCE:1
+LAST-MODIFIED:20261207T194431Z
+SEQUENCE:2
 DTSTART:20261212T220000Z
 DTEND:20261212T223000Z
 SUMMARY:🥊 1. Roque Conceicao vs. Nilson Rojas (estimated)
 DESCRIPTION:Estimated bout time · UFC · Early Prelims\nThe scheduled time
   may move as earlier fights finish.\n• 125lbs/57kg Flyweight\n• Concei
- cao: 1-1-0 | 27yo | -213 (1.47)\n• Rojas: 9-1-0 | 27yo | Freestyle | +20
- 3 (3.03)\n• Odds history:\n  ◦ 4 Dec: Conceicao 🟢 -213 (1.47) | Roj
- as 🔴 +203 (3.03)\nEvent: UFC 335: Oliveira vs Lopes\nSource: https://ww
- w.ufc.com/event/ufc-335\nMain calendar: https://staircasewit.github.io/mma
- calendar/ufc.ics\nEvent status: Scheduled
+ cao: 1-1-0 | 27yo | -203 (1.49)\n• Rojas: 9-1-0 | 27yo | Freestyle | +19
+ 4 (2.94)\n• Odds history:\n  ◦ 4 Dec: Conceicao 🟢 -213 (1.47) | Roj
+ as 🔴 +203 (3.03)\n  ◦ 7 Dec: Conceicao 🟢 -203 (1.49) | Rojas 🔴 
+ +194 (2.94)\nEvent: UFC 335: Oliveira vs Lopes\nSource: https://www.ufc.co
+ m/event/ufc-335\nMain calendar: https://staircasewit.github.io/mmacalendar
+ /ufc.ics\nEvent status: Scheduled
 LOCATION:T-Mobile Arena\, Las Vegas\, United States
 URL:https://www.ufc.com/event/ufc-335
 CATEGORIES:UFC,Estimated Fight,Early Prelims
@@ -407,18 +100,19 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ufc-335-fight-13305@ufc-detailed-calendar
 DTSTAMP:20261203T073227Z
-LAST-MODIFIED:20261204T145601Z
-SEQUENCE:1
+LAST-MODIFIED:20261207T194431Z
+SEQUENCE:2
 DTSTART:20261213T010000Z
 DTEND:20261213T013000Z
 SUMMARY:🥊 2. Chase Hooper vs. Chris Padilla (estimated)
 DESCRIPTION:Estimated bout time · UFC · Prelims\nThe scheduled time may m
  ove as earlier fights finish.\n• 155lbs/70kg Lightweight\n• Hooper: 17
- -5-1 | 27yo | Grappler | +203 (3.03)\n• Padilla: 18-6-1 | 31yo | -213 (1
- .47)\n• Odds history:\n  ◦ 4 Dec: Hooper 🔴 +203 (3.03) | Padilla 
- 🟢 -213 (1.47)\nEvent: UFC 335: Oliveira vs Lopes\nSource: https://www.u
- fc.com/event/ufc-335\nMain calendar: https://staircasewit.github.io/mmacal
- endar/ufc.ics\nEvent status: Scheduled
+ -5-1 | 27yo | Grappler | +180 (2.80)\n• Padilla: 18-6-1 | 31yo | -170 (1
+ .59)\n• Odds history:\n  ◦ 4 Dec: Hooper 🔴 +203 (3.03) | Padilla 
+ 🟢 -213 (1.47)\n  ◦ 7 Dec: Hooper 🔴 +180 (2.80) | Padilla 🟢 -170
+  (1.59)\nEvent: UFC 335: Oliveira vs Lopes\nSource: https://www.ufc.com/ev
+ ent/ufc-335\nMain calendar: https://staircasewit.github.io/mmacalendar/ufc
+ .ics\nEvent status: Scheduled
 LOCATION:T-Mobile Arena\, Las Vegas\, United States
 URL:https://www.ufc.com/event/ufc-335
 CATEGORIES:UFC,Estimated Fight,Prelims
@@ -428,18 +122,19 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ufc-335-fight-13306@ufc-detailed-calendar
 DTSTAMP:20261203T073227Z
-LAST-MODIFIED:20261204T145601Z
-SEQUENCE:1
+LAST-MODIFIED:20261207T194431Z
+SEQUENCE:2
 DTSTART:20261213T000000Z
 DTEND:20261213T003000Z
 SUMMARY:🥊 1. Chris Gutierrez vs. Cody Haddon (estimated)
 DESCRIPTION:Estimated bout time · UFC · Prelims\nThe scheduled time may m
  ove as earlier fights finish.\n• 135lbs/61kg Bantamweight\n• Gutierrez
- : 22-6-2 | 35yo | Freestyle | +285 (3.85)\n• Haddon: 9-1-0 | 28yo | MMA 
- | -300 (1.33)\n• Odds history:\n  ◦ 4 Dec: Gutierrez 🔴 +285 (3.85) 
- | Haddon 🟢 -300 (1.33)\nEvent: UFC 335: Oliveira vs Lopes\nSource: http
- s://www.ufc.com/event/ufc-335\nMain calendar: https://staircasewit.github.
- io/mmacalendar/ufc.ics\nEvent status: Scheduled
+ : 22-6-2 | 35yo | Freestyle | +300 (4.00)\n• Haddon: 9-1-0 | 28yo | MMA 
+ | -317 (1.32)\n• Odds history:\n  ◦ 4 Dec: Gutierrez 🔴 +285 (3.85) 
+ | Haddon 🟢 -300 (1.33)\n  ◦ 7 Dec: Gutierrez 🔴 +300 (4.00) | Haddo
+ n 🟢 -317 (1.32)\nEvent: UFC 335: Oliveira vs Lopes\nSource: https://www
+ .ufc.com/event/ufc-335\nMain calendar: https://staircasewit.github.io/mmac
+ alendar/ufc.ics\nEvent status: Scheduled
 LOCATION:T-Mobile Arena\, Las Vegas\, United States
 URL:https://www.ufc.com/event/ufc-335
 CATEGORIES:UFC,Estimated Fight,Prelims
@@ -449,18 +144,18 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ufc-335-fight-13207@ufc-detailed-calendar
 DTSTAMP:20261007T133000Z
-LAST-MODIFIED:20261204T145601Z
-SEQUENCE:8
+LAST-MODIFIED:20261207T194431Z
+SEQUENCE:9
 DTSTART:20261213T042500Z
 DTEND:20261213T045500Z
 SUMMARY:🥊 5. Charles Oliveira vs. Diego Lopes (estimated)
 DESCRIPTION:Estimated bout time · UFC · Main Card\nThe scheduled time may
   move as earlier fights finish.\n• 155lbs/70kg Lightweight\n• Oliveira
- : 37-11-0 | 37yo | Jiu-Jitsu | -127 (1.79)\n• Lopes: 28-8-0 | 31yo | Jiu
- -Jitsu | +126 (2.26)\n• Odds history:\n  ◦ 23 Oct: Oliveira 🟢 -150 
- (1.67) | Lopes 🔴 +126 (2.26)\n  ◦ 30 Nov: Oliveira 🟢 -138 (1.72) |
-  Lopes 🔴 +133 (2.33)\n  ◦ 4 Dec: Oliveira 🟢 -127 (1.79) | Lopes 
- 🔴 +126 (2.26)\n  ◦ Earlier changes: see full odds log\nEvent: UFC 335
+ : 37-11-0 | 37yo | Jiu-Jitsu | -133 (1.75)\n• Lopes: 28-8-0 | 31yo | Jiu
+ -Jitsu | +127 (2.27)\n• Odds history:\n  ◦ 30 Nov: Oliveira 🟢 -138 
+ (1.72) | Lopes 🔴 +133 (2.33)\n  ◦ 4 Dec: Oliveira 🟢 -127 (1.79) | 
+ Lopes 🔴 +126 (2.26)\n  ◦ 7 Dec: Oliveira 🟢 -133 (1.75) | Lopes 
+ 🔴 +127 (2.27)\n  ◦ Earlier changes: see full odds log\nEvent: UFC 335
  : Oliveira vs Lopes\nSource: https://www.ufc.com/event/ufc-335\nMain calen
  dar: https://staircasewit.github.io/mmacalendar/ufc.ics\nEvent status: Sch
  eduled
@@ -473,21 +168,21 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ufc-335-fight-13208@ufc-detailed-calendar
 DTSTAMP:20261007T133000Z
-LAST-MODIFIED:20261204T145601Z
-SEQUENCE:11
+LAST-MODIFIED:20261207T194431Z
+SEQUENCE:12
 DTSTART:20261213T035000Z
 DTEND:20261213T042000Z
 SUMMARY:🥊 4. Alex Pereira vs. Sergei Pavlovich (estimated)
 DESCRIPTION:Estimated bout time · UFC · Main Card\nThe scheduled time may
   move as earlier fights finish.\n• 265lbs/120kg Heavyweight\n• Pereira
- : 13-4-0 | 39yo | Kickboxer | +163 (2.63)\n• Pavlovich: 21-3-0 | 34yo | 
- MMA | -170 (1.59)\n• Odds history:\n  ◦ 23 Nov: Pereira 🔴 +163 (2.6
- 3) | Pavlovich 🟢 -190 (1.53)\n  ◦ 30 Nov: Pereira 🔴 +163 (2.63) | 
- Pavlovich 🟢 -163 (1.61)\n  ◦ 4 Dec: Pereira 🔴 +163 (2.63) | Pavlov
- ich 🟢 -170 (1.59)\n  ◦ Earlier changes: see full odds log\nEvent: UFC
-  335: Oliveira vs Lopes\nSource: https://www.ufc.com/event/ufc-335\nMain c
- alendar: https://staircasewit.github.io/mmacalendar/ufc.ics\nEvent status:
-  Scheduled
+ : 13-4-0 | 39yo | Kickboxer | +165 (2.65)\n• Pavlovich: 21-3-0 | 34yo | 
+ MMA | -170 (1.59)\n• Odds history:\n  ◦ 30 Nov: Pereira 🔴 +163 (2.6
+ 3) | Pavlovich 🟢 -163 (1.61)\n  ◦ 4 Dec: Pereira 🔴 +163 (2.63) | P
+ avlovich 🟢 -170 (1.59)\n  ◦ 7 Dec: Pereira 🔴 +165 (2.65) | Pavlovi
+ ch 🟢 -170 (1.59)\n  ◦ Earlier changes: see full odds log\nEvent: UFC 
+ 335: Oliveira vs Lopes\nSource: https://www.ufc.com/event/ufc-335\nMain ca
+ lendar: https://staircasewit.github.io/mmacalendar/ufc.ics\nEvent status: 
+ Scheduled
 LOCATION:T-Mobile Arena\, Las Vegas\, United States
 URL:https://www.ufc.com/event/ufc-335
 CATEGORIES:UFC,Estimated Fight,Main Card
@@ -497,18 +192,19 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ufc-335-fight-13219@ufc-detailed-calendar
 DTSTAMP:20261014T115830Z
-LAST-MODIFIED:20261204T145601Z
-SEQUENCE:4
+LAST-MODIFIED:20261207T194431Z
+SEQUENCE:5
 DTSTART:20261213T031000Z
 DTEND:20261213T034000Z
 SUMMARY:🥊 3. Brandon Moreno vs. Charles Johnson (estimated)
 DESCRIPTION:Estimated bout time · UFC · Main Card\nThe scheduled time may
   move as earlier fights finish.\n• 125lbs/57kg Flyweight\n• Moreno: 24
- -10-2 | 33yo | Jiu-Jitsu | -205 (1.49)\n• Johnson: 20-9-0 | 35yo | +203 
- (3.03)\n• Odds history:\n  ◦ 4 Dec: Moreno 🟢 -205 (1.49) | Johnson 
- 🔴 +203 (3.03)\nEvent: UFC 335: Oliveira vs Lopes\nSource: https://www.u
- fc.com/event/ufc-335\nMain calendar: https://staircasewit.github.io/mmacal
- endar/ufc.ics\nEvent status: Scheduled
+ -10-2 | 33yo | Jiu-Jitsu | -223 (1.45)\n• Johnson: 20-9-0 | 35yo | +213 
+ (3.13)\n• Odds history:\n  ◦ 4 Dec: Moreno 🟢 -205 (1.49) | Johnson 
+ 🔴 +203 (3.03)\n  ◦ 7 Dec: Moreno 🟢 -223 (1.45) | Johnson 🔴 +213
+  (3.13)\nEvent: UFC 335: Oliveira vs Lopes\nSource: https://www.ufc.com/ev
+ ent/ufc-335\nMain calendar: https://staircasewit.github.io/mmacalendar/ufc
+ .ics\nEvent status: Scheduled
 LOCATION:T-Mobile Arena\, Las Vegas\, United States
 URL:https://www.ufc.com/event/ufc-335
 CATEGORIES:UFC,Estimated Fight,Main Card
@@ -518,18 +214,19 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ufc-335-fight-13308@ufc-detailed-calendar
 DTSTAMP:20261204T145601Z
-LAST-MODIFIED:20261204T145601Z
-SEQUENCE:0
+LAST-MODIFIED:20261207T194431Z
+SEQUENCE:1
 DTSTART:20261213T023500Z
 DTEND:20261213T030500Z
 SUMMARY:🥊 2. Damian Pinas vs. Chris Ewert (estimated)
 DESCRIPTION:Estimated bout time · UFC · Main Card\nThe scheduled time may
   move as earlier fights finish.\n• 205lbs/93kg Light Heavyweight\n• Pi
- nas: 11-1-0 | 24yo | MMA | -525 (1.19)\n• Ewert: 7-1-0 | 33yo | Striker 
- | +500 (6.00)\n• Odds history:\n  ◦ 4 Dec: Pinas 🟢 -525 (1.19) | Ew
- ert 🔴 +500 (6.00)\nEvent: UFC 335: Oliveira vs Lopes\nSource: https://w
- ww.ufc.com/event/ufc-335\nMain calendar: https://staircasewit.github.io/mm
- acalendar/ufc.ics\nEvent status: Scheduled
+ nas: 11-1-0 | 24yo | MMA | -733 (1.14)\n• Ewert: 7-1-0 | 33yo | Striker 
+ | +669 (7.69)\n• Odds history:\n  ◦ 4 Dec: Pinas 🟢 -525 (1.19) | Ew
+ ert 🔴 +500 (6.00)\n  ◦ 7 Dec: Pinas 🟢 -733 (1.14) | Ewert 🔴 +66
+ 9 (7.69)\nEvent: UFC 335: Oliveira vs Lopes\nSource: https://www.ufc.com/e
+ vent/ufc-335\nMain calendar: https://staircasewit.github.io/mmacalendar/uf
+ c.ics\nEvent status: Scheduled
 LOCATION:T-Mobile Arena\, Las Vegas\, United States
 URL:https://www.ufc.com/event/ufc-335
 CATEGORIES:UFC,Estimated Fight,Main Card
@@ -539,18 +236,19 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ufc-335-fight-13269@ufc-detailed-calendar
 DTSTAMP:20261118T154408Z
-LAST-MODIFIED:20261204T145601Z
-SEQUENCE:3
+LAST-MODIFIED:20261207T194431Z
+SEQUENCE:4
 DTSTART:20261213T020000Z
 DTEND:20261213T023000Z
 SUMMARY:🥊 1. Kyler Phillips vs. Ethyn Ewing (estimated)
 DESCRIPTION:Estimated bout time · UFC · Main Card\nThe scheduled time may
   move as earlier fights finish.\n• 135lbs/61kg Bantamweight\n• Phillip
- s: 12-5-0 | 31yo | +230 (3.30)\n• Ewing: 10-2-0 | 28yo | MMA | -233 (1.4
- 3)\n• Odds history:\n  ◦ 4 Dec: Phillips 🔴 +230 (3.30) | Ewing 🟢
-  -233 (1.43)\nEvent: UFC 335: Oliveira vs Lopes\nSource: https://www.ufc.c
- om/event/ufc-335\nMain calendar: https://staircasewit.github.io/mmacalenda
- r/ufc.ics\nEvent status: Scheduled
+ s: 12-5-0 | 31yo | +245 (3.45)\n• Ewing: 10-2-0 | 28yo | MMA | -257 (1.3
+ 9)\n• Odds history:\n  ◦ 4 Dec: Phillips 🔴 +230 (3.30) | Ewing 🟢
+  -233 (1.43)\n  ◦ 7 Dec: Phillips 🔴 +245 (3.45) | Ewing 🟢 -257 (1.
+ 39)\nEvent: UFC 335: Oliveira vs Lopes\nSource: https://www.ufc.com/event/
+ ufc-335\nMain calendar: https://staircasewit.github.io/mmacalendar/ufc.ics
+ \nEvent status: Scheduled
 LOCATION:T-Mobile Arena\, Las Vegas\, United States
 URL:https://www.ufc.com/event/ufc-335
 CATEGORIES:UFC,Estimated Fight,Main Card
@@ -600,10 +298,9 @@ RELATED-TO:ufc-fight-night-january-16-2027-main-card@ufc-detailed-calendar
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
-UID:ufc-fight-night-january-16-2027-fight-chris-curtis-geoff-neal@ufc-detai
- led-calendar
-DTSTAMP:20261120T153140Z
-LAST-MODIFIED:20261120T153140Z
+UID:ufc-fight-night-january-16-2027-fight-13276@ufc-detailed-calendar
+DTSTAMP:20261207T194431Z
+LAST-MODIFIED:20261207T194431Z
 SEQUENCE:0
 DTSTART:20270117T023500Z
 DTEND:20270117T030500Z
@@ -643,10 +340,9 @@ RELATED-TO:ufc-fight-night-january-16-2027-main-card@ufc-detailed-calendar
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
-UID:ufc-fight-night-january-16-2027-fight-louie-sutherland-ryan-spann@ufc-d
- etailed-calendar
-DTSTAMP:20261120T153140Z
-LAST-MODIFIED:20261120T153140Z
+UID:ufc-fight-night-january-16-2027-fight-13277@ufc-detailed-calendar
+DTSTAMP:20261207T194431Z
+LAST-MODIFIED:20261207T194431Z
 SEQUENCE:0
 DTSTART:20270117T014000Z
 DTEND:20270117T021000Z
@@ -665,10 +361,9 @@ RELATED-TO:ufc-fight-night-january-16-2027-main-card@ufc-detailed-calendar
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
-UID:ufc-fight-night-january-16-2027-fight-elisha-ellison-kennedy-nzechukwu@
- ufc-detailed-calendar
-DTSTAMP:20261120T153140Z
-LAST-MODIFIED:20261120T153140Z
+UID:ufc-fight-night-january-16-2027-fight-13278@ufc-detailed-calendar
+DTSTAMP:20261207T194431Z
+LAST-MODIFIED:20261207T194431Z
 SEQUENCE:0
 DTSTART:20270117T011500Z
 DTEND:20270117T014500Z
@@ -687,10 +382,9 @@ RELATED-TO:ufc-fight-night-january-16-2027-main-card@ufc-detailed-calendar
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
-UID:ufc-fight-night-january-16-2027-fight-gilbert-urbina-robert-valentin@uf
- c-detailed-calendar
-DTSTAMP:20261120T153140Z
-LAST-MODIFIED:20261120T153140Z
+UID:ufc-fight-night-january-16-2027-fight-13279@ufc-detailed-calendar
+DTSTAMP:20261207T194431Z
+LAST-MODIFIED:20261207T194431Z
 SEQUENCE:0
 DTSTART:20270117T004500Z
 DTEND:20270117T011500Z
@@ -709,10 +403,9 @@ RELATED-TO:ufc-fight-night-january-16-2027-main-card@ufc-detailed-calendar
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
-UID:ufc-fight-night-january-16-2027-fight-alden-coria-michael-aljarouj@ufc-
- detailed-calendar
-DTSTAMP:20261120T153140Z
-LAST-MODIFIED:20261120T153140Z
+UID:ufc-fight-night-january-16-2027-fight-13280@ufc-detailed-calendar
+DTSTAMP:20261207T194431Z
+LAST-MODIFIED:20261207T194431Z
 SEQUENCE:0
 DTSTART:20270117T002000Z
 DTEND:20270117T005000Z
@@ -731,10 +424,9 @@ RELATED-TO:ufc-fight-night-january-16-2027-main-card@ufc-detailed-calendar
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
-UID:ufc-fight-night-january-16-2027-fight-diego-ferreira-marquel-mederos@uf
- c-detailed-calendar
-DTSTAMP:20261120T153140Z
-LAST-MODIFIED:20261120T153140Z
+UID:ufc-fight-night-january-16-2027-fight-13281@ufc-detailed-calendar
+DTSTAMP:20261207T194431Z
+LAST-MODIFIED:20261207T194431Z
 SEQUENCE:0
 DTSTART:20270116T235000Z
 DTEND:20270117T002000Z
@@ -753,10 +445,9 @@ RELATED-TO:ufc-fight-night-january-16-2027-main-card@ufc-detailed-calendar
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
-UID:ufc-fight-night-january-16-2027-fight-magomed-zaynukov-piero-guaylupo@u
- fc-detailed-calendar
-DTSTAMP:20261120T153140Z
-LAST-MODIFIED:20261120T153140Z
+UID:ufc-fight-night-january-16-2027-fight-13282@ufc-detailed-calendar
+DTSTAMP:20261207T194431Z
+LAST-MODIFIED:20261207T194431Z
 SEQUENCE:0
 DTSTART:20270116T232500Z
 DTEND:20270116T235500Z
@@ -775,10 +466,9 @@ RELATED-TO:ufc-fight-night-january-16-2027-main-card@ufc-detailed-calendar
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
-UID:ufc-fight-night-january-16-2027-fight-john-garza-toshiomi-kazama@ufc-de
- tailed-calendar
-DTSTAMP:20261120T153140Z
-LAST-MODIFIED:20261120T153140Z
+UID:ufc-fight-night-january-16-2027-fight-13283@ufc-detailed-calendar
+DTSTAMP:20261207T194431Z
+LAST-MODIFIED:20261207T194431Z
 SEQUENCE:0
 DTSTART:20270116T225500Z
 DTEND:20270116T232500Z
@@ -797,10 +487,9 @@ RELATED-TO:ufc-fight-night-january-16-2027-main-card@ufc-detailed-calendar
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
-UID:ufc-fight-night-january-16-2027-fight-gokhan-saricam-steven-asplund@ufc
- -detailed-calendar
-DTSTAMP:20261120T153140Z
-LAST-MODIFIED:20261120T153140Z
+UID:ufc-fight-night-january-16-2027-fight-13284@ufc-detailed-calendar
+DTSTAMP:20261207T194431Z
+LAST-MODIFIED:20261207T194431Z
 SEQUENCE:0
 DTSTART:20270116T223000Z
 DTEND:20270116T230000Z
@@ -819,10 +508,9 @@ RELATED-TO:ufc-fight-night-january-16-2027-main-card@ufc-detailed-calendar
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
-UID:ufc-fight-night-january-16-2027-fight-karolina-kowalkiewicz-sam-hughes@
- ufc-detailed-calendar
-DTSTAMP:20261120T153140Z
-LAST-MODIFIED:20261120T153140Z
+UID:ufc-fight-night-january-16-2027-fight-13285@ufc-detailed-calendar
+DTSTAMP:20261207T194431Z
+LAST-MODIFIED:20261207T194431Z
 SEQUENCE:0
 DTSTART:20270116T220000Z
 DTEND:20270116T223000Z
@@ -843,19 +531,20 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ufc-fight-night-january-23-2027-fight-13265@ufc-detailed-calendar
 DTSTAMP:20261116T155309Z
-LAST-MODIFIED:20261130T192112Z
-SEQUENCE:3
+LAST-MODIFIED:20261207T194431Z
+SEQUENCE:4
 DTSTART:20270124T032500Z
 DTEND:20270124T035500Z
 SUMMARY:🥊 11. Sean Brady vs. Gabriel Bonfim (estimated)
 DESCRIPTION:Estimated bout time · UFC · card placement TBD\nThe scheduled
   time may move as earlier fights finish.\n• 170lbs/77kg Welterweight\n
- • Brady: 19-2-0 | 34yo | Jiu-Jitsu | +120 (2.20)\n• Bonfim: 20-1-0 | 2
+ • Brady: 19-2-0 | 34yo | Jiu-Jitsu | +125 (2.25)\n• Bonfim: 20-1-0 | 2
  9yo | Striker | -150 (1.67)\n• Odds history:\n  ◦ 30 Nov: Brady 🔴 +
- 120 (2.20) | Bonfim 🟢 -150 (1.67)\nEvent: UFC Fight Night: Brady vs Bon
- fim\nSource: https://www.ufc.com/event/ufc-fight-night-january-23-2027\nMa
- in calendar: https://staircasewit.github.io/mmacalendar/ufc.ics\nEvent sta
- tus: Rescheduled\; previously 23 Jan 2027
+ 120 (2.20) | Bonfim 🟢 -150 (1.67)\n  ◦ 7 Dec: Brady 🔴 +125 (2.25) 
+ | Bonfim 🟢 -150 (1.67)\nEvent: UFC Fight Night: Brady vs Bonfim\nSource
+ : https://www.ufc.com/event/ufc-fight-night-january-23-2027\nMain calendar
+ : https://staircasewit.github.io/mmacalendar/ufc.ics\nEvent status: Resche
+ duled\; previously 23 Jan 2027
 LOCATION:Meta APEX\, Las Vegas\, United States
 URL:https://www.ufc.com/event/ufc-fight-night-january-23-2027
 CATEGORIES:UFC,Estimated Fight,Main Card
