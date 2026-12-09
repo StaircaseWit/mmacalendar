@@ -8629,7 +8629,7 @@
     "bouts": [
       {
         "id": "1669",
-        "order": 5,
+        "order": 13,
         "red": {
           "name": "Shido Boris Esperança",
           "profileUrl": "https://pflmma.com/africa-fighter/shido-boris-esperana",
@@ -8652,8 +8652,32 @@
         "oddsHistory": []
       },
       {
+        "id": "1897",
+        "order": 12,
+        "red": {
+          "name": "Patrick Ocheme",
+          "profileUrl": "https://pflmma.com/africa-fighter/patrick-ocheme",
+          "countryCode": "NG",
+          "birthDate": "1994-11-26",
+          "record": "10-1-0",
+          "style": null,
+          "odds": null
+        },
+        "blue": {
+          "name": "Hussain Al Kurdi",
+          "profileUrl": "https://pflmma.com/africa-fighter/hussain-alkurdi",
+          "countryCode": "BH",
+          "birthDate": "2001-06-05",
+          "record": "3-0-0",
+          "style": null,
+          "odds": null
+        },
+        "details": "155lbs/70kg Lightweight · Finals",
+        "oddsHistory": []
+      },
+      {
         "id": "1671",
-        "order": 4,
+        "order": 11,
         "red": {
           "name": "Dwight Joseph",
           "profileUrl": "https://pflmma.com/africa-fighter/dwight-joseph",
@@ -8677,7 +8701,7 @@
       },
       {
         "id": "1675",
-        "order": 3,
+        "order": 10,
         "red": {
           "name": "Juliet Ukah",
           "profileUrl": "https://pflmma.com/africa-fighter/juliet-ukah",
@@ -8700,8 +8724,80 @@
         "oddsHistory": []
       },
       {
+        "id": "1898",
+        "order": 9,
+        "red": {
+          "name": "Justin Clarke",
+          "profileUrl": "https://pflmma.com/africa-fighter/justin-clarke",
+          "countryCode": "ZA",
+          "birthDate": null,
+          "record": "5-1-0",
+          "style": null,
+          "odds": null
+        },
+        "blue": {
+          "name": "Kevin Odongo Ochieno",
+          "profileUrl": "https://pflmma.com/africa-fighter/kevin-odongoochieno",
+          "countryCode": null,
+          "birthDate": null,
+          "record": "3-0-0",
+          "style": null,
+          "odds": null
+        },
+        "details": "265lbs/120kg Heavyweight",
+        "oddsHistory": []
+      },
+      {
+        "id": "1899",
+        "order": 8,
+        "red": {
+          "name": "Jordan Fongno",
+          "profileUrl": "https://pflmma.com/africa-fighter/jordan-fongno",
+          "countryCode": null,
+          "birthDate": "2001-06-07",
+          "record": "5-1-0",
+          "style": null,
+          "odds": null
+        },
+        "blue": {
+          "name": "Emmanuel Lamptey",
+          "profileUrl": "https://pflmma.com/africa-fighter/emmanuel-lamptey",
+          "countryCode": null,
+          "birthDate": null,
+          "record": "4-0-0",
+          "style": null,
+          "odds": null
+        },
+        "details": "185lbs/84kg Middleweight",
+        "oddsHistory": []
+      },
+      {
+        "id": "1900",
+        "order": 7,
+        "red": {
+          "name": "Rivaldo Pereira",
+          "profileUrl": "https://pflmma.com/africa-fighter/rivaldo-pereira",
+          "countryCode": "LU",
+          "birthDate": "1997-05-17",
+          "record": "4-3-0",
+          "style": null,
+          "odds": null
+        },
+        "blue": {
+          "name": "Mouhamed Tafsir Ba",
+          "profileUrl": "https://pflmma.com/africa-fighter/mouhamed-tafsir-ba",
+          "countryCode": "SN",
+          "birthDate": "2002-12-16",
+          "record": "4-1-0",
+          "style": null,
+          "odds": null
+        },
+        "details": "170lbs/77kg Welterweight",
+        "oddsHistory": []
+      },
+      {
         "id": "1676",
-        "order": 2,
+        "order": 6,
         "red": {
           "name": "Felista Mugo",
           "profileUrl": "https://pflmma.com/africa-fighter/felista-mugo",
@@ -8724,8 +8820,32 @@
         "oddsHistory": []
       },
       {
+        "id": "1901",
+        "order": 5,
+        "red": {
+          "name": "Dona Salim Zigui",
+          "profileUrl": "https://pflmma.com/africa-fighter/dona-salimzigui",
+          "countryCode": null,
+          "birthDate": null,
+          "record": null,
+          "style": null,
+          "odds": null
+        },
+        "blue": {
+          "name": "Berci Noel Moufouha",
+          "profileUrl": "https://pflmma.com/africa-fighter/berci-noelmoufouha",
+          "countryCode": null,
+          "birthDate": null,
+          "record": null,
+          "style": null,
+          "odds": null
+        },
+        "details": "Catchweight",
+        "oddsHistory": []
+      },
+      {
         "id": "1677",
-        "order": 1,
+        "order": 4,
         "red": {
           "name": "Boule Godogo",
           "profileUrl": "https://pflmma.com/africa-fighter/boule-godogo",
@@ -8741,6 +8861,78 @@
           "countryCode": null,
           "birthDate": null,
           "record": "5-0-0",
+          "style": null,
+          "odds": null
+        },
+        "details": "135lbs/61kg Bantamweight",
+        "oddsHistory": []
+      },
+      {
+        "id": "1902",
+        "order": 3,
+        "red": {
+          "name": "Yahaya Yahuza",
+          "profileUrl": "https://pflmma.com/africa-fighter/yahaya-yahuza",
+          "countryCode": null,
+          "birthDate": "2001-06-07",
+          "record": "8-1-0",
+          "style": null,
+          "odds": null
+        },
+        "blue": {
+          "name": "Eslam Abdelbaset",
+          "profileUrl": "https://pflmma.com/africa-fighter/eslam-abdelbaset",
+          "countryCode": null,
+          "birthDate": "1993-10-26",
+          "record": "16-4-0",
+          "style": null,
+          "odds": null
+        },
+        "details": "185lbs/84kg Middleweight",
+        "oddsHistory": []
+      },
+      {
+        "id": "1903",
+        "order": 2,
+        "red": {
+          "name": "Cornel Thompson",
+          "profileUrl": "https://pflmma.com/africa-fighter/cornel-thompson",
+          "countryCode": null,
+          "birthDate": "1995-02-25",
+          "record": "12-4-0",
+          "style": null,
+          "odds": null
+        },
+        "blue": {
+          "name": "Dieye Mor",
+          "profileUrl": "https://pflmma.com/africa-fighter/dieye-mor",
+          "countryCode": null,
+          "birthDate": null,
+          "record": "6-0-0",
+          "style": null,
+          "odds": null
+        },
+        "details": "155lbs/70kg Lightweight",
+        "oddsHistory": []
+      },
+      {
+        "id": "1904",
+        "order": 1,
+        "red": {
+          "name": "Bilal Lamkhanat",
+          "profileUrl": "https://pflmma.com/africa-fighter/bilal-lamkhanat",
+          "countryCode": null,
+          "birthDate": null,
+          "record": "2-0-0",
+          "style": null,
+          "odds": null
+        },
+        "blue": {
+          "name": "Isaac Omeda",
+          "profileUrl": "https://pflmma.com/africa-fighter/isaac-omeda",
+          "countryCode": null,
+          "birthDate": "1997-07-14",
+          "record": "2-0-1",
           "style": null,
           "odds": null
         },
@@ -8788,7 +8980,7 @@
     "bouts": [
       {
         "id": "1585",
-        "order": 13,
+        "order": 14,
         "red": {
           "name": "Taylor Lapilus",
           "profileUrl": "https://pflmma.com/wt-fighter/taylor-lapilus",
@@ -8812,7 +9004,7 @@
       },
       {
         "id": "1589",
-        "order": 12,
+        "order": 13,
         "red": {
           "name": "Boris Atangana",
           "profileUrl": "https://pflmma.com/wt-fighter/boris-atangana",
@@ -8836,7 +9028,7 @@
       },
       {
         "id": "1600",
-        "order": 11,
+        "order": 12,
         "red": {
           "name": "Abdoul Abdouraguimov",
           "profileUrl": "https://pflmma.com/wt-fighter/abdoul-abdouraguimov",
@@ -8860,7 +9052,7 @@
       },
       {
         "id": "1680",
-        "order": 10,
+        "order": 11,
         "red": {
           "name": "Oualy Tandia",
           "profileUrl": "https://pflmma.com/wt-fighter/oualy-tandia",
@@ -8884,7 +9076,7 @@
       },
       {
         "id": "1601",
-        "order": 9,
+        "order": 10,
         "red": {
           "name": "Fabian Edwards",
           "profileUrl": "https://pflmma.com/wt-fighter/fabian-edwards",
@@ -8908,7 +9100,7 @@
       },
       {
         "id": "1689",
-        "order": 8,
+        "order": 9,
         "red": {
           "name": "Baris Adiguzel",
           "profileUrl": "https://pflmma.com/wt-fighter/baris-adiguzel",
@@ -8932,7 +9124,7 @@
       },
       {
         "id": "1673",
-        "order": 7,
+        "order": 8,
         "red": {
           "name": "Bafode Gassama",
           "profileUrl": "https://pflmma.com/wt-fighter/bafode-gassama",
@@ -8956,7 +9148,7 @@
       },
       {
         "id": "1678",
-        "order": 6,
+        "order": 7,
         "red": {
           "name": "Dean Garnett",
           "profileUrl": "https://pflmma.com/wt-fighter/dean-garnett",
@@ -8973,6 +9165,30 @@
           "birthDate": "1995-04-28",
           "record": "8-1-0",
           "style": "Grappler",
+          "odds": null
+        },
+        "details": "135lbs/61kg Bantamweight",
+        "oddsHistory": []
+      },
+      {
+        "id": "1905",
+        "order": 6,
+        "red": {
+          "name": "Mauricio Partida",
+          "profileUrl": "https://pflmma.com/wt-fighter/mauricio-partida",
+          "countryCode": null,
+          "birthDate": null,
+          "record": "11-0-0",
+          "style": null,
+          "odds": null
+        },
+        "blue": {
+          "name": "Luciano Pereira",
+          "profileUrl": "https://pflmma.com/wt-fighter/luciano-pereira",
+          "countryCode": null,
+          "birthDate": "2001-01-08",
+          "record": "16-1-0",
+          "style": null,
           "odds": null
         },
         "details": "135lbs/61kg Bantamweight",

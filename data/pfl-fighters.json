@@ -94,7 +94,7 @@
       "birthDate": "2001-01-08",
       "record": "16-1-0",
       "style": null,
-      "checkedAt": "2026-09-13T10:10:12.597Z"
+      "checkedAt": "2026-12-09T21:09:48.773Z"
     },
     "https://pflmma.com/wt-fighter/borja-garcia": {
       "name": "Borja Garcia",
@@ -390,7 +390,7 @@
       "birthDate": null,
       "record": "5-1-0",
       "style": null,
-      "checkedAt": "2026-09-13T10:10:12.597Z"
+      "checkedAt": "2026-12-09T21:09:48.773Z"
     },
     "https://pflmma.com/africa-fighter/abdoulaye-kane": {
       "name": "Abdoulaye Kane",
@@ -427,10 +427,10 @@
     "https://pflmma.com/africa-fighter/rivaldo-pereira": {
       "name": "Rivaldo Pereira",
       "countryCode": "LU",
-      "birthDate": "1997-05-20",
-      "record": "3-2-0",
+      "birthDate": "1997-05-17",
+      "record": "4-3-0",
       "style": null,
-      "checkedAt": "2026-09-13T10:10:12.597Z"
+      "checkedAt": "2026-12-09T21:09:48.773Z"
     },
     "https://pflmma.com/africa-fighter/emilios-dassi": {
       "name": "Emilios Dassi",
@@ -726,7 +726,7 @@
       "birthDate": "1989-12-18",
       "record": "26-12-0",
       "style": null,
-      "checkedAt": "2026-11-09T16:28:05.706Z"
+      "checkedAt": "2026-12-09T21:09:48.773Z"
     },
     "https://pflmma.com/wt-fighter/jay-jay-wilson": {
       "name": "Jay-Jay Wilson",
@@ -1467,10 +1467,10 @@
     "https://pflmma.com/africa-fighter/cornel-thompson": {
       "name": "Cornel Thompson",
       "countryCode": null,
-      "birthDate": "1995-03-01",
-      "record": "11-3-0",
+      "birthDate": "1995-02-25",
+      "record": "12-4-0",
       "style": null,
-      "checkedAt": "2026-09-13T10:10:12.597Z"
+      "checkedAt": "2026-12-09T21:09:48.773Z"
     },
     "https://pflmma.com/africa-fighter/yahaya-yahuza": {
       "name": "Yahaya Yahuza",
@@ -1478,7 +1478,7 @@
       "birthDate": "2001-06-07",
       "record": "8-1-0",
       "style": null,
-      "checkedAt": "2026-09-13T10:10:12.597Z"
+      "checkedAt": "2026-12-09T21:09:48.773Z"
     },
     "https://pflmma.com/africa-fighter/jordan-fongno": {
       "name": "Jordan Fongno",
@@ -1486,7 +1486,7 @@
       "birthDate": "2001-06-07",
       "record": "5-1-0",
       "style": null,
-      "checkedAt": "2026-09-13T10:10:12.597Z"
+      "checkedAt": "2026-12-09T21:09:48.773Z"
     },
     "https://pflmma.com/africa-fighter/edson-machavane": {
       "name": "Edson Machavane",
@@ -2438,7 +2438,7 @@
       "birthDate": "2002-05-12",
       "record": "6-0-0",
       "style": null,
-      "checkedAt": "2026-11-09T16:28:05.706Z"
+      "checkedAt": "2026-12-09T21:09:48.773Z"
     },
     "https://pflmma.com/wt-fighter/jp-saintlouis": {
       "name": "JP Saint Louis",
@@ -2654,7 +2654,7 @@
       "birthDate": "2004-11-27",
       "record": "9-1-0",
       "style": null,
-      "checkedAt": "2026-11-09T16:28:05.706Z"
+      "checkedAt": "2026-12-09T21:09:48.773Z"
     },
     "https://pflmma.com/wt-fighter/leon-hill": {
       "name": "Leon Hill",
@@ -2975,6 +2975,70 @@
       "record": "10-0-0",
       "style": null,
       "checkedAt": "2026-12-03T07:32:27.666Z"
+    },
+    "https://pflmma.com/africa-fighter/kevin-odongoochieno": {
+      "name": "Kevin Odongo Ochieno",
+      "countryCode": null,
+      "birthDate": null,
+      "record": "3-0-0",
+      "style": null,
+      "checkedAt": "2026-12-09T21:09:48.773Z"
+    },
+    "https://pflmma.com/africa-fighter/emmanuel-lamptey": {
+      "name": "Emmanuel Lamptey",
+      "countryCode": null,
+      "birthDate": null,
+      "record": "4-0-0",
+      "style": null,
+      "checkedAt": "2026-12-09T21:09:48.773Z"
+    },
+    "https://pflmma.com/africa-fighter/dona-salimzigui": {
+      "name": "Dona Salim Zigui",
+      "countryCode": null,
+      "birthDate": null,
+      "record": null,
+      "style": null,
+      "checkedAt": "2026-12-09T21:09:48.773Z"
+    },
+    "https://pflmma.com/africa-fighter/berci-noelmoufouha": {
+      "name": "Berci Noel Moufouha",
+      "countryCode": null,
+      "birthDate": null,
+      "record": null,
+      "style": null,
+      "checkedAt": "2026-12-09T21:09:48.773Z"
+    },
+    "https://pflmma.com/africa-fighter/eslam-abdelbaset": {
+      "name": "Eslam Abdelbaset",
+      "countryCode": null,
+      "birthDate": "1993-10-26",
+      "record": "16-4-0",
+      "style": null,
+      "checkedAt": "2026-12-09T21:09:48.773Z"
+    },
+    "https://pflmma.com/africa-fighter/dieye-mor": {
+      "name": "Dieye Mor",
+      "countryCode": null,
+      "birthDate": null,
+      "record": "6-0-0",
+      "style": null,
+      "checkedAt": "2026-12-09T21:09:48.773Z"
+    },
+    "https://pflmma.com/africa-fighter/bilal-lamkhanat": {
+      "name": "Bilal Lamkhanat",
+      "countryCode": null,
+      "birthDate": null,
+      "record": "2-0-0",
+      "style": null,
+      "checkedAt": "2026-12-09T21:09:48.773Z"
+    },
+    "https://pflmma.com/africa-fighter/isaac-omeda": {
+      "name": "Isaac Omeda",
+      "countryCode": null,
+      "birthDate": "1997-07-14",
+      "record": "2-0-1",
+      "style": null,
+      "checkedAt": "2026-12-09T21:09:48.773Z"
     }
   }
 }

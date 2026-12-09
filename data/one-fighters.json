@@ -600,7 +600,7 @@
       "age": 25,
       "record": "3-1-0",
       "style": null,
-      "checkedAt": "2026-09-13T13:26:38.921Z"
+      "checkedAt": "2026-12-09T21:09:48.773Z"
     },
     "https://www.onefc.com/athletes/korpai-sor-yingcharoenkarnchang/": {
       "country": "Thailand",
@@ -787,9 +787,9 @@
     "https://www.onefc.com/athletes/dedduanglek/": {
       "country": "Thailand",
       "age": 23,
-      "record": "9-6-0",
+      "record": "10-6-0",
       "style": "Striker",
-      "checkedAt": "2026-09-13T13:29:50.544Z"
+      "checkedAt": "2026-12-09T21:09:48.773Z"
     },
     "https://www.onefc.com/athletes/kongsuk-sitsarawatsuer/": {
       "country": "Thailand",
@@ -3107,6 +3107,20 @@
       "record": "10-1-0",
       "style": null,
       "checkedAt": "2026-12-03T07:32:27.666Z"
+    },
+    "https://www.onefc.com/athletes/aziz-calim/": {
+      "country": "Indonesia / Philippines",
+      "age": 29,
+      "record": "1-3-0",
+      "style": "Striker",
+      "checkedAt": "2026-12-09T21:09:48.773Z"
+    },
+    "https://www.onefc.com/athletes/iszham-ramlan/": {
+      "country": "Malaysia",
+      "age": 22,
+      "record": null,
+      "style": null,
+      "checkedAt": "2026-12-09T21:09:48.773Z"
     }
   }
 }

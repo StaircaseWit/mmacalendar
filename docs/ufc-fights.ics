@@ -11,35 +11,13 @@ X-APPLE-CALENDAR-COLOR:#D8070C
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:ufc-335-fight-13223@ufc-detailed-calendar
-DTSTAMP:20261016T112942Z
-LAST-MODIFIED:20261207T194431Z
-SEQUENCE:5
-DTSTART:20261212T233000Z
-DTEND:20261213T000000Z
-SUMMARY:🥊 4. Quentin Pasley vs. Junior Tafa (estimated)
-DESCRIPTION:Estimated bout time · UFC · Early Prelims\nThe scheduled time
-  may move as earlier fights finish.\n• 205lbs/93kg Light Heavyweight\n
- • Pasley: 1-0-0 | 25yo | -335 (1.30)\n• Tafa: 7-6-0 | 30yo | Kickboxer
-  | +317 (4.17)\n• Odds history:\n  ◦ 4 Dec: Pasley 🟢 -317 (1.32) | 
- Tafa 🔴 +300 (4.00)\n  ◦ 7 Dec: Pasley 🟢 -335 (1.30) | Tafa 🔴 +3
- 17 (4.17)\nEvent: UFC 335: Oliveira vs Lopes\nSource: https://www.ufc.com/
- event/ufc-335\nMain calendar: https://staircasewit.github.io/mmacalendar/u
- fc.ics\nEvent status: Scheduled
-LOCATION:T-Mobile Arena\, Las Vegas\, United States
-URL:https://www.ufc.com/event/ufc-335
-CATEGORIES:UFC,Estimated Fight,Early Prelims
-RELATED-TO:ufc-335-early-prelims@ufc-detailed-calendar
-STATUS:TENTATIVE
-END:VEVENT
-BEGIN:VEVENT
 UID:ufc-335-fight-13288@ufc-detailed-calendar
 DTSTAMP:20261130T192112Z
-LAST-MODIFIED:20261207T194431Z
-SEQUENCE:2
-DTSTART:20261212T230000Z
-DTEND:20261212T233000Z
-SUMMARY:🥊 3. Jacqueline Cavalcanti vs. Michelle Montague (estimated)
+LAST-MODIFIED:20261209T210948Z
+SEQUENCE:3
+DTSTART:20261212T233000Z
+DTEND:20261213T000000Z
+SUMMARY:🥊 4. Jacqueline Cavalcanti vs. Michelle Montague (estimated)
 DESCRIPTION:Estimated bout time · UFC · Early Prelims\nThe scheduled time
   may move as earlier fights finish.\n• 135lbs/61kg Women's Bantamweight\
  n• Cavalcanti: 10-2-0 | 29yo | Striker | +156 (2.56)\n• Montague: 8-0-
@@ -57,11 +35,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ufc-335-fight-13309@ufc-detailed-calendar
 DTSTAMP:20261207T194431Z
-LAST-MODIFIED:20261207T194431Z
-SEQUENCE:0
-DTSTART:20261212T223000Z
-DTEND:20261212T230000Z
-SUMMARY:🥊 2. Malcolm Wellmaker vs. John Yannis (estimated)
+LAST-MODIFIED:20261209T210948Z
+SEQUENCE:1
+DTSTART:20261212T230000Z
+DTEND:20261212T233000Z
+SUMMARY:🥊 3. Malcolm Wellmaker vs. John Yannis (estimated)
 DESCRIPTION:Estimated bout time · UFC · Early Prelims\nThe scheduled time
   may move as earlier fights finish.\n• 145lbs/66kg Featherweight\n• We
  llmaker: 10-3-0 | 32yo | Striker | -163 (1.61)\n• Yannis: 10-5-0 | 32yo 
@@ -76,13 +54,33 @@ RELATED-TO:ufc-335-early-prelims@ufc-detailed-calendar
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
+UID:ufc-335-fight-13310@ufc-detailed-calendar
+DTSTAMP:20261209T210948Z
+LAST-MODIFIED:20261209T210948Z
+SEQUENCE:0
+DTSTART:20261212T223000Z
+DTEND:20261212T230000Z
+SUMMARY:🥊 2. Angela Hill vs. Shanelle Dyer (estimated)
+DESCRIPTION:Estimated bout time · UFC · Early Prelims\nThe scheduled time
+  may move as earlier fights finish.\n• 115lbs/52kg Women's Strawweight\n
+ • Hill: 19-16-0 | 41yo | Muay Thai\n• Dyer: 8-1-0 | 25yo | Muay Thai\n
+ • Odds history: not checked yet\nEvent: UFC 335: Oliveira vs Lopes\nSour
+ ce: https://www.ufc.com/event/ufc-335\nMain calendar: https://staircasewit
+ .github.io/mmacalendar/ufc.ics\nEvent status: Scheduled
+LOCATION:T-Mobile Arena\, Las Vegas\, United States
+URL:https://www.ufc.com/event/ufc-335
+CATEGORIES:UFC,Estimated Fight,Early Prelims
+RELATED-TO:ufc-335-early-prelims@ufc-detailed-calendar
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
 UID:ufc-335-fight-13289@ufc-detailed-calendar
 DTSTAMP:20261130T192112Z
-LAST-MODIFIED:20261207T194431Z
-SEQUENCE:2
+LAST-MODIFIED:20261209T210948Z
+SEQUENCE:3
 DTSTART:20261212T220000Z
 DTEND:20261212T223000Z
-SUMMARY:🥊 1. Roque Conceicao vs. Nilson Rojas (estimated)
+SUMMARY:🥊 1. Roque Conceição vs. Nilson Rojas (estimated)
 DESCRIPTION:Estimated bout time · UFC · Early Prelims\nThe scheduled time
   may move as earlier fights finish.\n• 125lbs/57kg Flyweight\n• Concei
  cao: 1-1-0 | 27yo | -203 (1.49)\n• Rojas: 9-1-0 | 27yo | Freestyle | +19
@@ -98,13 +96,35 @@ RELATED-TO:ufc-335-early-prelims@ufc-detailed-calendar
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
+UID:ufc-335-fight-13269@ufc-detailed-calendar
+DTSTAMP:20261118T154408Z
+LAST-MODIFIED:20261209T210948Z
+SEQUENCE:5
+DTSTART:20261213T013000Z
+DTEND:20261213T020000Z
+SUMMARY:🥊 4. Kyler Phillips vs. Ethyn Ewing (estimated)
+DESCRIPTION:Estimated bout time · UFC · Prelims\nThe scheduled time may m
+ ove as earlier fights finish.\n• 135lbs/61kg Bantamweight\n• Phillips:
+  12-5-0 | 31yo | +245 (3.45)\n• Ewing: 10-2-0 | 28yo | MMA | -257 (1.39)
+ \n• Odds history:\n  ◦ 4 Dec: Phillips 🔴 +230 (3.30) | Ewing 🟢 -
+ 233 (1.43)\n  ◦ 7 Dec: Phillips 🔴 +245 (3.45) | Ewing 🟢 -257 (1.39
+ )\nEvent: UFC 335: Oliveira vs Lopes\nSource: https://www.ufc.com/event/uf
+ c-335\nMain calendar: https://staircasewit.github.io/mmacalendar/ufc.ics\n
+ Event status: Scheduled
+LOCATION:T-Mobile Arena\, Las Vegas\, United States
+URL:https://www.ufc.com/event/ufc-335
+CATEGORIES:UFC,Estimated Fight,Prelims
+RELATED-TO:ufc-335-prelims@ufc-detailed-calendar
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
 UID:ufc-335-fight-13305@ufc-detailed-calendar
 DTSTAMP:20261203T073227Z
-LAST-MODIFIED:20261207T194431Z
-SEQUENCE:2
+LAST-MODIFIED:20261209T210948Z
+SEQUENCE:3
 DTSTART:20261213T010000Z
 DTEND:20261213T013000Z
-SUMMARY:🥊 2. Chase Hooper vs. Chris Padilla (estimated)
+SUMMARY:🥊 3. Chase Hooper vs. Chris Padilla (estimated)
 DESCRIPTION:Estimated bout time · UFC · Prelims\nThe scheduled time may m
  ove as earlier fights finish.\n• 155lbs/70kg Lightweight\n• Hooper: 17
  -5-1 | 27yo | Grappler | +180 (2.80)\n• Padilla: 18-6-1 | 31yo | -170 (1
@@ -122,11 +142,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ufc-335-fight-13306@ufc-detailed-calendar
 DTSTAMP:20261203T073227Z
-LAST-MODIFIED:20261207T194431Z
-SEQUENCE:2
-DTSTART:20261213T000000Z
-DTEND:20261213T003000Z
-SUMMARY:🥊 1. Chris Gutierrez vs. Cody Haddon (estimated)
+LAST-MODIFIED:20261209T210948Z
+SEQUENCE:3
+DTSTART:20261213T003000Z
+DTEND:20261213T010000Z
+SUMMARY:🥊 2. Chris Gutierrez vs. Cody Haddon (estimated)
 DESCRIPTION:Estimated bout time · UFC · Prelims\nThe scheduled time may m
  ove as earlier fights finish.\n• 135lbs/61kg Bantamweight\n• Gutierrez
  : 22-6-2 | 35yo | Freestyle | +300 (4.00)\n• Haddon: 9-1-0 | 28yo | MMA 
@@ -135,6 +155,28 @@ DESCRIPTION:Estimated bout time · UFC · Prelims\nThe scheduled time may m
  n 🟢 -317 (1.32)\nEvent: UFC 335: Oliveira vs Lopes\nSource: https://www
  .ufc.com/event/ufc-335\nMain calendar: https://staircasewit.github.io/mmac
  alendar/ufc.ics\nEvent status: Scheduled
+LOCATION:T-Mobile Arena\, Las Vegas\, United States
+URL:https://www.ufc.com/event/ufc-335
+CATEGORIES:UFC,Estimated Fight,Prelims
+RELATED-TO:ufc-335-prelims@ufc-detailed-calendar
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:ufc-335-fight-13223@ufc-detailed-calendar
+DTSTAMP:20261016T112942Z
+LAST-MODIFIED:20261209T210948Z
+SEQUENCE:6
+DTSTART:20261213T000000Z
+DTEND:20261213T003000Z
+SUMMARY:🥊 1. Quentin Pasley vs. Junior Tafa (estimated)
+DESCRIPTION:Estimated bout time · UFC · Prelims\nThe scheduled time may m
+ ove as earlier fights finish.\n• 205lbs/93kg Light Heavyweight\n• Pasl
+ ey: 1-0-0 | 25yo | -335 (1.30)\n• Tafa: 7-6-0 | 30yo | Kickboxer | +317 
+ (4.17)\n• Odds history:\n  ◦ 4 Dec: Pasley 🟢 -317 (1.32) | Tafa 
+ 🔴 +300 (4.00)\n  ◦ 7 Dec: Pasley 🟢 -335 (1.30) | Tafa 🔴 +317 (4
+ .17)\nEvent: UFC 335: Oliveira vs Lopes\nSource: https://www.ufc.com/event
+ /ufc-335\nMain calendar: https://staircasewit.github.io/mmacalendar/ufc.ic
+ s\nEvent status: Scheduled
 LOCATION:T-Mobile Arena\, Las Vegas\, United States
 URL:https://www.ufc.com/event/ufc-335
 CATEGORIES:UFC,Estimated Fight,Prelims
@@ -212,19 +254,17 @@ RELATED-TO:ufc-335-main-card@ufc-detailed-calendar
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
-UID:ufc-335-fight-13308@ufc-detailed-calendar
-DTSTAMP:20261204T145601Z
-LAST-MODIFIED:20261207T194431Z
-SEQUENCE:1
+UID:ufc-335-fight-13311@ufc-detailed-calendar
+DTSTAMP:20261209T210948Z
+LAST-MODIFIED:20261209T210948Z
+SEQUENCE:0
 DTSTART:20261213T023500Z
 DTEND:20261213T030500Z
-SUMMARY:🥊 2. Damian Pinas vs. Chris Ewert (estimated)
+SUMMARY:🥊 2. King Green vs. Jared Gordon (estimated)
 DESCRIPTION:Estimated bout time · UFC · Main Card\nThe scheduled time may
-  move as earlier fights finish.\n• 205lbs/93kg Light Heavyweight\n• Pi
- nas: 11-1-0 | 24yo | MMA | -733 (1.14)\n• Ewert: 7-1-0 | 33yo | Striker 
- | +669 (7.69)\n• Odds history:\n  ◦ 4 Dec: Pinas 🟢 -525 (1.19) | Ew
- ert 🔴 +500 (6.00)\n  ◦ 7 Dec: Pinas 🟢 -733 (1.14) | Ewert 🔴 +66
- 9 (7.69)\nEvent: UFC 335: Oliveira vs Lopes\nSource: https://www.ufc.com/e
+  move as earlier fights finish.\n• Catchweight\n• Green: 36-18-1 | 40y
+ o | MMA\n• Gordon: 21-10-0 | 38yo | Freestyle\n• Odds history: not che
+ cked yet\nEvent: UFC 335: Oliveira vs Lopes\nSource: https://www.ufc.com/e
  vent/ufc-335\nMain calendar: https://staircasewit.github.io/mmacalendar/uf
  c.ics\nEvent status: Scheduled
 LOCATION:T-Mobile Arena\, Las Vegas\, United States
@@ -234,21 +274,21 @@ RELATED-TO:ufc-335-main-card@ufc-detailed-calendar
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
-UID:ufc-335-fight-13269@ufc-detailed-calendar
-DTSTAMP:20261118T154408Z
-LAST-MODIFIED:20261207T194431Z
-SEQUENCE:4
+UID:ufc-335-fight-13308@ufc-detailed-calendar
+DTSTAMP:20261204T145601Z
+LAST-MODIFIED:20261209T210948Z
+SEQUENCE:2
 DTSTART:20261213T020000Z
 DTEND:20261213T023000Z
-SUMMARY:🥊 1. Kyler Phillips vs. Ethyn Ewing (estimated)
+SUMMARY:🥊 1. Damian Pinas vs. Chris Ewert (estimated)
 DESCRIPTION:Estimated bout time · UFC · Main Card\nThe scheduled time may
-  move as earlier fights finish.\n• 135lbs/61kg Bantamweight\n• Phillip
- s: 12-5-0 | 31yo | +245 (3.45)\n• Ewing: 10-2-0 | 28yo | MMA | -257 (1.3
- 9)\n• Odds history:\n  ◦ 4 Dec: Phillips 🔴 +230 (3.30) | Ewing 🟢
-  -233 (1.43)\n  ◦ 7 Dec: Phillips 🔴 +245 (3.45) | Ewing 🟢 -257 (1.
- 39)\nEvent: UFC 335: Oliveira vs Lopes\nSource: https://www.ufc.com/event/
- ufc-335\nMain calendar: https://staircasewit.github.io/mmacalendar/ufc.ics
- \nEvent status: Scheduled
+  move as earlier fights finish.\n• 205lbs/93kg Light Heavyweight\n• Pi
+ nas: 11-1-0 | 24yo | MMA | -733 (1.14)\n• Ewert: 7-1-0 | 33yo | Striker 
+ | +669 (7.69)\n• Odds history:\n  ◦ 4 Dec: Pinas 🟢 -525 (1.19) | Ew
+ ert 🔴 +500 (6.00)\n  ◦ 7 Dec: Pinas 🟢 -733 (1.14) | Ewert 🔴 +66
+ 9 (7.69)\nEvent: UFC 335: Oliveira vs Lopes\nSource: https://www.ufc.com/e
+ vent/ufc-335\nMain calendar: https://staircasewit.github.io/mmacalendar/uf
+ c.ics\nEvent status: Scheduled
 LOCATION:T-Mobile Arena\, Las Vegas\, United States
 URL:https://www.ufc.com/event/ufc-335
 CATEGORIES:UFC,Estimated Fight,Main Card
@@ -1065,11 +1105,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ufc-fight-night-february-13-2027-fight-13264@ufc-detailed-calendar
 DTSTAMP:20261116T155309Z
-LAST-MODIFIED:20261203T073227Z
-SEQUENCE:3
-DTSTART:20270213T220000Z
-DTEND:20270213T223000Z
-SUMMARY:🥊 1. Joe Pyfer vs. Bo Nickal (estimated)
+LAST-MODIFIED:20261209T210948Z
+SEQUENCE:4
+DTSTART:20270214T031000Z
+DTEND:20270214T034000Z
+SUMMARY:🥊 7. Joe Pyfer vs. Bo Nickal (estimated)
 DESCRIPTION:Estimated bout time · UFC · card placement TBD\nThe scheduled
   time may move as earlier fights finish.\n• 185lbs/84kg Middleweight\n
  • Pyfer: 16-3-0 | 30yo | Boxing\n• Nickal: 9-1-0 | 31yo | Wrestler\n
@@ -1077,6 +1117,138 @@ DESCRIPTION:Estimated bout time · UFC · card placement TBD\nThe scheduled
  \nSource: https://www.ufc.com/event/ufc-fight-night-february-13-2027\nMain
   calendar: https://staircasewit.github.io/mmacalendar/ufc.ics\nEvent statu
  s: Rescheduled\; previously 13 Feb 2027
+LOCATION:Rocket Arena\, Cleveland\, United States
+URL:https://www.ufc.com/event/ufc-fight-night-february-13-2027
+CATEGORIES:UFC,Estimated Fight,Main Card
+RELATED-TO:ufc-fight-night-february-13-2027-main-card@ufc-detailed-calendar
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:ufc-fight-night-february-13-2027-fight-carlos-vera-cody-garbrandt@ufc-d
+ etailed-calendar
+DTSTAMP:20261209T210948Z
+LAST-MODIFIED:20261209T210948Z
+SEQUENCE:0
+DTSTART:20270214T021500Z
+DTEND:20270214T024500Z
+SUMMARY:🥊 6. Cody Garbrandt vs. Carlos Vera (estimated)
+DESCRIPTION:Estimated bout time · UFC · card placement TBD\nThe scheduled
+  time may move as earlier fights finish.\n• 135lbs/61kg Bantamweight\n
+ • Garbrandt: 15-8-0 | 35yo | Freestyle\n• Vera: 12-4-0 | 39yo | Jiu-Ji
+ tsu\n• Odds history: not checked yet\nEvent: UFC Fight Night: Pyfer vs N
+ ickal\nSource: https://www.ufc.com/event/ufc-fight-night-february-13-2027\
+ nMain calendar: https://staircasewit.github.io/mmacalendar/ufc.ics\nEvent 
+ status: Rescheduled\; previously 13 Feb 2027
+LOCATION:Rocket Arena\, Cleveland\, United States
+URL:https://www.ufc.com/event/ufc-fight-night-february-13-2027
+CATEGORIES:UFC,Estimated Fight,Main Card
+RELATED-TO:ufc-fight-night-february-13-2027-main-card@ufc-detailed-calendar
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:ufc-fight-night-february-13-2027-fight-jovan-leka-thomas-petersen@ufc-d
+ etailed-calendar
+DTSTAMP:20261209T210948Z
+LAST-MODIFIED:20261209T210948Z
+SEQUENCE:0
+DTSTART:20270214T012500Z
+DTEND:20270214T015500Z
+SUMMARY:🥊 5. Jovan Leka vs. Thomas Petersen (estimated)
+DESCRIPTION:Estimated bout time · UFC · card placement TBD\nThe scheduled
+  time may move as earlier fights finish.\n• 265lbs/120kg Heavyweight\n
+ • Leka: 14-2-0 | 24yo | Striker\n• Petersen: 12-5-0 | 31yo | Boxer\n
+ • Odds history: not checked yet\nEvent: UFC Fight Night: Pyfer vs Nickal
+ \nSource: https://www.ufc.com/event/ufc-fight-night-february-13-2027\nMain
+  calendar: https://staircasewit.github.io/mmacalendar/ufc.ics\nEvent statu
+ s: Rescheduled\; previously 13 Feb 2027
+LOCATION:Rocket Arena\, Cleveland\, United States
+URL:https://www.ufc.com/event/ufc-fight-night-february-13-2027
+CATEGORIES:UFC,Estimated Fight,Main Card
+RELATED-TO:ufc-fight-night-february-13-2027-main-card@ufc-detailed-calendar
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:ufc-fight-night-february-13-2027-fight-manolo-zecchini-taner-trembley@u
+ fc-detailed-calendar
+DTSTAMP:20261209T210948Z
+LAST-MODIFIED:20261209T210948Z
+SEQUENCE:0
+DTSTART:20270214T003500Z
+DTEND:20270214T010500Z
+SUMMARY:🥊 4. Taner Trembley vs. Manolo Zecchini (estimated)
+DESCRIPTION:Estimated bout time · UFC · card placement TBD\nThe scheduled
+  time may move as earlier fights finish.\n• 145lbs/66kg Featherweight\n
+ • Trembley: 0-1-0 | 32yo\n• Zecchini: 11-5-0 | 30yo | Striker\n• Odd
+ s history: not checked yet\nEvent: UFC Fight Night: Pyfer vs Nickal\nSourc
+ e: https://www.ufc.com/event/ufc-fight-night-february-13-2027\nMain calend
+ ar: https://staircasewit.github.io/mmacalendar/ufc.ics\nEvent status: Resc
+ heduled\; previously 13 Feb 2027
+LOCATION:Rocket Arena\, Cleveland\, United States
+URL:https://www.ufc.com/event/ufc-fight-night-february-13-2027
+CATEGORIES:UFC,Estimated Fight,Main Card
+RELATED-TO:ufc-fight-night-february-13-2027-main-card@ufc-detailed-calendar
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:ufc-fight-night-february-13-2027-fight-alex-perez-mitch-raposo@ufc-deta
+ iled-calendar
+DTSTAMP:20261209T210948Z
+LAST-MODIFIED:20261209T210948Z
+SEQUENCE:0
+DTSTART:20270213T234500Z
+DTEND:20270214T001500Z
+SUMMARY:🥊 3. Mitch Raposo vs. Alex Perez (estimated)
+DESCRIPTION:Estimated bout time · UFC · card placement TBD\nThe scheduled
+  time may move as earlier fights finish.\n• 125lbs/57kg Flyweight\n• R
+ aposo: 12-3-0 | 28yo | Freestyle\n• Perez: 26-11-0 | 34yo | Freestyle\n
+ • Odds history: not checked yet\nEvent: UFC Fight Night: Pyfer vs Nickal
+ \nSource: https://www.ufc.com/event/ufc-fight-night-february-13-2027\nMain
+  calendar: https://staircasewit.github.io/mmacalendar/ufc.ics\nEvent statu
+ s: Rescheduled\; previously 13 Feb 2027
+LOCATION:Rocket Arena\, Cleveland\, United States
+URL:https://www.ufc.com/event/ufc-fight-night-february-13-2027
+CATEGORIES:UFC,Estimated Fight,Main Card
+RELATED-TO:ufc-fight-night-february-13-2027-main-card@ufc-detailed-calendar
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:ufc-fight-night-february-13-2027-fight-ollie-schmid-sean-king-iii@ufc-d
+ etailed-calendar
+DTSTAMP:20261209T210948Z
+LAST-MODIFIED:20261209T210948Z
+SEQUENCE:0
+DTSTART:20270213T225000Z
+DTEND:20270213T232000Z
+SUMMARY:🥊 2. Sean King III vs. Ollie Schmid (estimated)
+DESCRIPTION:Estimated bout time · UFC · card placement TBD\nThe scheduled
+  time may move as earlier fights finish.\n• 145lbs/66kg Featherweight\n
+ • King III: 7-0-0 | 23yo | MMA\n• Schmid: 5-3-0 | 26yo | Striker\n• 
+ Odds history: not checked yet\nEvent: UFC Fight Night: Pyfer vs Nickal\nSo
+ urce: https://www.ufc.com/event/ufc-fight-night-february-13-2027\nMain cal
+ endar: https://staircasewit.github.io/mmacalendar/ufc.ics\nEvent status: R
+ escheduled\; previously 13 Feb 2027
+LOCATION:Rocket Arena\, Cleveland\, United States
+URL:https://www.ufc.com/event/ufc-fight-night-february-13-2027
+CATEGORIES:UFC,Estimated Fight,Main Card
+RELATED-TO:ufc-fight-night-february-13-2027-main-card@ufc-detailed-calendar
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:ufc-fight-night-february-13-2027-fight-cezary-oleksiejczuk-ryan-loder@u
+ fc-detailed-calendar
+DTSTAMP:20261209T210948Z
+LAST-MODIFIED:20261209T210948Z
+SEQUENCE:0
+DTSTART:20270213T220000Z
+DTEND:20270213T223000Z
+SUMMARY:🥊 1. Cezary Oleksiejczuk vs. Ryan Loder (estimated)
+DESCRIPTION:Estimated bout time · UFC · card placement TBD\nThe scheduled
+  time may move as earlier fights finish.\n• 185lbs/84kg Middleweight\n
+ • Oleksiejczuk: 17-3-0 | 27yo | MMA\n• Loder: 8-3-0 | 35yo | Wrestling
+ \n• Odds history: not checked yet\nEvent: UFC Fight Night: Pyfer vs Nick
+ al\nSource: https://www.ufc.com/event/ufc-fight-night-february-13-2027\nMa
+ in calendar: https://staircasewit.github.io/mmacalendar/ufc.ics\nEvent sta
+ tus: Rescheduled\; previously 13 Feb 2027
 LOCATION:Rocket Arena\, Cleveland\, United States
 URL:https://www.ufc.com/event/ufc-fight-night-february-13-2027
 CATEGORIES:UFC,Estimated Fight,Main Card

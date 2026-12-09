@@ -89,7 +89,7 @@
       "familyName": "King III",
       "record": "7-0-0",
       "fightingStyle": "MMA",
-      "checkedAt": "2026-09-13T08:04:44.499Z"
+      "checkedAt": "2026-12-09T21:09:48.773Z"
     },
     "https://www.ufc.com/athlete/jose-miguel-delgado": {
       "birthDate": "1998-04-21",
@@ -754,7 +754,7 @@
       "familyName": "Perez",
       "record": "26-11-0",
       "fightingStyle": "Freestyle",
-      "checkedAt": "2026-09-13T08:04:44.499Z"
+      "checkedAt": "2026-12-09T21:09:48.773Z"
     },
     "https://www.ufc.com/athlete/alessandro-costa": {
       "birthDate": "1996-01-28",
@@ -1144,9 +1144,9 @@
     "https://www.ufc.com/athlete/thomas-petersen": {
       "birthDate": "1995-03-30",
       "familyName": "Petersen",
-      "record": "11-5-0",
+      "record": "12-5-0",
       "fightingStyle": "Boxer",
-      "checkedAt": "2026-11-02T16:02:26.576Z"
+      "checkedAt": "2026-12-09T21:09:48.773Z"
     },
     "https://www.ufc.com/athlete/sam-patterson": {
       "birthDate": "1996-04-30",
@@ -1580,7 +1580,7 @@
       "familyName": "Dyer",
       "record": "8-1-0",
       "fightingStyle": "Muay Thai",
-      "checkedAt": "2026-09-13T08:04:44.499Z"
+      "checkedAt": "2026-12-09T21:09:48.773Z"
     },
     "https://www.ufc.com/athlete/anthony-hernandez": {
       "birthDate": "1993-10-18",
@@ -2544,9 +2544,9 @@
     "https://www.ufc.com/athlete/ollie-schmid": {
       "birthDate": "2000-12-28",
       "familyName": "Schmid",
-      "record": "4-3-0",
+      "record": "5-3-0",
       "fightingStyle": "Striker",
-      "checkedAt": "2026-11-06T14:21:26.351Z"
+      "checkedAt": "2026-12-09T21:09:48.773Z"
     },
     "https://www.ufc.com/athlete/wellington-turman": {
       "birthDate": "1996-07-22",
@@ -2789,9 +2789,9 @@
     "https://www.ufc.com/athlete/mitch-raposo": {
       "birthDate": "1998-10-16",
       "familyName": "Raposo",
-      "record": "11-3-0",
+      "record": "12-3-0",
       "fightingStyle": "Freestyle",
-      "checkedAt": "2026-11-04T14:37:57.238Z"
+      "checkedAt": "2026-12-09T21:09:48.773Z"
     },
     "https://www.ufc.com/athlete/carlos-calderon": {
       "birthDate": "1996-02-10",
@@ -2803,9 +2803,9 @@
     "https://www.ufc.com/athlete/jared-gordon": {
       "birthDate": "1988-09-06",
       "familyName": "Gordon",
-      "record": "21-9-0",
+      "record": "21-10-0",
       "fightingStyle": "Freestyle",
-      "checkedAt": "2026-11-13T14:39:03.976Z"
+      "checkedAt": "2026-12-09T21:09:48.773Z"
     },
     "https://www.ufc.com/athlete/melquizael-costa": {
       "birthDate": "1996-09-14",
@@ -3275,6 +3275,69 @@
       "record": "10-5-0",
       "fightingStyle": "Freestyle",
       "checkedAt": "2026-12-07T19:44:31.888Z"
+    },
+    "https://www.ufc.com/athlete/angela-hill": {
+      "birthDate": "1985-01-12",
+      "familyName": "Hill",
+      "record": "19-16-0",
+      "fightingStyle": "Muay Thai",
+      "checkedAt": "2026-12-09T21:09:48.773Z"
+    },
+    "https://www.ufc.com/athlete/king-green": {
+      "birthDate": "1986-09-09",
+      "familyName": "Green",
+      "record": "36-18-1",
+      "fightingStyle": "MMA",
+      "checkedAt": "2026-12-09T21:09:48.773Z"
+    },
+    "https://www.ufc.com/athlete/jovan-leka": {
+      "birthDate": "2002-03-15",
+      "familyName": "Leka",
+      "record": "14-2-0",
+      "fightingStyle": "Striker",
+      "checkedAt": "2026-12-09T21:09:48.773Z"
+    },
+    "https://www.ufc.com/athlete/carlos-vera": {
+      "birthDate": "1987-11-05",
+      "familyName": "Vera",
+      "record": "12-4-0",
+      "fightingStyle": "Jiu-Jitsu",
+      "checkedAt": "2026-12-09T21:09:48.773Z"
+    },
+    "https://www.ufc.com/athlete/cody-garbrandt": {
+      "birthDate": "1991-07-07",
+      "familyName": "Garbrandt",
+      "record": "15-8-0",
+      "fightingStyle": "Freestyle",
+      "checkedAt": "2026-12-09T21:09:48.773Z"
+    },
+    "https://www.ufc.com/athlete/taner-trembley": {
+      "birthDate": "1994-12-28",
+      "familyName": "Trembley",
+      "record": "0-1-0",
+      "fightingStyle": null,
+      "checkedAt": "2026-12-09T21:09:48.773Z"
+    },
+    "https://www.ufc.com/athlete/manolo-zecchini": {
+      "birthDate": "1996-10-22",
+      "familyName": "Zecchini",
+      "record": "11-5-0",
+      "fightingStyle": "Striker",
+      "checkedAt": "2026-12-09T21:09:48.773Z"
+    },
+    "https://www.ufc.com/athlete/cezary-oleksiejczuk": {
+      "birthDate": "2000-01-06",
+      "familyName": "Oleksiejczuk",
+      "record": "17-3-0",
+      "fightingStyle": "MMA",
+      "checkedAt": "2026-12-09T21:09:48.773Z"
+    },
+    "https://www.ufc.com/athlete/ryan-loder": {
+      "birthDate": "1991-06-05",
+      "familyName": "Loder",
+      "record": "8-3-0",
+      "fightingStyle": "Wrestling",
+      "checkedAt": "2026-12-09T21:09:48.773Z"
     }
   }
 }

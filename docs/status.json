@@ -1,31 +1,30 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T19:44:31.888Z",
-  "overall": "degraded",
+  "generatedAt": "2026-12-09T21:09:48.773Z",
+  "overall": "healthy",
   "sources": {
     "ufc": {
-      "status": "cached",
-      "checkedAt": "2026-12-07T19:44:31.888Z",
-      "lastSuccessAt": "2026-12-03T07:32:27.666Z",
-      "message": "1 event page(s) failed; stored entries were retained",
-      "eventCount": 25,
-      "boutCount": 259,
+      "status": "fresh",
+      "checkedAt": "2026-12-09T21:09:48.773Z",
+      "lastSuccessAt": "2026-12-09T21:09:48.773Z",
+      "eventCount": 26,
+      "boutCount": 267,
       "previousEventCount": 25,
-      "previousBoutCount": 270
+      "previousBoutCount": 287
     },
     "one": {
       "status": "fresh",
-      "checkedAt": "2026-12-07T19:44:31.888Z",
-      "lastSuccessAt": "2026-12-07T19:44:31.888Z",
-      "eventCount": 41,
-      "boutCount": 446,
-      "previousEventCount": 54,
-      "previousBoutCount": 434
+      "checkedAt": "2026-12-09T21:09:48.773Z",
+      "lastSuccessAt": "2026-12-09T21:09:48.773Z",
+      "eventCount": 40,
+      "boutCount": 437,
+      "previousEventCount": 53,
+      "previousBoutCount": 420
     },
     "rizin": {
       "status": "fresh",
-      "checkedAt": "2026-12-07T19:44:31.888Z",
-      "lastSuccessAt": "2026-12-07T19:44:31.888Z",
+      "checkedAt": "2026-12-09T21:09:48.773Z",
+      "lastSuccessAt": "2026-12-09T21:09:48.773Z",
       "eventCount": 6,
       "boutCount": 83,
       "previousEventCount": 7,
@@ -33,41 +32,41 @@
     },
     "pfl": {
       "status": "fresh",
-      "checkedAt": "2026-12-07T19:44:31.888Z",
-      "lastSuccessAt": "2026-12-07T19:44:31.888Z",
+      "checkedAt": "2026-12-09T21:09:48.773Z",
+      "lastSuccessAt": "2026-12-09T21:09:48.773Z",
       "eventCount": 15,
-      "boutCount": 155,
+      "boutCount": 164,
       "previousEventCount": 17,
       "previousBoutCount": 201
     },
     "bestfightodds": {
-      "status": "fresh",
-      "checkedAt": "2026-12-07T19:44:31.888Z",
+      "status": "skipped",
+      "checkedAt": "2026-12-09T21:09:48.773Z",
       "lastSuccessAt": "2026-12-07T19:44:31.888Z",
-      "eventCount": 8,
-      "boutCount": 53
+      "message": "Twice-weekly refresh is not due yet",
+      "boutCount": 274
     }
   },
   "feeds": {
     "ufc.ics": {
       "status": "valid",
-      "eventCount": 56,
-      "bytes": 327550
+      "eventCount": 80,
+      "bytes": 448028
     },
     "ufc-combined.ics": {
       "status": "valid",
-      "eventCount": 25,
-      "bytes": 269903
+      "eventCount": 37,
+      "bytes": 374675
     },
     "ufc-fights.ics": {
       "status": "valid",
-      "eventCount": 50,
-      "bytes": 52109
+      "eventCount": 58,
+      "bytes": 60209
     },
     "one.ics": {
       "status": "valid",
       "eventCount": 70,
-      "bytes": 243016
+      "bytes": 244496
     },
     "rizin.ics": {
       "status": "valid",
@@ -77,7 +76,7 @@
     "pfl.ics": {
       "status": "valid",
       "eventCount": 25,
-      "bytes": 91788
+      "bytes": 93727
     }
   }
 }
