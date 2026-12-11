@@ -4378,8 +4378,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ufc-335-combined@ufc-detailed-calendar
 DTSTAMP:20260913T144507Z
-LAST-MODIFIED:20261209T210948Z
-SEQUENCE:19
+LAST-MODIFIED:20261211T233749Z
+SEQUENCE:20
 DTSTART:20261212T220000Z
 DTEND:20261213T050000Z
 SUMMARY:UFC 335: Oliveira vs Lopes
@@ -4388,19 +4388,19 @@ DESCRIPTION:UFC · Complete Event · 13 announced bouts\n📍 T-Mobile Aren
  -----------------------\n𝗕𝗢𝗨𝗧𝗦\n---------------------------
  -----\n\n── 𝗠𝗔𝗜𝗡 𝗖𝗔𝗥𝗗 · 𝟱 𝗯𝗼𝘂𝘁
  𝘀 ──\n\n🥊 13. 𝗖𝗵𝗮𝗿𝗹𝗲𝘀 𝗢𝗹𝗶𝘃𝗲
- 𝗶𝗿𝗮 (C) 🇧🇷 vs. 𝗗𝗶𝗲𝗴𝗼 𝗟𝗼𝗽𝗲𝘀 
+ 𝗶𝗿𝗮 (#3) 🇧🇷 vs. 𝗗𝗶𝗲𝗴𝗼 𝗟𝗼𝗽𝗲𝘀 
  🇧🇷\n• 155lbs/70kg Lightweight\n• Oliveira: 37-11-0 | 37yo | Jiu-
- Jitsu | -133 (1.75)\n• Lopes: 28-8-0 | 31yo | Jiu-Jitsu | +127 (2.27)\n
- • Odds history:\n  ◦ 30 Nov: Oliveira 🟢 -138 (1.72) | Lopes 🔴 +1
- 33 (2.33)\n  ◦ 4 Dec: Oliveira 🟢 -127 (1.79) | Lopes 🔴 +126 (2.26)
- \n  ◦ 7 Dec: Oliveira 🟢 -133 (1.75) | Lopes 🔴 +127 (2.27)\n  ◦ E
+ Jitsu | -144 (1.69)\n• Lopes: 28-8-0 | 31yo | Jiu-Jitsu | +138 (2.38)\n
+ • Odds history:\n  ◦ 4 Dec: Oliveira 🟢 -127 (1.79) | Lopes 🔴 +12
+ 6 (2.26)\n  ◦ 7 Dec: Oliveira 🟢 -133 (1.75) | Lopes 🔴 +127 (2.27)\
+ n  ◦ 11 Dec: Oliveira 🟢 -144 (1.69) | Lopes 🔴 +138 (2.38)\n  ◦ E
  arlier changes: see full odds log\n\n🥊 12. 𝗔𝗹𝗲𝘅 𝗣𝗲
  𝗿𝗲𝗶𝗿𝗮 🇧🇷 vs. 𝗦𝗲𝗿𝗴𝗲𝗶 𝗣𝗮𝘃
  𝗹𝗼𝘃𝗶𝗰𝗵 (#3) 🇷🇺\n• 265lbs/120kg Heavyweight\n• 
- Pereira: 13-4-0 | 39yo | Kickboxer | +165 (2.65)\n• Pavlovich: 21-3-0 | 
- 34yo | MMA | -170 (1.59)\n• Odds history:\n  ◦ 30 Nov: Pereira 🔴 +1
- 63 (2.63) | Pavlovich 🟢 -163 (1.61)\n  ◦ 4 Dec: Pereira 🔴 +163 (2.
- 63) | Pavlovich 🟢 -170 (1.59)\n  ◦ 7 Dec: Pereira 🔴 +165 (2.65) | 
+ Pereira: 13-4-0 | 39yo | Kickboxer | +163 (2.63)\n• Pavlovich: 21-3-0 | 
+ 34yo | MMA | -170 (1.59)\n• Odds history:\n  ◦ 4 Dec: Pereira 🔴 +16
+ 3 (2.63) | Pavlovich 🟢 -170 (1.59)\n  ◦ 7 Dec: Pereira 🔴 +165 (2.6
+ 5) | Pavlovich 🟢 -170 (1.59)\n  ◦ 11 Dec: Pereira 🔴 +163 (2.63) | 
  Pavlovich 🟢 -170 (1.59)\n  ◦ Earlier changes: see full odds log\n\n
  🥊 11. 𝗕𝗿𝗮𝗻𝗱𝗼𝗻 𝗠𝗼𝗿𝗲𝗻𝗼 (#8) 🇲
  🇽 vs. 𝗖𝗵𝗮𝗿𝗹𝗲𝘀 𝗝𝗼𝗵𝗻𝘀𝗼𝗻 (#14) 
@@ -4410,159 +4410,175 @@ DESCRIPTION:UFC · Complete Event · 13 announced bouts\n📍 T-Mobile Aren
   7 Dec: Moreno 🟢 -223 (1.45) | Johnson 🔴 +213 (3.13)\n\n🥊 10. 
  𝗞𝗶𝗻𝗴 𝗚𝗿𝗲𝗲𝗻 🇺🇸 vs. 𝗝𝗮𝗿𝗲𝗱 
  𝗚𝗼𝗿𝗱𝗼𝗻 🇺🇸\n• Catchweight\n• Green: 36-18-1 | 4
- 0yo | MMA\n• Gordon: 21-10-0 | 38yo | Freestyle\n• Odds history: not c
- hecked yet\n\n🥊 9. 𝗗𝗮𝗺𝗶𝗮𝗻 𝗣𝗶𝗻𝗮𝘀 🇦
+ 0yo | MMA | -223 (1.45)\n• Gordon: 21-10-0 | 38yo | Freestyle | +213 (3.
+ 13)\n• Odds history:\n  ◦ 11 Dec: Green 🟢 -223 (1.45) | Gordon 🔴
+  +213 (3.13)\n\n🥊 9. 𝗗𝗮𝗺𝗶𝗮𝗻 𝗣𝗶𝗻𝗮𝘀 🇦
  🇼 vs. 𝗖𝗵𝗿𝗶𝘀 𝗘𝘄𝗲𝗿𝘁 🇨🇱\n• 205lbs/93
- kg Light Heavyweight\n• Pinas: 11-1-0 | 24yo | MMA | -733 (1.14)\n• Ew
- ert: 7-1-0 | 33yo | Striker | +669 (7.69)\n• Odds history:\n  ◦ 4 Dec:
+ kg Light Heavyweight\n• Pinas: 11-1-0 | 24yo | MMA | -900 (1.11)\n• Ew
+ ert: 9-2-0 | 33yo | Striker | +809 (9.09)\n• Odds history:\n  ◦ 4 Dec:
   Pinas 🟢 -525 (1.19) | Ewert 🔴 +500 (6.00)\n  ◦ 7 Dec: Pinas 🟢 
- -733 (1.14) | Ewert 🔴 +669 (7.69)\n\n── 𝗣𝗥𝗘𝗟𝗜𝗠
- 𝗦 · 𝟰 𝗯𝗼𝘂𝘁𝘀 ──\n\n🥊 8. 𝗞𝘆𝗹𝗲𝗿 
- 𝗣𝗵𝗶𝗹𝗹𝗶𝗽𝘀 🇺🇸 vs. 𝗘𝘁𝗵𝘆𝗻 𝗘
- 𝘄𝗶𝗻𝗴 🇺🇸\n• 135lbs/61kg Bantamweight\n• Phillips: 12-
- 5-0 | 31yo | +245 (3.45)\n• Ewing: 10-2-0 | 28yo | MMA | -257 (1.39)\n
- • Odds history:\n  ◦ 4 Dec: Phillips 🔴 +230 (3.30) | Ewing 🟢 -23
- 3 (1.43)\n  ◦ 7 Dec: Phillips 🔴 +245 (3.45) | Ewing 🟢 -257 (1.39)\
- n\n🥊 7. 𝗖𝗵𝗮𝘀𝗲 𝗛𝗼𝗼𝗽𝗲𝗿 🇺🇸 vs. 𝗖
- 𝗵𝗿𝗶𝘀 𝗣𝗮𝗱𝗶𝗹𝗹𝗮 🇺🇸\n• 155lbs/70kg Li
- ghtweight\n• Hooper: 17-5-1 | 27yo | Grappler | +180 (2.80)\n• Padilla
- : 18-6-1 | 31yo | -170 (1.59)\n• Odds history:\n  ◦ 4 Dec: Hooper 🔴
-  +203 (3.03) | Padilla 🟢 -213 (1.47)\n  ◦ 7 Dec: Hooper 🔴 +180 (2.
- 80) | Padilla 🟢 -170 (1.59)\n\n🥊 6. 𝗖𝗵𝗿𝗶𝘀 𝗚𝘂
- 𝘁𝗶𝗲𝗿𝗿𝗲𝘇 🇺🇸 vs. 𝗖𝗼𝗱𝘆 𝗛𝗮𝗱
- 𝗱𝗼𝗻 🇦🇺\n• 135lbs/61kg Bantamweight\n• Gutierrez: 22-6-2
-  | 35yo | Freestyle | +300 (4.00)\n• Haddon: 9-1-0 | 28yo | MMA | -317 (
- 1.32)\n• Odds history:\n  ◦ 4 Dec: Gutierrez 🔴 +285 (3.85) | Haddon
-  🟢 -300 (1.33)\n  ◦ 7 Dec: Gutierrez 🔴 +300 (4.00) | Haddon 🟢 -
- 317 (1.32)\n\n🥊 5. 𝗤𝘂𝗲𝗻𝘁𝗶𝗻 𝗣𝗮𝘀𝗹𝗲
- 𝘆 🇺🇸 vs. 𝗝𝘂𝗻𝗶𝗼𝗿 𝗧𝗮𝗳𝗮 🇦🇺\n• 
- 205lbs/93kg Light Heavyweight\n• Pasley: 1-0-0 | 25yo | -335 (1.30)\n•
-  Tafa: 7-6-0 | 30yo | Kickboxer | +317 (4.17)\n• Odds history:\n  ◦ 4 
- Dec: Pasley 🟢 -317 (1.32) | Tafa 🔴 +300 (4.00)\n  ◦ 7 Dec: Pasley 
- 🟢 -335 (1.30) | Tafa 🔴 +317 (4.17)\n\n── 𝗘𝗔𝗥𝗟𝗬 
- 𝗣𝗥𝗘𝗟𝗜𝗠𝗦 · 𝟰 𝗯𝗼𝘂𝘁𝘀 ──\n\n🥊 4
- . 𝗝𝗮𝗰𝗾𝘂𝗲𝗹𝗶𝗻𝗲 𝗖𝗮𝘃𝗮𝗹𝗰𝗮
- 𝗻𝘁𝗶 (#9) 🇵🇹 vs. 𝗠𝗶𝗰𝗵𝗲𝗹𝗹𝗲 𝗠𝗼
- 𝗻𝘁𝗮𝗴𝘂𝗲 (#11) 🇳🇿\n• 135lbs/61kg Women's Bantamwei
- ght\n• Cavalcanti: 10-2-0 | 29yo | Striker | +156 (2.56)\n• Montague: 
- 8-0-0 | 33yo | Wrestling | -155 (1.65)\n• Odds history:\n  ◦ 4 Dec: Ca
- valcanti 🔴 +122 (2.22) | Montague 🟢 -127 (1.79)\n  ◦ 7 Dec: Cavalc
- anti 🔴 +156 (2.56) | Montague 🟢 -155 (1.65)\n\n🥊 3. 𝗠𝗮𝗹
- 𝗰𝗼𝗹𝗺 𝗪𝗲𝗹𝗹𝗺𝗮𝗸𝗲𝗿 🇺🇸 vs. 𝗝
- 𝗼𝗵𝗻 𝗬𝗮𝗻𝗻𝗶𝘀 🇺🇸\n• 145lbs/66kg Featherwei
- ght\n• Wellmaker: 10-3-0 | 32yo | Striker | -163 (1.61)\n• Yannis: 10-
- 5-0 | 32yo | Freestyle | +156 (2.56)\n• Odds history:\n  ◦ 7 Dec: Well
- maker 🟢 -163 (1.61) | Yannis 🔴 +156 (2.56)\n\n🥊 2. 𝗔𝗻𝗴
- 𝗲𝗹𝗮 𝗛𝗶𝗹𝗹 (#14) 🇺🇸 vs. 𝗦𝗵𝗮𝗻𝗲𝗹
- 𝗹𝗲 𝗗𝘆𝗲𝗿 🇪🇳\n• 115lbs/52kg Women's Strawweight\n
- • Hill: 19-16-0 | 41yo | Muay Thai\n• Dyer: 8-1-0 | 25yo | Muay Thai\n
- • Odds history: not checked yet\n\n🥊 1. 𝗥𝗼𝗾𝘂𝗲 𝗖𝗼
- 𝗻𝗰𝗲𝗶çã𝗼 🇧🇷 vs. 𝗡𝗶𝗹𝘀𝗼𝗻 𝗥𝗼
- 𝗷𝗮𝘀 🇵🇪\n• 125lbs/57kg Flyweight\n• Conceicao: 1-1-0 | 2
- 7yo | -203 (1.49)\n• Rojas: 9-1-0 | 27yo | Freestyle | +194 (2.94)\n• 
- Odds history:\n  ◦ 4 Dec: Conceicao 🟢 -213 (1.47) | Rojas 🔴 +203 (
- 3.03)\n  ◦ 7 Dec: Conceicao 🟢 -203 (1.49) | Rojas 🔴 +194 (2.94)\n\
- n--------------------------------\n𝗖𝗔𝗡𝗖𝗘𝗟𝗟𝗘𝗗 
- 𝗢𝗥 𝗪𝗜𝗧𝗛𝗗𝗥𝗔𝗪𝗡 𝗕𝗢𝗨𝗧𝗦\n------
- --------------------------\n✕ Joe Pyfer vs. Bo Nickal · 185lbs/84kg Mid
- dleweight | Removed from the UFC card\n✕ Damian Pinas vs. Baisangur Susu
- rkaev · 205lbs/93kg Light Heavyweight | Removed from the UFC card\n\n----
- ----------------------------\nSource: https://www.ufc.com/event/ufc-335\nO
- dds source: https://www.bestfightodds.com/ · best available line · check
- ed Monday and Friday\nFull odds log: https://staircasewit.github.io/mmacal
- endar/odds-history.html\nEvent status: Scheduled
+ -733 (1.14) | Ewert 🔴 +669 (7.69)\n  ◦ 11 Dec: Pinas 🟢 -900 (1.11)
+  | Ewert 🔴 +809 (9.09)\n\n── 𝗣𝗥𝗘𝗟𝗜𝗠𝗦 · 𝟰 
+ 𝗯𝗼𝘂𝘁𝘀 ──\n\n🥊 8. 𝗞𝘆𝗹𝗲𝗿 𝗣𝗵𝗶
+ 𝗹𝗹𝗶𝗽𝘀 🇺🇸 vs. 𝗘𝘁𝗵𝘆𝗻 𝗘𝘄𝗶𝗻
+ 𝗴 🇺🇸\n• 135lbs/61kg Bantamweight\n• Phillips: 12-5-0 | 31yo |
+  +245 (3.45)\n• Ewing: 10-2-0 | 28yo | MMA | -257 (1.39)\n• Odds histo
+ ry:\n  ◦ 4 Dec: Phillips 🔴 +230 (3.30) | Ewing 🟢 -233 (1.43)\n  
+ ◦ 7 Dec: Phillips 🔴 +245 (3.45) | Ewing 🟢 -257 (1.39)\n\n🥊 7. 
+ 𝗖𝗵𝗮𝘀𝗲 𝗛𝗼𝗼𝗽𝗲𝗿 🇺🇸 vs. 𝗖𝗵𝗿
+ 𝗶𝘀 𝗣𝗮𝗱𝗶𝗹𝗹𝗮 🇺🇸\n• 155lbs/70kg Lightweigh
+ t\n• Hooper: 17-5-1 | 27yo | Grappler | +163 (2.63)\n• Padilla: 18-6-1
+  | 31yo | -170 (1.59)\n• Odds history:\n  ◦ 4 Dec: Hooper 🔴 +203 (3
+ .03) | Padilla 🟢 -213 (1.47)\n  ◦ 7 Dec: Hooper 🔴 +180 (2.80) | Pa
+ dilla 🟢 -170 (1.59)\n  ◦ 11 Dec: Hooper 🔴 +163 (2.63) | Padilla 
+ 🟢 -170 (1.59)\n\n🥊 6. 𝗖𝗵𝗿𝗶𝘀 𝗚𝘂𝘁𝗶𝗲𝗿
+ 𝗿𝗲𝘇 🇺🇸 vs. 𝗖𝗼𝗱𝘆 𝗛𝗮𝗱𝗱𝗼𝗻 🇦
+ 🇺\n• 135lbs/61kg Bantamweight\n• Gutierrez: 22-7-2 | 35yo | Freesty
+ le | +317 (4.17)\n• Haddon: 9-1-0 | 28yo | MMA | -333 (1.30)\n• Odds h
+ istory:\n  ◦ 4 Dec: Gutierrez 🔴 +285 (3.85) | Haddon 🟢 -300 (1.33)
+ \n  ◦ 7 Dec: Gutierrez 🔴 +300 (4.00) | Haddon 🟢 -317 (1.32)\n  ◦
+  11 Dec: Gutierrez 🔴 +317 (4.17) | Haddon 🟢 -333 (1.30)\n\n🥊 5. 
+ 𝗤𝘂𝗲𝗻𝘁𝗶𝗻 𝗣𝗮𝘀𝗹𝗲𝘆 🇺🇸 vs. 𝗝
+ 𝘂𝗻𝗶𝗼𝗿 𝗧𝗮𝗳𝗮 🇦🇺\n• Catchweight\n• Pasle
+ y: 1-0-0 | 25yo | -317 (1.32)\n• Tafa: 7-6-0 | 30yo | Kickboxer | +300 (
+ 4.00)\n• Odds history:\n  ◦ 4 Dec: Pasley 🟢 -317 (1.32) | Tafa 🔴
+  +300 (4.00)\n  ◦ 7 Dec: Pasley 🟢 -335 (1.30) | Tafa 🔴 +317 (4.17)
+ \n  ◦ 11 Dec: Pasley 🟢 -317 (1.32) | Tafa 🔴 +300 (4.00)\n\n── 
+ 𝗘𝗔𝗥𝗟𝗬 𝗣𝗥𝗘𝗟𝗜𝗠𝗦 · 𝟰 𝗯𝗼𝘂𝘁
+ 𝘀 ──\n\n🥊 4. 𝗝𝗮𝗰𝗾𝘂𝗲𝗹𝗶𝗻𝗲 𝗖𝗮
+ 𝘃𝗮𝗹𝗰𝗮𝗻𝘁𝗶 (#9) 🇵🇹 vs. 𝗠𝗶𝗰𝗵𝗲
+ 𝗹𝗹𝗲 𝗠𝗼𝗻𝘁𝗮𝗴𝘂𝗲 (#11) 🇳🇿\n• 135lbs/6
+ 1kg Women's Bantamweight\n• Cavalcanti: 10-2-0 | 29yo | Striker | +144 (
+ 2.44)\n• Montague: 8-0-0 | 33yo | Wrestling | -150 (1.67)\n• Odds hist
+ ory:\n  ◦ 4 Dec: Cavalcanti 🔴 +122 (2.22) | Montague 🟢 -127 (1.79)
+ \n  ◦ 7 Dec: Cavalcanti 🔴 +156 (2.56) | Montague 🟢 -155 (1.65)\n  
+ ◦ 11 Dec: Cavalcanti 🔴 +144 (2.44) | Montague 🟢 -150 (1.67)\n\n
+ 🥊 3. 𝗠𝗮𝗹𝗰𝗼𝗹𝗺 𝗪𝗲𝗹𝗹𝗺𝗮𝗸𝗲𝗿 
+ 🇺🇸 vs. 𝗝𝗼𝗵𝗻 𝗬𝗮𝗻𝗻𝗶𝘀 🇺🇸\n• 145lb
+ s/66kg Featherweight\n• Wellmaker: 10-3-0 | 32yo | Striker | -150 (1.67)
+ \n• Yannis: 10-5-0 | 32yo | Freestyle | +144 (2.44)\n• Odds history:\n
+   ◦ 7 Dec: Wellmaker 🟢 -163 (1.61) | Yannis 🔴 +156 (2.56)\n  ◦ 1
+ 1 Dec: Wellmaker 🟢 -150 (1.67) | Yannis 🔴 +144 (2.44)\n\n🥊 2. 
+ 𝗔𝗻𝗴𝗲𝗹𝗮 𝗛𝗶𝗹𝗹 (#14) 🇺🇸 vs. 𝗦𝗵𝗮
+ 𝗻𝗲𝗹𝗹𝗲 𝗗𝘆𝗲𝗿 🇪🇳\n• 115lbs/52kg Women's St
+ rawweight\n• Hill: 19-16-0 | 41yo | Muay Thai | +270 (3.70)\n• Dyer: 8
+ -1-0 | 25yo | Muay Thai | -265 (1.38)\n• Odds history:\n  ◦ 11 Dec: Hi
+ ll 🔴 +270 (3.70) | Dyer 🟢 -265 (1.38)\n\n🥊 1. 𝗥𝗼𝗾𝘂
+ 𝗲 𝗖𝗼𝗻𝗰𝗲𝗶çã𝗼 🇧🇷 vs. 𝗡𝗶𝗹𝘀𝗼
+ 𝗻 𝗥𝗼𝗷𝗮𝘀 🇵🇪\n• 125lbs/57kg Flyweight\n• Conceic
+ ao: 12-3-0 | 27yo | Striker | -203 (1.49)\n• Rojas: 9-1-0 | 27yo | Frees
+ tyle | +194 (2.94)\n• Odds history:\n  ◦ 4 Dec: Conceicao 🟢 -213 (1
+ .47) | Rojas 🔴 +203 (3.03)\n  ◦ 7 Dec: Conceicao 🟢 -203 (1.49) | R
+ ojas 🔴 +194 (2.94)\n\n--------------------------------\n𝗖𝗔𝗡
+ 𝗖𝗘𝗟𝗟𝗘𝗗 𝗢𝗥 𝗪𝗜𝗧𝗛𝗗𝗥𝗔𝗪𝗡 
+ 𝗕𝗢𝗨𝗧𝗦\n--------------------------------\n✕ Joe Pyfer vs. 
+ Bo Nickal · 185lbs/84kg Middleweight | Removed from the UFC card\n✕ Dam
+ ian Pinas vs. Baisangur Susurkaev · 205lbs/93kg Light Heavyweight | Remov
+ ed from the UFC card\n\n--------------------------------\nSource: https://
+ www.ufc.com/event/ufc-335\nOdds source: https://www.bestfightodds.com/ · 
+ best available line · checked Monday and Friday\nFull odds log: https://s
+ taircasewit.github.io/mmacalendar/odds-history.html\nEvent status: Schedul
+ ed
 X-ALT-DESC;FMTTYPE=text/html:<html><body><p>UFC · Complete Event · 13 ann
  ounced bouts<br>📍 T-Mobile Arena\, Las Vegas\, United States<br>🕒 22
  :00–Sun 05:00 Ireland<br><br>--------------------------------<br>𝗕
  𝗢𝗨𝗧𝗦<br>--------------------------------<br><br>── 𝗠
  𝗔𝗜𝗡 𝗖𝗔𝗥𝗗 · 𝟱 𝗯𝗼𝘂𝘁𝘀 ──<br><br>
- 🥊 13. 𝗖𝗵𝗮𝗿𝗹𝗲𝘀 𝗢𝗹𝗶𝘃𝗲𝗶𝗿𝗮 (C)
-  🇧🇷 vs. 𝗗𝗶𝗲𝗴𝗼 𝗟𝗼𝗽𝗲𝘀 🇧🇷<br>• 15
- 5lbs/70kg Lightweight<br>• Oliveira: 37-11-0 | 37yo | Jiu-Jitsu | -133 (
- 1.75)<br>• Lopes: 28-8-0 | 31yo | Jiu-Jitsu | +127 (2.27)<br>• Odds hi
- story:<br>  ◦ 30 Nov: Oliveira 🟢 -138 (1.72) | Lopes 🔴 +133 (2.33)
- <br>  ◦ 4 Dec: Oliveira 🟢 -127 (1.79) | Lopes 🔴 +126 (2.26)<br>  
- ◦ 7 Dec: Oliveira 🟢 -133 (1.75) | Lopes 🔴 +127 (2.27)<br>  ◦ Ear
- lier changes: see full odds log<br><br>🥊 12. 𝗔𝗹𝗲𝘅 𝗣𝗲
+ 🥊 13. 𝗖𝗵𝗮𝗿𝗹𝗲𝘀 𝗢𝗹𝗶𝘃𝗲𝗶𝗿𝗮 (#3
+ ) 🇧🇷 vs. 𝗗𝗶𝗲𝗴𝗼 𝗟𝗼𝗽𝗲𝘀 🇧🇷<br>• 1
+ 55lbs/70kg Lightweight<br>• Oliveira: 37-11-0 | 37yo | Jiu-Jitsu | -144 
+ (1.69)<br>• Lopes: 28-8-0 | 31yo | Jiu-Jitsu | +138 (2.38)<br>• Odds h
+ istory:<br>  ◦ 4 Dec: Oliveira 🟢 -127 (1.79) | Lopes 🔴 +126 (2.26)
+ <br>  ◦ 7 Dec: Oliveira 🟢 -133 (1.75) | Lopes 🔴 +127 (2.27)<br>  
+ ◦ 11 Dec: Oliveira 🟢 -144 (1.69) | Lopes 🔴 +138 (2.38)<br>  ◦ Ea
+ rlier changes: see full odds log<br><br>🥊 12. 𝗔𝗹𝗲𝘅 𝗣𝗲
  𝗿𝗲𝗶𝗿𝗮 🇧🇷 vs. 𝗦𝗲𝗿𝗴𝗲𝗶 𝗣𝗮𝘃
  𝗹𝗼𝘃𝗶𝗰𝗵 (#3) 🇷🇺<br>• 265lbs/120kg Heavyweight<br>
- • Pereira: 13-4-0 | 39yo | Kickboxer | +165 (2.65)<br>• Pavlovich: 21-
- 3-0 | 34yo | MMA | -170 (1.59)<br>• Odds history:<br>  ◦ 30 Nov: Perei
- ra 🔴 +163 (2.63) | Pavlovich 🟢 -163 (1.61)<br>  ◦ 4 Dec: Pereira 
- 🔴 +163 (2.63) | Pavlovich 🟢 -170 (1.59)<br>  ◦ 7 Dec: Pereira 🔴
-  +165 (2.65) | Pavlovich 🟢 -170 (1.59)<br>  ◦ Earlier changes: see fu
- ll odds log<br><br>🥊 11. 𝗕𝗿𝗮𝗻𝗱𝗼𝗻 𝗠𝗼𝗿𝗲
- 𝗻𝗼 (#8) 🇲🇽 vs. 𝗖𝗵𝗮𝗿𝗹𝗲𝘀 𝗝𝗼𝗵𝗻
- 𝘀𝗼𝗻 (#14) 🇺🇸<br>• 125lbs/57kg Flyweight<br>• Moreno: 24
- -10-2 | 33yo | Jiu-Jitsu | -223 (1.45)<br>• Johnson: 20-9-0 | 35yo | +21
- 3 (3.13)<br>• Odds history:<br>  ◦ 4 Dec: Moreno 🟢 -205 (1.49) | Jo
- hnson 🔴 +203 (3.03)<br>  ◦ 7 Dec: Moreno 🟢 -223 (1.45) | Johnson 
- 🔴 +213 (3.13)<br><br>🥊 10. 𝗞𝗶𝗻𝗴 𝗚𝗿𝗲𝗲𝗻 
+ • Pereira: 13-4-0 | 39yo | Kickboxer | +163 (2.63)<br>• Pavlovich: 21-
+ 3-0 | 34yo | MMA | -170 (1.59)<br>• Odds history:<br>  ◦ 4 Dec: Pereir
+ a 🔴 +163 (2.63) | Pavlovich 🟢 -170 (1.59)<br>  ◦ 7 Dec: Pereira 
+ 🔴 +165 (2.65) | Pavlovich 🟢 -170 (1.59)<br>  ◦ 11 Dec: Pereira 
+ 🔴 +163 (2.63) | Pavlovich 🟢 -170 (1.59)<br>  ◦ Earlier changes: se
+ e full odds log<br><br>🥊 11. 𝗕𝗿𝗮𝗻𝗱𝗼𝗻 𝗠𝗼𝗿
+ 𝗲𝗻𝗼 (#8) 🇲🇽 vs. 𝗖𝗵𝗮𝗿𝗹𝗲𝘀 𝗝𝗼𝗵
+ 𝗻𝘀𝗼𝗻 (#14) 🇺🇸<br>• 125lbs/57kg Flyweight<br>• Moreno
+ : 24-10-2 | 33yo | Jiu-Jitsu | -223 (1.45)<br>• Johnson: 20-9-0 | 35yo |
+  +213 (3.13)<br>• Odds history:<br>  ◦ 4 Dec: Moreno 🟢 -205 (1.49) 
+ | Johnson 🔴 +203 (3.03)<br>  ◦ 7 Dec: Moreno 🟢 -223 (1.45) | Johns
+ on 🔴 +213 (3.13)<br><br>🥊 10. 𝗞𝗶𝗻𝗴 𝗚𝗿𝗲𝗲𝗻 
  🇺🇸 vs. 𝗝𝗮𝗿𝗲𝗱 𝗚𝗼𝗿𝗱𝗼𝗻 🇺🇸<br>•
-  Catchweight<br>• Green: 36-18-1 | 40yo | MMA<br>• Gordon: 21-10-0 | 3
- 8yo | Freestyle<br>• Odds history: not checked yet<br><br>🥊 9. 𝗗
- 𝗮𝗺𝗶𝗮𝗻 𝗣𝗶𝗻𝗮𝘀 🇦🇼 vs. 𝗖𝗵𝗿𝗶
- 𝘀 𝗘𝘄𝗲𝗿𝘁 🇨🇱<br>• 205lbs/93kg Light Heavyweight<br
- >• Pinas: 11-1-0 | 24yo | MMA | -733 (1.14)<br>• Ewert: 7-1-0 | 33yo |
-  Striker | +669 (7.69)<br>• Odds history:<br>  ◦ 4 Dec: Pinas 🟢 -52
- 5 (1.19) | Ewert 🔴 +500 (6.00)<br>  ◦ 7 Dec: Pinas 🟢 -733 (1.14) |
-  Ewert 🔴 +669 (7.69)<br><br>── 𝗣𝗥𝗘𝗟𝗜𝗠𝗦 · 𝟰
-  𝗯𝗼𝘂𝘁𝘀 ──<br><br>🥊 8. 𝗞𝘆𝗹𝗲𝗿 𝗣𝗵
- 𝗶𝗹𝗹𝗶𝗽𝘀 🇺🇸 vs. 𝗘𝘁𝗵𝘆𝗻 𝗘𝘄𝗶
- 𝗻𝗴 🇺🇸<br>• 135lbs/61kg Bantamweight<br>• Phillips: 12-5-0 
- | 31yo | +245 (3.45)<br>• Ewing: 10-2-0 | 28yo | MMA | -257 (1.39)<br>
- • Odds history:<br>  ◦ 4 Dec: Phillips 🔴 +230 (3.30) | Ewing 🟢 -
- 233 (1.43)<br>  ◦ 7 Dec: Phillips 🔴 +245 (3.45) | Ewing 🟢 -257 (1.
- 39)<br><br>🥊 7. 𝗖𝗵𝗮𝘀𝗲 𝗛𝗼𝗼𝗽𝗲𝗿 🇺🇸 
- vs. 𝗖𝗵𝗿𝗶𝘀 𝗣𝗮𝗱𝗶𝗹𝗹𝗮 🇺🇸<br>• 155l
- bs/70kg Lightweight<br>• Hooper: 17-5-1 | 27yo | Grappler | +180 (2.80)<
- br>• Padilla: 18-6-1 | 31yo | -170 (1.59)<br>• Odds history:<br>  ◦ 
- 4 Dec: Hooper 🔴 +203 (3.03) | Padilla 🟢 -213 (1.47)<br>  ◦ 7 Dec: 
- Hooper 🔴 +180 (2.80) | Padilla 🟢 -170 (1.59)<br><br>🥊 6. 𝗖𝗵
- 𝗿𝗶𝘀 𝗚𝘂𝘁𝗶𝗲𝗿𝗿𝗲𝘇 🇺🇸 vs. 𝗖𝗼
- 𝗱𝘆 𝗛𝗮𝗱𝗱𝗼𝗻 🇦🇺<br>• 135lbs/61kg Bantamweight
- <br>• Gutierrez: 22-6-2 | 35yo | Freestyle | +300 (4.00)<br>• Haddon: 
- 9-1-0 | 28yo | MMA | -317 (1.32)<br>• Odds history:<br>  ◦ 4 Dec: Guti
- errez 🔴 +285 (3.85) | Haddon 🟢 -300 (1.33)<br>  ◦ 7 Dec: Gutierrez
-  🔴 +300 (4.00) | Haddon 🟢 -317 (1.32)<br><br>🥊 5. 𝗤𝘂𝗲
- 𝗻𝘁𝗶𝗻 𝗣𝗮𝘀𝗹𝗲𝘆 🇺🇸 vs. 𝗝𝘂𝗻𝗶
- 𝗼𝗿 𝗧𝗮𝗳𝗮 🇦🇺<br>• 205lbs/93kg Light Heavyweight<br
- >• Pasley: 1-0-0 | 25yo | -335 (1.30)<br>• Tafa: 7-6-0 | 30yo | Kickbo
- xer | +317 (4.17)<br>• Odds history:<br>  ◦ 4 Dec: Pasley 🟢 -317 (1
- .32) | Tafa 🔴 +300 (4.00)<br>  ◦ 7 Dec: Pasley 🟢 -335 (1.30) | Taf
- a 🔴 +317 (4.17)<br><br>── 𝗘𝗔𝗥𝗟𝗬 𝗣𝗥𝗘𝗟𝗜
- 𝗠𝗦 · 𝟰 𝗯𝗼𝘂𝘁𝘀 ──<br><br>🥊 4. 𝗝𝗮𝗰
- 𝗾𝘂𝗲𝗹𝗶𝗻𝗲 𝗖𝗮𝘃𝗮𝗹𝗰𝗮𝗻𝘁𝗶 (#9)
-  🇵🇹 vs. 𝗠𝗶𝗰𝗵𝗲𝗹𝗹𝗲 𝗠𝗼𝗻𝘁𝗮𝗴
- 𝘂𝗲 (#11) 🇳🇿<br>• 135lbs/61kg Women&#39\;s Bantamweight<br>
- • Cavalcanti: 10-2-0 | 29yo | Striker | +156 (2.56)<br>• Montague: 8-0
- -0 | 33yo | Wrestling | -155 (1.65)<br>• Odds history:<br>  ◦ 4 Dec: C
- avalcanti 🔴 +122 (2.22) | Montague 🟢 -127 (1.79)<br>  ◦ 7 Dec: Cav
- alcanti 🔴 +156 (2.56) | Montague 🟢 -155 (1.65)<br><br>🥊 3. 𝗠
- 𝗮𝗹𝗰𝗼𝗹𝗺 𝗪𝗲𝗹𝗹𝗺𝗮𝗸𝗲𝗿 🇺🇸 vs.
-  𝗝𝗼𝗵𝗻 𝗬𝗮𝗻𝗻𝗶𝘀 🇺🇸<br>• 145lbs/66kg Fea
- therweight<br>• Wellmaker: 10-3-0 | 32yo | Striker | -163 (1.61)<br>• 
- Yannis: 10-5-0 | 32yo | Freestyle | +156 (2.56)<br>• Odds history:<br>  
- ◦ 7 Dec: Wellmaker 🟢 -163 (1.61) | Yannis 🔴 +156 (2.56)<br><br>
- 🥊 2. 𝗔𝗻𝗴𝗲𝗹𝗮 𝗛𝗶𝗹𝗹 (#14) 🇺🇸 vs. 𝗦
- 𝗵𝗮𝗻𝗲𝗹𝗹𝗲 𝗗𝘆𝗲𝗿 🇪🇳<br>• 115lbs/52kg 
- Women&#39\;s Strawweight<br>• Hill: 19-16-0 | 41yo | Muay Thai<br>• Dy
- er: 8-1-0 | 25yo | Muay Thai<br>• Odds history: not checked yet<br><br>
- 🥊 1. 𝗥𝗼𝗾𝘂𝗲 𝗖𝗼𝗻𝗰𝗲𝗶çã𝗼 🇧🇷 vs.
-  𝗡𝗶𝗹𝘀𝗼𝗻 𝗥𝗼𝗷𝗮𝘀 🇵🇪<br>• 125lbs/57kg
-  Flyweight<br>• Conceicao: 1-1-0 | 27yo | -203 (1.49)<br>• Rojas: 9-1-
- 0 | 27yo | Freestyle | +194 (2.94)<br>• Odds history:<br>  ◦ 4 Dec: Co
- nceicao 🟢 -213 (1.47) | Rojas 🔴 +203 (3.03)<br>  ◦ 7 Dec: Conceica
- o 🟢 -203 (1.49) | Rojas 🔴 +194 (2.94)<br><br>-----------------------
- ---------<br>𝗖𝗔𝗡𝗖𝗘𝗟𝗟𝗘𝗗 𝗢𝗥 𝗪𝗜𝗧
- 𝗛𝗗𝗥𝗔𝗪𝗡 𝗕𝗢𝗨𝗧𝗦<br>-------------------------
- -------<br>✕ Joe Pyfer vs. Bo Nickal · 185lbs/84kg Middleweight | Remov
- ed from the UFC card<br>✕ Damian Pinas vs. Baisangur Susurkaev · 205lbs
- /93kg Light Heavyweight | Removed from the UFC card<br><br>---------------
- -----------------<br>Source: https://www.ufc.com/event/ufc-335<br>Odds sou
- rce: https://www.bestfightodds.com/ · best available line · checked Mond
- ay and Friday<br>Full odds log: https://staircasewit.github.io/mmacalendar
- /odds-history.html<br>Event status: Scheduled</p></body></html>
+  Catchweight<br>• Green: 36-18-1 | 40yo | MMA | -223 (1.45)<br>• Gordo
+ n: 21-10-0 | 38yo | Freestyle | +213 (3.13)<br>• Odds history:<br>  ◦ 
+ 11 Dec: Green 🟢 -223 (1.45) | Gordon 🔴 +213 (3.13)<br><br>🥊 9. 
+ 𝗗𝗮𝗺𝗶𝗮𝗻 𝗣𝗶𝗻𝗮𝘀 🇦🇼 vs. 𝗖𝗵𝗿
+ 𝗶𝘀 𝗘𝘄𝗲𝗿𝘁 🇨🇱<br>• 205lbs/93kg Light Heavyweigh
+ t<br>• Pinas: 11-1-0 | 24yo | MMA | -900 (1.11)<br>• Ewert: 9-2-0 | 33
+ yo | Striker | +809 (9.09)<br>• Odds history:<br>  ◦ 4 Dec: Pinas 🟢
+  -525 (1.19) | Ewert 🔴 +500 (6.00)<br>  ◦ 7 Dec: Pinas 🟢 -733 (1.1
+ 4) | Ewert 🔴 +669 (7.69)<br>  ◦ 11 Dec: Pinas 🟢 -900 (1.11) | Ewer
+ t 🔴 +809 (9.09)<br><br>── 𝗣𝗥𝗘𝗟𝗜𝗠𝗦 · 𝟰 𝗯
+ 𝗼𝘂𝘁𝘀 ──<br><br>🥊 8. 𝗞𝘆𝗹𝗲𝗿 𝗣𝗵𝗶
+ 𝗹𝗹𝗶𝗽𝘀 🇺🇸 vs. 𝗘𝘁𝗵𝘆𝗻 𝗘𝘄𝗶𝗻
+ 𝗴 🇺🇸<br>• 135lbs/61kg Bantamweight<br>• Phillips: 12-5-0 | 31
+ yo | +245 (3.45)<br>• Ewing: 10-2-0 | 28yo | MMA | -257 (1.39)<br>• Od
+ ds history:<br>  ◦ 4 Dec: Phillips 🔴 +230 (3.30) | Ewing 🟢 -233 (1
+ .43)<br>  ◦ 7 Dec: Phillips 🔴 +245 (3.45) | Ewing 🟢 -257 (1.39)<br
+ ><br>🥊 7. 𝗖𝗵𝗮𝘀𝗲 𝗛𝗼𝗼𝗽𝗲𝗿 🇺🇸 vs. 
+ 𝗖𝗵𝗿𝗶𝘀 𝗣𝗮𝗱𝗶𝗹𝗹𝗮 🇺🇸<br>• 155lbs/7
+ 0kg Lightweight<br>• Hooper: 17-5-1 | 27yo | Grappler | +163 (2.63)<br>
+ • Padilla: 18-6-1 | 31yo | -170 (1.59)<br>• Odds history:<br>  ◦ 4 D
+ ec: Hooper 🔴 +203 (3.03) | Padilla 🟢 -213 (1.47)<br>  ◦ 7 Dec: Hoo
+ per 🔴 +180 (2.80) | Padilla 🟢 -170 (1.59)<br>  ◦ 11 Dec: Hooper 
+ 🔴 +163 (2.63) | Padilla 🟢 -170 (1.59)<br><br>🥊 6. 𝗖𝗵𝗿
+ 𝗶𝘀 𝗚𝘂𝘁𝗶𝗲𝗿𝗿𝗲𝘇 🇺🇸 vs. 𝗖𝗼𝗱
+ 𝘆 𝗛𝗮𝗱𝗱𝗼𝗻 🇦🇺<br>• 135lbs/61kg Bantamweight<br>
+ • Gutierrez: 22-7-2 | 35yo | Freestyle | +317 (4.17)<br>• Haddon: 9-1-
+ 0 | 28yo | MMA | -333 (1.30)<br>• Odds history:<br>  ◦ 4 Dec: Gutierre
+ z 🔴 +285 (3.85) | Haddon 🟢 -300 (1.33)<br>  ◦ 7 Dec: Gutierrez 
+ 🔴 +300 (4.00) | Haddon 🟢 -317 (1.32)<br>  ◦ 11 Dec: Gutierrez 🔴
+  +317 (4.17) | Haddon 🟢 -333 (1.30)<br><br>🥊 5. 𝗤𝘂𝗲𝗻𝘁
+ 𝗶𝗻 𝗣𝗮𝘀𝗹𝗲𝘆 🇺🇸 vs. 𝗝𝘂𝗻𝗶𝗼𝗿 
+ 𝗧𝗮𝗳𝗮 🇦🇺<br>• Catchweight<br>• Pasley: 1-0-0 | 25yo |
+  -317 (1.32)<br>• Tafa: 7-6-0 | 30yo | Kickboxer | +300 (4.00)<br>• Od
+ ds history:<br>  ◦ 4 Dec: Pasley 🟢 -317 (1.32) | Tafa 🔴 +300 (4.00
+ )<br>  ◦ 7 Dec: Pasley 🟢 -335 (1.30) | Tafa 🔴 +317 (4.17)<br>  ◦
+  11 Dec: Pasley 🟢 -317 (1.32) | Tafa 🔴 +300 (4.00)<br><br>── 
+ 𝗘𝗔𝗥𝗟𝗬 𝗣𝗥𝗘𝗟𝗜𝗠𝗦 · 𝟰 𝗯𝗼𝘂𝘁
+ 𝘀 ──<br><br>🥊 4. 𝗝𝗮𝗰𝗾𝘂𝗲𝗹𝗶𝗻𝗲 𝗖
+ 𝗮𝘃𝗮𝗹𝗰𝗮𝗻𝘁𝗶 (#9) 🇵🇹 vs. 𝗠𝗶𝗰𝗵
+ 𝗲𝗹𝗹𝗲 𝗠𝗼𝗻𝘁𝗮𝗴𝘂𝗲 (#11) 🇳🇿<br>• 13
+ 5lbs/61kg Women&#39\;s Bantamweight<br>• Cavalcanti: 10-2-0 | 29yo | Str
+ iker | +144 (2.44)<br>• Montague: 8-0-0 | 33yo | Wrestling | -150 (1.67)
+ <br>• Odds history:<br>  ◦ 4 Dec: Cavalcanti 🔴 +122 (2.22) | Montag
+ ue 🟢 -127 (1.79)<br>  ◦ 7 Dec: Cavalcanti 🔴 +156 (2.56) | Montague
+  🟢 -155 (1.65)<br>  ◦ 11 Dec: Cavalcanti 🔴 +144 (2.44) | Montague 
+ 🟢 -150 (1.67)<br><br>🥊 3. 𝗠𝗮𝗹𝗰𝗼𝗹𝗺 𝗪𝗲𝗹
+ 𝗹𝗺𝗮𝗸𝗲𝗿 🇺🇸 vs. 𝗝𝗼𝗵𝗻 𝗬𝗮𝗻𝗻
+ 𝗶𝘀 🇺🇸<br>• 145lbs/66kg Featherweight<br>• Wellmaker: 10-3-
+ 0 | 32yo | Striker | -150 (1.67)<br>• Yannis: 10-5-0 | 32yo | Freestyle 
+ | +144 (2.44)<br>• Odds history:<br>  ◦ 7 Dec: Wellmaker 🟢 -163 (1.
+ 61) | Yannis 🔴 +156 (2.56)<br>  ◦ 11 Dec: Wellmaker 🟢 -150 (1.67) 
+ | Yannis 🔴 +144 (2.44)<br><br>🥊 2. 𝗔𝗻𝗴𝗲𝗹𝗮 𝗛𝗶
+ 𝗹𝗹 (#14) 🇺🇸 vs. 𝗦𝗵𝗮𝗻𝗲𝗹𝗹𝗲 𝗗𝘆𝗲
+ 𝗿 🇪🇳<br>• 115lbs/52kg Women&#39\;s Strawweight<br>• Hill: 19-
+ 16-0 | 41yo | Muay Thai | +270 (3.70)<br>• Dyer: 8-1-0 | 25yo | Muay Tha
+ i | -265 (1.38)<br>• Odds history:<br>  ◦ 11 Dec: Hill 🔴 +270 (3.70
+ ) | Dyer 🟢 -265 (1.38)<br><br>🥊 1. 𝗥𝗼𝗾𝘂𝗲 𝗖𝗼𝗻
+ 𝗰𝗲𝗶çã𝗼 🇧🇷 vs. 𝗡𝗶𝗹𝘀𝗼𝗻 𝗥𝗼𝗷
+ 𝗮𝘀 🇵🇪<br>• 125lbs/57kg Flyweight<br>• Conceicao: 12-3-0 | 
+ 27yo | Striker | -203 (1.49)<br>• Rojas: 9-1-0 | 27yo | Freestyle | +194
+  (2.94)<br>• Odds history:<br>  ◦ 4 Dec: Conceicao 🟢 -213 (1.47) | 
+ Rojas 🔴 +203 (3.03)<br>  ◦ 7 Dec: Conceicao 🟢 -203 (1.49) | Rojas 
+ 🔴 +194 (2.94)<br><br>--------------------------------<br>𝗖𝗔𝗡
+ 𝗖𝗘𝗟𝗟𝗘𝗗 𝗢𝗥 𝗪𝗜𝗧𝗛𝗗𝗥𝗔𝗪𝗡 
+ 𝗕𝗢𝗨𝗧𝗦<br>--------------------------------<br>✕ Joe Pyfer 
+ vs. Bo Nickal · 185lbs/84kg Middleweight | Removed from the UFC card<br>
+ ✕ Damian Pinas vs. Baisangur Susurkaev · 205lbs/93kg Light Heavyweight 
+ | Removed from the UFC card<br><br>--------------------------------<br>Sou
+ rce: https://www.ufc.com/event/ufc-335<br>Odds source: https://www.bestfig
+ htodds.com/ · best available line · checked Monday and Friday<br>Full od
+ ds log: https://staircasewit.github.io/mmacalendar/odds-history.html<br>Ev
+ ent status: Scheduled</p></body></html>
 LOCATION:T-Mobile Arena\, Las Vegas\, United States
 URL:https://www.ufc.com/event/ufc-335
 CATEGORIES:UFC,Complete Event

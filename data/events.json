@@ -434,7 +434,7 @@
       "firstSeenAt": "2026-09-12T11:18:51.708Z",
       "lastSeenAt": "2026-09-13T16:46:47.900Z",
       "previousStart": null,
-      "missingChecks": 32
+      "missingChecks": 33
     },
     "ufc-fight-night-may-30-2026": {
       "event": {
@@ -869,7 +869,7 @@
       "firstSeenAt": "2026-09-12T11:18:51.708Z",
       "lastSeenAt": "2026-09-25T11:55:05.698Z",
       "previousStart": null,
-      "missingChecks": 25
+      "missingChecks": 26
     },
     "ufc-fight-night-june-06-2026": {
       "event": {
@@ -1274,7 +1274,7 @@
       "firstSeenAt": "2026-09-12T11:18:51.708Z",
       "lastSeenAt": "2026-10-02T12:41:53.475Z",
       "previousStart": null,
-      "missingChecks": 22
+      "missingChecks": 23
     },
     "ufc-freedom-250": {
       "event": {
@@ -1516,7 +1516,7 @@
       "firstSeenAt": "2026-09-12T11:18:51.708Z",
       "lastSeenAt": "2026-10-12T15:33:38.535Z",
       "previousStart": null,
-      "missingChecks": 18
+      "missingChecks": 19
     },
     "ufc-fight-night-june-20-2026": {
       "event": {
@@ -1922,7 +1922,7 @@
       "firstSeenAt": "2026-09-12T11:18:51.708Z",
       "lastSeenAt": "2026-10-16T11:29:42.405Z",
       "previousStart": null,
-      "missingChecks": 16
+      "missingChecks": 17
     },
     "ufc-fight-night-june-27-2026": {
       "event": {
@@ -2357,7 +2357,7 @@
       "firstSeenAt": "2026-09-12T11:18:51.708Z",
       "lastSeenAt": "2026-10-23T11:44:22.443Z",
       "previousStart": null,
-      "missingChecks": 14
+      "missingChecks": 15
     },
     "ufc-329": {
       "event": {
@@ -2833,7 +2833,7 @@
       "firstSeenAt": "2026-09-12T11:18:51.708Z",
       "lastSeenAt": "2026-11-06T14:21:26.351Z",
       "previousStart": null,
-      "missingChecks": 10
+      "missingChecks": 11
     },
     "ufc-fight-night-july-18-2026": {
       "event": {
@@ -3239,7 +3239,7 @@
       "firstSeenAt": "2026-09-12T11:18:51.708Z",
       "lastSeenAt": "2026-11-13T14:39:03.976Z",
       "previousStart": null,
-      "missingChecks": 7
+      "missingChecks": 8
     },
     "ufc-fight-night-july-25-2026": {
       "event": {
@@ -3644,7 +3644,7 @@
       "firstSeenAt": "2026-09-12T11:18:51.708Z",
       "lastSeenAt": "2026-11-20T15:31:40.369Z",
       "previousStart": null,
-      "missingChecks": 6
+      "missingChecks": 7
     },
     "ufc-fight-night-august-01-2026": {
       "event": {
@@ -4110,7 +4110,7 @@
       "firstSeenAt": "2026-09-12T11:18:51.708Z",
       "lastSeenAt": "2026-11-27T16:44:11.269Z",
       "previousStart": null,
-      "missingChecks": 3
+      "missingChecks": 4
     },
     "ufc-fight-night-august-08-2026": {
       "event": {
@@ -4517,7 +4517,7 @@
       "firstSeenAt": "2026-09-12T11:18:51.708Z",
       "lastSeenAt": "2026-12-04T14:56:01.423Z",
       "previousStart": null,
-      "missingChecks": 1
+      "missingChecks": 2
     },
     "ufc-330": {
       "event": {
@@ -4929,7 +4929,7 @@
       },
       "status": "scheduled",
       "firstSeenAt": "2026-09-12T11:18:51.708Z",
-      "lastSeenAt": "2026-12-09T21:09:48.773Z",
+      "lastSeenAt": "2026-12-11T23:37:49.981Z",
       "previousStart": null,
       "missingChecks": 0
     },
@@ -5364,7 +5364,7 @@
       },
       "status": "scheduled",
       "firstSeenAt": "2026-09-12T11:18:51.708Z",
-      "lastSeenAt": "2026-12-09T21:09:48.773Z",
+      "lastSeenAt": "2026-12-11T23:37:49.981Z",
       "previousStart": null,
       "missingChecks": 0
     },
@@ -5452,7 +5452,7 @@
       },
       "status": "scheduled",
       "firstSeenAt": "2026-09-12T11:18:51.708Z",
-      "lastSeenAt": "2026-12-09T21:09:48.773Z",
+      "lastSeenAt": "2026-12-11T23:37:49.981Z",
       "previousStart": null,
       "missingChecks": 0
     },
@@ -5888,7 +5888,7 @@
       },
       "status": "scheduled",
       "firstSeenAt": "2026-09-12T11:18:51.708Z",
-      "lastSeenAt": "2026-12-09T21:09:48.773Z",
+      "lastSeenAt": "2026-12-11T23:37:49.981Z",
       "previousStart": null,
       "missingChecks": 0
     },
@@ -6355,7 +6355,7 @@
       },
       "status": "scheduled",
       "firstSeenAt": "2026-09-12T11:18:51.708Z",
-      "lastSeenAt": "2026-12-09T21:09:48.773Z",
+      "lastSeenAt": "2026-12-11T23:37:49.981Z",
       "previousStart": null,
       "missingChecks": 0
     },
@@ -6961,7 +6961,7 @@
       },
       "status": "scheduled",
       "firstSeenAt": "2026-09-12T11:18:51.708Z",
-      "lastSeenAt": "2026-12-09T21:09:48.773Z",
+      "lastSeenAt": "2026-12-11T23:37:49.981Z",
       "previousStart": null,
       "missingChecks": 0
     },
@@ -7742,7 +7742,7 @@
       },
       "status": "rescheduled",
       "firstSeenAt": "2026-09-12T11:18:51.708Z",
-      "lastSeenAt": "2026-12-09T21:09:48.773Z",
+      "lastSeenAt": "2026-12-11T23:37:49.981Z",
       "previousStart": "2026-09-19T21:00:00.000Z",
       "missingChecks": 0
     },
@@ -8427,7 +8427,7 @@
       },
       "status": "scheduled",
       "firstSeenAt": "2026-09-12T11:18:51.708Z",
-      "lastSeenAt": "2026-12-09T21:09:48.773Z",
+      "lastSeenAt": "2026-12-11T23:37:49.981Z",
       "previousStart": null,
       "missingChecks": 0
     },
@@ -9505,7 +9505,7 @@
       },
       "status": "scheduled",
       "firstSeenAt": "2026-09-12T11:18:51.708Z",
-      "lastSeenAt": "2026-12-09T21:09:48.773Z",
+      "lastSeenAt": "2026-12-11T23:37:49.981Z",
       "previousStart": null,
       "missingChecks": 0
     },
@@ -10207,7 +10207,7 @@
       },
       "status": "scheduled",
       "firstSeenAt": "2026-09-12T11:18:51.708Z",
-      "lastSeenAt": "2026-12-09T21:09:48.773Z",
+      "lastSeenAt": "2026-12-11T23:37:49.981Z",
       "previousStart": null,
       "missingChecks": 0
     },
@@ -11008,7 +11008,7 @@
       },
       "status": "scheduled",
       "firstSeenAt": "2026-09-12T11:18:51.708Z",
-      "lastSeenAt": "2026-12-09T21:09:48.773Z",
+      "lastSeenAt": "2026-12-11T23:37:49.981Z",
       "previousStart": null,
       "missingChecks": 0
     },
@@ -11932,7 +11932,7 @@
       },
       "status": "scheduled",
       "firstSeenAt": "2026-09-12T11:18:51.708Z",
-      "lastSeenAt": "2026-12-09T21:09:48.773Z",
+      "lastSeenAt": "2026-12-11T23:37:49.981Z",
       "previousStart": null,
       "missingChecks": 0
     },
@@ -12624,7 +12624,7 @@
       },
       "status": "scheduled",
       "firstSeenAt": "2026-09-12T11:18:51.708Z",
-      "lastSeenAt": "2026-12-09T21:09:48.773Z",
+      "lastSeenAt": "2026-12-11T23:37:49.981Z",
       "previousStart": null,
       "missingChecks": 0
     },
@@ -13570,7 +13570,7 @@
       },
       "status": "rescheduled",
       "firstSeenAt": "2026-09-12T11:18:51.708Z",
-      "lastSeenAt": "2026-12-09T21:09:48.773Z",
+      "lastSeenAt": "2026-12-11T23:37:49.981Z",
       "previousStart": "2026-11-07T20:00:00.000Z",
       "missingChecks": 0
     },
@@ -14717,7 +14717,7 @@
       },
       "status": "scheduled",
       "firstSeenAt": "2026-09-12T11:18:51.708Z",
-      "lastSeenAt": "2026-12-09T21:09:48.773Z",
+      "lastSeenAt": "2026-12-11T23:37:49.981Z",
       "previousStart": null,
       "missingChecks": 0
     },
@@ -14750,7 +14750,7 @@
                   "birthDate": "1997-08-29",
                   "familyName": "Cavalcanti",
                   "fightingStyle": "Striker",
-                  "odds": "+156"
+                  "odds": "+144"
                 },
                 "blue": {
                   "name": "Michelle Montague",
@@ -14763,7 +14763,7 @@
                   "birthDate": "1993-11-25",
                   "familyName": "Montague",
                   "fightingStyle": "Wrestling",
-                  "odds": "-155"
+                  "odds": "-150"
                 },
                 "oddsHistory": [
                   {
@@ -14791,6 +14791,19 @@
                       "jacqueline cavalcanti": "Jacqueline Cavalcanti",
                       "michelle montague": "Michelle Montague"
                     }
+                  },
+                  {
+                    "checkedAt": "2026-12-11T23:37:49.981Z",
+                    "eventName": "UFC 335: Oliveira vs Lopes",
+                    "sourceUrl": "https://www.bestfightodds.com/events/ufc-335-4393",
+                    "odds": {
+                      "jacqueline cavalcanti": "+144",
+                      "michelle montague": "-150"
+                    },
+                    "names": {
+                      "jacqueline cavalcanti": "Jacqueline Cavalcanti",
+                      "michelle montague": "Michelle Montague"
+                    }
                   }
                 ]
               },
@@ -14803,12 +14816,12 @@
                   "profileUrl": "https://www.ufc.com/athlete/malcolm-wellmaker",
                   "country": "United States",
                   "countryCode": "US",
-                  "sourceOdds": "-175",
+                  "sourceOdds": "-160",
                   "record": "10-3-0",
                   "birthDate": "1994-06-04",
                   "familyName": "Wellmaker",
                   "fightingStyle": "Striker",
-                  "odds": "-163"
+                  "odds": "-150"
                 },
                 "blue": {
                   "name": "John Yannis",
@@ -14816,12 +14829,12 @@
                   "profileUrl": "https://www.ufc.com/athlete/john-yannis",
                   "country": "United States",
                   "countryCode": "US",
-                  "sourceOdds": "+145",
+                  "sourceOdds": "+135",
                   "record": "10-5-0",
                   "birthDate": "1994-07-07",
                   "familyName": "Yannis",
                   "fightingStyle": "Freestyle",
-                  "odds": "+156"
+                  "odds": "+144"
                 },
                 "oddsHistory": [
                   {
@@ -14831,6 +14844,19 @@
                     "odds": {
                       "malcolm wellmaker": "-163",
                       "john yannis": "+156"
+                    },
+                    "names": {
+                      "malcolm wellmaker": "Malcolm Wellmaker",
+                      "john yannis": "John Yannis"
+                    }
+                  },
+                  {
+                    "checkedAt": "2026-12-11T23:37:49.981Z",
+                    "eventName": "UFC 335: Oliveira vs Lopes",
+                    "sourceUrl": "https://www.bestfightodds.com/events/ufc-335-4393",
+                    "odds": {
+                      "malcolm wellmaker": "-150",
+                      "john yannis": "+144"
                     },
                     "names": {
                       "malcolm wellmaker": "Malcolm Wellmaker",
@@ -14848,12 +14874,12 @@
                   "profileUrl": "https://www.ufc.com/athlete/angela-hill",
                   "country": "United States",
                   "countryCode": "US",
-                  "sourceOdds": "+200",
+                  "sourceOdds": "+210",
                   "record": "19-16-0",
                   "birthDate": "1985-01-12",
                   "familyName": "Hill",
                   "fightingStyle": "Muay Thai",
-                  "odds": null
+                  "odds": "+270"
                 },
                 "blue": {
                   "name": "Shanelle Dyer",
@@ -14861,14 +14887,28 @@
                   "profileUrl": "https://www.ufc.com/athlete/shanelle-dyer",
                   "country": "England",
                   "countryCode": "EN",
-                  "sourceOdds": "-245",
+                  "sourceOdds": "-260",
                   "record": "8-1-0",
                   "birthDate": "2001-04-23",
                   "familyName": "Dyer",
                   "fightingStyle": "Muay Thai",
-                  "odds": null
+                  "odds": "-265"
                 },
-                "oddsHistory": []
+                "oddsHistory": [
+                  {
+                    "checkedAt": "2026-12-11T23:37:49.981Z",
+                    "eventName": "UFC 335: Oliveira vs Lopes",
+                    "sourceUrl": "https://www.bestfightodds.com/events/ufc-335-4393",
+                    "odds": {
+                      "angela hill": "+270",
+                      "shanelle dyer": "-265"
+                    },
+                    "names": {
+                      "angela hill": "Angela Hill",
+                      "shanelle dyer": "Shanelle Dyer"
+                    }
+                  }
+                ]
               },
               {
                 "id": "13289",
@@ -14879,11 +14919,11 @@
                   "profileUrl": "https://www.ufc.com/athlete/roque-conceicao",
                   "country": "Brazil",
                   "countryCode": "BR",
-                  "sourceOdds": "-225",
-                  "record": "1-1-0",
+                  "sourceOdds": "-220",
+                  "record": "12-3-0",
                   "birthDate": "1999-10-27",
                   "familyName": "Conceicao",
-                  "fightingStyle": null,
+                  "fightingStyle": "Striker",
                   "odds": "-203"
                 },
                 "blue": {
@@ -14892,7 +14932,7 @@
                   "profileUrl": "https://www.ufc.com/athlete/nilson-rojas",
                   "country": "Peru",
                   "countryCode": "PE",
-                  "sourceOdds": "+185",
+                  "sourceOdds": "+180",
                   "record": "9-1-0",
                   "birthDate": "1999-04-21",
                   "familyName": "Rojas",
@@ -15004,12 +15044,12 @@
                   "profileUrl": "https://www.ufc.com/athlete/chase-hooper",
                   "country": "United States",
                   "countryCode": "US",
-                  "sourceOdds": "+150",
+                  "sourceOdds": "+160",
                   "record": "17-5-1",
                   "birthDate": "1999-09-13",
                   "familyName": "Hooper",
                   "fightingStyle": "Grappler",
-                  "odds": "+180"
+                  "odds": "+163"
                 },
                 "blue": {
                   "name": "Chris Padilla",
@@ -15017,7 +15057,7 @@
                   "profileUrl": "https://www.ufc.com/athlete/chris-padilla",
                   "country": "United States",
                   "countryCode": "US",
-                  "sourceOdds": "-180",
+                  "sourceOdds": "-190",
                   "record": "18-6-1",
                   "birthDate": "1995-09-14",
                   "familyName": "Padilla",
@@ -15050,6 +15090,19 @@
                       "chase hooper": "Chase Hooper",
                       "chris padilla": "Chris Padilla"
                     }
+                  },
+                  {
+                    "checkedAt": "2026-12-11T23:37:49.981Z",
+                    "eventName": "UFC 335: Oliveira vs Lopes",
+                    "sourceUrl": "https://www.bestfightodds.com/events/ufc-335-4393",
+                    "odds": {
+                      "chase hooper": "+163",
+                      "chris padilla": "-170"
+                    },
+                    "names": {
+                      "chase hooper": "Chase Hooper",
+                      "chris padilla": "Chris Padilla"
+                    }
                   }
                 ]
               },
@@ -15062,12 +15115,12 @@
                   "profileUrl": "https://www.ufc.com/athlete/chris-gutierrez",
                   "country": "United States",
                   "countryCode": "US",
-                  "sourceOdds": "+265",
-                  "record": "22-6-2",
+                  "sourceOdds": "+280",
+                  "record": "22-7-2",
                   "birthDate": "1991-04-22",
                   "familyName": "Gutierrez",
                   "fightingStyle": "Freestyle",
-                  "odds": "+300"
+                  "odds": "+317"
                 },
                 "blue": {
                   "name": "Cody Haddon",
@@ -15075,12 +15128,12 @@
                   "profileUrl": "https://www.ufc.com/athlete/cody-haddon",
                   "country": "Australia",
                   "countryCode": "AU",
-                  "sourceOdds": "-330",
+                  "sourceOdds": "-360",
                   "record": "9-1-0",
                   "birthDate": "1998-09-08",
                   "familyName": "Haddon",
                   "fightingStyle": "MMA",
-                  "odds": "-317"
+                  "odds": "-333"
                 },
                 "oddsHistory": [
                   {
@@ -15108,12 +15161,25 @@
                       "chris gutierrez": "Chris Gutierrez",
                       "cody haddon": "Cody Haddon"
                     }
+                  },
+                  {
+                    "checkedAt": "2026-12-11T23:37:49.981Z",
+                    "eventName": "UFC 335: Oliveira vs Lopes",
+                    "sourceUrl": "https://www.bestfightodds.com/events/ufc-335-4393",
+                    "odds": {
+                      "chris gutierrez": "+317",
+                      "cody haddon": "-333"
+                    },
+                    "names": {
+                      "chris gutierrez": "Chris Gutierrez",
+                      "cody haddon": "Cody Haddon"
+                    }
                   }
                 ]
               },
               {
                 "id": "13223",
-                "weightClass": "Light Heavyweight Bout",
+                "weightClass": "Catchweight Bout",
                 "red": {
                   "name": "Quentin Pasley",
                   "rank": null,
@@ -15125,7 +15191,7 @@
                   "birthDate": "2001-10-15",
                   "familyName": "Pasley",
                   "fightingStyle": null,
-                  "odds": "-335"
+                  "odds": "-317"
                 },
                 "blue": {
                   "name": "Junior Tafa",
@@ -15138,7 +15204,7 @@
                   "birthDate": "1996-09-21",
                   "familyName": "Tafa",
                   "fightingStyle": "Kickboxer",
-                  "odds": "+317"
+                  "odds": "+300"
                 },
                 "oddsHistory": [
                   {
@@ -15166,6 +15232,19 @@
                       "quentin pasley": "Quentin Pasley",
                       "junior tafa": "Junior Tafa"
                     }
+                  },
+                  {
+                    "checkedAt": "2026-12-11T23:37:49.981Z",
+                    "eventName": "UFC 335: Oliveira vs Lopes",
+                    "sourceUrl": "https://www.bestfightodds.com/events/ufc-335-4393",
+                    "odds": {
+                      "quentin pasley": "-317",
+                      "junior tafa": "+300"
+                    },
+                    "names": {
+                      "quentin pasley": "Quentin Pasley",
+                      "junior tafa": "Junior Tafa"
+                    }
                   }
                 ]
               }
@@ -15183,7 +15262,7 @@
                 "weightClass": "Lightweight Bout",
                 "red": {
                   "name": "Charles Oliveira",
-                  "rank": "C",
+                  "rank": "3",
                   "profileUrl": "https://www.ufc.com/athlete/charles-oliveira",
                   "country": "Brazil",
                   "countryCode": "BR",
@@ -15192,7 +15271,7 @@
                   "birthDate": "1989-10-17",
                   "familyName": "Oliveira",
                   "fightingStyle": "Jiu-Jitsu",
-                  "odds": "-133"
+                  "odds": "-144"
                 },
                 "blue": {
                   "name": "Diego Lopes",
@@ -15205,7 +15284,7 @@
                   "birthDate": "1994-12-30",
                   "familyName": "Lopes",
                   "fightingStyle": "Jiu-Jitsu",
-                  "odds": "+127"
+                  "odds": "+138"
                 },
                 "oddsHistory": [
                   {
@@ -15285,6 +15364,19 @@
                       "charles oliveira": "Charles Oliveira",
                       "diego lopes": "Diego Lopes"
                     }
+                  },
+                  {
+                    "checkedAt": "2026-12-11T23:37:49.981Z",
+                    "eventName": "UFC 335: Oliveira vs Lopes",
+                    "sourceUrl": "https://www.bestfightodds.com/events/ufc-335-4394",
+                    "odds": {
+                      "charles oliveira": "-144",
+                      "diego lopes": "+138"
+                    },
+                    "names": {
+                      "charles oliveira": "Charles Oliveira",
+                      "diego lopes": "Diego Lopes"
+                    }
                   }
                 ]
               },
@@ -15297,12 +15389,12 @@
                   "profileUrl": "https://www.ufc.com/athlete/alex-pereira",
                   "country": "Brazil",
                   "countryCode": "BR",
-                  "sourceOdds": "+155",
+                  "sourceOdds": "+150",
                   "record": "13-4-0",
                   "birthDate": "1987-07-07",
                   "familyName": "Pereira",
                   "fightingStyle": "Kickboxer",
-                  "odds": "+165"
+                  "odds": "+163"
                 },
                 "blue": {
                   "name": "Sergei Pavlovich",
@@ -15310,7 +15402,7 @@
                   "profileUrl": "https://www.ufc.com/athlete/sergei-pavlovich",
                   "country": "Russia",
                   "countryCode": "RU",
-                  "sourceOdds": "-185",
+                  "sourceOdds": "-180",
                   "record": "21-3-0",
                   "birthDate": "1992-05-13",
                   "familyName": "Pavlovich",
@@ -15434,6 +15526,19 @@
                       "alex pereira": "Alex Pereira",
                       "sergei pavlovich": "Sergei Pavlovich"
                     }
+                  },
+                  {
+                    "checkedAt": "2026-12-11T23:37:49.981Z",
+                    "eventName": "UFC 335: Oliveira vs Lopes",
+                    "sourceUrl": "https://www.bestfightodds.com/events/ufc-335-4394",
+                    "odds": {
+                      "alex pereira": "+163",
+                      "sergei pavlovich": "-170"
+                    },
+                    "names": {
+                      "alex pereira": "Alex Pereira",
+                      "sergei pavlovich": "Sergei Pavlovich"
+                    }
                   }
                 ]
               },
@@ -15446,7 +15551,7 @@
                   "profileUrl": "https://www.ufc.com/athlete/brandon-moreno",
                   "country": "Mexico",
                   "countryCode": "MX",
-                  "sourceOdds": "-240",
+                  "sourceOdds": "-245",
                   "record": "24-10-2",
                   "birthDate": "1993-12-07",
                   "familyName": "Moreno",
@@ -15504,12 +15609,12 @@
                   "profileUrl": "https://www.ufc.com/athlete/king-green",
                   "country": "United States",
                   "countryCode": "US",
-                  "sourceOdds": "-245",
+                  "sourceOdds": "-240",
                   "record": "36-18-1",
                   "birthDate": "1986-09-09",
                   "familyName": "Green",
                   "fightingStyle": "MMA",
-                  "odds": null
+                  "odds": "-223"
                 },
                 "blue": {
                   "name": "Jared Gordon",
@@ -15517,14 +15622,28 @@
                   "profileUrl": "https://www.ufc.com/athlete/jared-gordon",
                   "country": "United States",
                   "countryCode": "US",
-                  "sourceOdds": "+200",
+                  "sourceOdds": "+195",
                   "record": "21-10-0",
                   "birthDate": "1988-09-06",
                   "familyName": "Gordon",
                   "fightingStyle": "Freestyle",
-                  "odds": null
+                  "odds": "+213"
                 },
-                "oddsHistory": []
+                "oddsHistory": [
+                  {
+                    "checkedAt": "2026-12-11T23:37:49.981Z",
+                    "eventName": "UFC 335: Oliveira vs Lopes",
+                    "sourceUrl": "https://www.bestfightodds.com/events/ufc-335-4393",
+                    "odds": {
+                      "king green": "-223",
+                      "jared gordon": "+213"
+                    },
+                    "names": {
+                      "king green": "King Green",
+                      "jared gordon": "Jared Gordon"
+                    }
+                  }
+                ]
               },
               {
                 "id": "13308",
@@ -15535,12 +15654,12 @@
                   "profileUrl": "https://www.ufc.com/athlete/damian-pinas",
                   "country": "Aruba",
                   "countryCode": "AW",
-                  "sourceOdds": "-900",
+                  "sourceOdds": "-1300",
                   "record": "11-1-0",
                   "birthDate": "2002-03-12",
                   "familyName": "Pinas",
                   "fightingStyle": "MMA",
-                  "odds": "-733"
+                  "odds": "-900"
                 },
                 "blue": {
                   "name": "Chris Ewert",
@@ -15548,12 +15667,12 @@
                   "profileUrl": "https://www.ufc.com/athlete/christopher-ewert",
                   "country": "Chile",
                   "countryCode": "CL",
-                  "sourceOdds": "+600",
-                  "record": "7-1-0",
+                  "sourceOdds": "+800",
+                  "record": "9-2-0",
                   "birthDate": "1993-09-06",
                   "familyName": "Ewert",
                   "fightingStyle": "Striker",
-                  "odds": "+669"
+                  "odds": "+809"
                 },
                 "oddsHistory": [
                   {
@@ -15576,6 +15695,19 @@
                     "odds": {
                       "damian pinas": "-733",
                       "chris ewert": "+669"
+                    },
+                    "names": {
+                      "damian pinas": "Damian Pinas",
+                      "chris ewert": "Chris Ewert"
+                    }
+                  },
+                  {
+                    "checkedAt": "2026-12-11T23:37:49.981Z",
+                    "eventName": "UFC 335: Oliveira vs Lopes",
+                    "sourceUrl": "https://www.bestfightodds.com/events/ufc-335-4393",
+                    "odds": {
+                      "damian pinas": "-900",
+                      "chris ewert": "+809"
                     },
                     "names": {
                       "damian pinas": "Damian Pinas",
@@ -15609,7 +15741,7 @@
       },
       "status": "scheduled",
       "firstSeenAt": "2026-09-12T11:18:51.708Z",
-      "lastSeenAt": "2026-12-09T21:09:48.773Z",
+      "lastSeenAt": "2026-12-11T23:37:49.981Z",
       "previousStart": null,
       "missingChecks": 0
     },
@@ -16429,7 +16561,7 @@
       },
       "status": "rescheduled",
       "firstSeenAt": "2026-09-18T11:20:58.725Z",
-      "lastSeenAt": "2026-12-09T21:09:48.773Z",
+      "lastSeenAt": "2026-12-11T23:37:49.981Z",
       "previousStart": "2026-11-21T22:00:00.000Z",
       "missingChecks": 0
     },
@@ -16714,7 +16846,7 @@
       },
       "status": "rescheduled",
       "firstSeenAt": "2026-09-30T12:40:52.896Z",
-      "lastSeenAt": "2026-12-09T21:09:48.773Z",
+      "lastSeenAt": "2026-12-11T23:37:49.981Z",
       "previousStart": "2027-02-06T20:00:00.000Z",
       "missingChecks": 0
     },
@@ -16760,7 +16892,7 @@
                   "profileUrl": "https://www.ufc.com/athlete/joshua-van",
                   "country": "Myanmar",
                   "countryCode": "MM",
-                  "sourceOdds": "-125",
+                  "sourceOdds": "-135",
                   "record": "18-2-0",
                   "birthDate": "2001-10-10",
                   "familyName": "Van",
@@ -16773,7 +16905,7 @@
                   "profileUrl": "https://www.ufc.com/athlete/manel-kape",
                   "country": "Portugal",
                   "countryCode": "PT",
-                  "sourceOdds": "+105",
+                  "sourceOdds": "+115",
                   "record": "23-7-0",
                   "birthDate": "1993-11-14",
                   "familyName": "Kape",
@@ -17145,7 +17277,7 @@
       },
       "status": "rescheduled",
       "firstSeenAt": "2026-10-21T11:55:56.716Z",
-      "lastSeenAt": "2026-12-09T21:09:48.773Z",
+      "lastSeenAt": "2026-12-11T23:37:49.981Z",
       "previousStart": "2027-01-31T00:00:00.000Z",
       "missingChecks": 0
     },
@@ -17182,7 +17314,7 @@
                   "profileUrl": "https://www.ufc.com/athlete/yair-rodriguez",
                   "country": "Mexico",
                   "countryCode": "MX",
-                  "sourceOdds": null,
+                  "sourceOdds": "-130",
                   "record": "21-5-0",
                   "birthDate": "1992-10-06",
                   "familyName": "Rodriguez",
@@ -17195,7 +17327,7 @@
                   "profileUrl": "https://www.ufc.com/athlete/steve-garcia",
                   "country": "United States",
                   "countryCode": "US",
-                  "sourceOdds": null,
+                  "sourceOdds": "+110",
                   "record": "19-6-0",
                   "birthDate": "1992-05-22",
                   "familyName": "Garcia",
@@ -17585,7 +17717,7 @@
       },
       "status": "scheduled",
       "firstSeenAt": "2026-10-30T13:00:53.522Z",
-      "lastSeenAt": "2026-12-09T21:09:48.773Z",
+      "lastSeenAt": "2026-12-11T23:37:49.981Z",
       "previousStart": null,
       "missingChecks": 0
     },
@@ -18732,7 +18864,7 @@
       },
       "status": "scheduled",
       "firstSeenAt": "2026-11-11T14:28:13.039Z",
-      "lastSeenAt": "2026-12-09T21:09:48.773Z",
+      "lastSeenAt": "2026-12-11T23:37:49.981Z",
       "previousStart": null,
       "missingChecks": 0
     },
@@ -19137,7 +19269,7 @@
       },
       "status": "rescheduled",
       "firstSeenAt": "2026-11-16T15:53:09.022Z",
-      "lastSeenAt": "2026-12-09T21:09:48.773Z",
+      "lastSeenAt": "2026-12-11T23:37:49.981Z",
       "previousStart": "2027-01-23T20:00:00.000Z",
       "missingChecks": 0
     },
@@ -19391,7 +19523,7 @@
       },
       "status": "rescheduled",
       "firstSeenAt": "2026-11-16T15:53:09.022Z",
-      "lastSeenAt": "2026-12-09T21:09:48.773Z",
+      "lastSeenAt": "2026-12-11T23:37:49.981Z",
       "previousStart": "2027-02-13T20:00:00.000Z",
       "missingChecks": 0
     },
@@ -19427,7 +19559,7 @@
       },
       "status": "scheduled",
       "firstSeenAt": "2026-11-20T15:31:40.369Z",
-      "lastSeenAt": "2026-12-09T21:09:48.773Z",
+      "lastSeenAt": "2026-12-11T23:37:49.981Z",
       "previousStart": null,
       "missingChecks": 0
     },
@@ -19463,7 +19595,7 @@
       },
       "status": "scheduled",
       "firstSeenAt": "2026-12-07T19:44:31.888Z",
-      "lastSeenAt": "2026-12-09T21:09:48.773Z",
+      "lastSeenAt": "2026-12-11T23:37:49.981Z",
       "previousStart": null,
       "missingChecks": 0
     },
@@ -19499,7 +19631,7 @@
       },
       "status": "scheduled",
       "firstSeenAt": "2026-12-09T21:09:48.773Z",
-      "lastSeenAt": "2026-12-09T21:09:48.773Z",
+      "lastSeenAt": "2026-12-11T23:37:49.981Z",
       "previousStart": null,
       "missingChecks": 0
     }

@@ -13,19 +13,20 @@ X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:ufc-335-fight-13288@ufc-detailed-calendar
 DTSTAMP:20261130T192112Z
-LAST-MODIFIED:20261209T210948Z
-SEQUENCE:3
+LAST-MODIFIED:20261211T233749Z
+SEQUENCE:4
 DTSTART:20261212T233000Z
 DTEND:20261213T000000Z
 SUMMARY:🥊 4. Jacqueline Cavalcanti vs. Michelle Montague (estimated)
 DESCRIPTION:Estimated bout time · UFC · Early Prelims\nThe scheduled time
   may move as earlier fights finish.\n• 135lbs/61kg Women's Bantamweight\
- n• Cavalcanti: 10-2-0 | 29yo | Striker | +156 (2.56)\n• Montague: 8-0-
- 0 | 33yo | Wrestling | -155 (1.65)\n• Odds history:\n  ◦ 4 Dec: Cavalc
+ n• Cavalcanti: 10-2-0 | 29yo | Striker | +144 (2.44)\n• Montague: 8-0-
+ 0 | 33yo | Wrestling | -150 (1.67)\n• Odds history:\n  ◦ 4 Dec: Cavalc
  anti 🔴 +122 (2.22) | Montague 🟢 -127 (1.79)\n  ◦ 7 Dec: Cavalcanti
-  🔴 +156 (2.56) | Montague 🟢 -155 (1.65)\nEvent: UFC 335: Oliveira vs
-  Lopes\nSource: https://www.ufc.com/event/ufc-335\nMain calendar: https://
- staircasewit.github.io/mmacalendar/ufc.ics\nEvent status: Scheduled
+  🔴 +156 (2.56) | Montague 🟢 -155 (1.65)\n  ◦ 11 Dec: Cavalcanti 
+ 🔴 +144 (2.44) | Montague 🟢 -150 (1.67)\nEvent: UFC 335: Oliveira vs 
+ Lopes\nSource: https://www.ufc.com/event/ufc-335\nMain calendar: https://s
+ taircasewit.github.io/mmacalendar/ufc.ics\nEvent status: Scheduled
 LOCATION:T-Mobile Arena\, Las Vegas\, United States
 URL:https://www.ufc.com/event/ufc-335
 CATEGORIES:UFC,Estimated Fight,Early Prelims
@@ -35,18 +36,19 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ufc-335-fight-13309@ufc-detailed-calendar
 DTSTAMP:20261207T194431Z
-LAST-MODIFIED:20261209T210948Z
-SEQUENCE:1
+LAST-MODIFIED:20261211T233749Z
+SEQUENCE:2
 DTSTART:20261212T230000Z
 DTEND:20261212T233000Z
 SUMMARY:🥊 3. Malcolm Wellmaker vs. John Yannis (estimated)
 DESCRIPTION:Estimated bout time · UFC · Early Prelims\nThe scheduled time
   may move as earlier fights finish.\n• 145lbs/66kg Featherweight\n• We
- llmaker: 10-3-0 | 32yo | Striker | -163 (1.61)\n• Yannis: 10-5-0 | 32yo 
- | Freestyle | +156 (2.56)\n• Odds history:\n  ◦ 7 Dec: Wellmaker 🟢 
- -163 (1.61) | Yannis 🔴 +156 (2.56)\nEvent: UFC 335: Oliveira vs Lopes\n
- Source: https://www.ufc.com/event/ufc-335\nMain calendar: https://staircas
- ewit.github.io/mmacalendar/ufc.ics\nEvent status: Scheduled
+ llmaker: 10-3-0 | 32yo | Striker | -150 (1.67)\n• Yannis: 10-5-0 | 32yo 
+ | Freestyle | +144 (2.44)\n• Odds history:\n  ◦ 7 Dec: Wellmaker 🟢 
+ -163 (1.61) | Yannis 🔴 +156 (2.56)\n  ◦ 11 Dec: Wellmaker 🟢 -150 (
+ 1.67) | Yannis 🔴 +144 (2.44)\nEvent: UFC 335: Oliveira vs Lopes\nSource
+ : https://www.ufc.com/event/ufc-335\nMain calendar: https://staircasewit.g
+ ithub.io/mmacalendar/ufc.ics\nEvent status: Scheduled
 LOCATION:T-Mobile Arena\, Las Vegas\, United States
 URL:https://www.ufc.com/event/ufc-335
 CATEGORIES:UFC,Estimated Fight,Early Prelims
@@ -56,17 +58,18 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ufc-335-fight-13310@ufc-detailed-calendar
 DTSTAMP:20261209T210948Z
-LAST-MODIFIED:20261209T210948Z
-SEQUENCE:0
+LAST-MODIFIED:20261211T233749Z
+SEQUENCE:1
 DTSTART:20261212T223000Z
 DTEND:20261212T230000Z
 SUMMARY:🥊 2. Angela Hill vs. Shanelle Dyer (estimated)
 DESCRIPTION:Estimated bout time · UFC · Early Prelims\nThe scheduled time
   may move as earlier fights finish.\n• 115lbs/52kg Women's Strawweight\n
- • Hill: 19-16-0 | 41yo | Muay Thai\n• Dyer: 8-1-0 | 25yo | Muay Thai\n
- • Odds history: not checked yet\nEvent: UFC 335: Oliveira vs Lopes\nSour
- ce: https://www.ufc.com/event/ufc-335\nMain calendar: https://staircasewit
- .github.io/mmacalendar/ufc.ics\nEvent status: Scheduled
+ • Hill: 19-16-0 | 41yo | Muay Thai | +270 (3.70)\n• Dyer: 8-1-0 | 25yo
+  | Muay Thai | -265 (1.38)\n• Odds history:\n  ◦ 11 Dec: Hill 🔴 +27
+ 0 (3.70) | Dyer 🟢 -265 (1.38)\nEvent: UFC 335: Oliveira vs Lopes\nSourc
+ e: https://www.ufc.com/event/ufc-335\nMain calendar: https://staircasewit.
+ github.io/mmacalendar/ufc.ics\nEvent status: Scheduled
 LOCATION:T-Mobile Arena\, Las Vegas\, United States
 URL:https://www.ufc.com/event/ufc-335
 CATEGORIES:UFC,Estimated Fight,Early Prelims
@@ -76,19 +79,19 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ufc-335-fight-13289@ufc-detailed-calendar
 DTSTAMP:20261130T192112Z
-LAST-MODIFIED:20261209T210948Z
-SEQUENCE:3
+LAST-MODIFIED:20261211T233749Z
+SEQUENCE:4
 DTSTART:20261212T220000Z
 DTEND:20261212T223000Z
 SUMMARY:🥊 1. Roque Conceição vs. Nilson Rojas (estimated)
 DESCRIPTION:Estimated bout time · UFC · Early Prelims\nThe scheduled time
   may move as earlier fights finish.\n• 125lbs/57kg Flyweight\n• Concei
- cao: 1-1-0 | 27yo | -203 (1.49)\n• Rojas: 9-1-0 | 27yo | Freestyle | +19
- 4 (2.94)\n• Odds history:\n  ◦ 4 Dec: Conceicao 🟢 -213 (1.47) | Roj
- as 🔴 +203 (3.03)\n  ◦ 7 Dec: Conceicao 🟢 -203 (1.49) | Rojas 🔴 
- +194 (2.94)\nEvent: UFC 335: Oliveira vs Lopes\nSource: https://www.ufc.co
- m/event/ufc-335\nMain calendar: https://staircasewit.github.io/mmacalendar
- /ufc.ics\nEvent status: Scheduled
+ cao: 12-3-0 | 27yo | Striker | -203 (1.49)\n• Rojas: 9-1-0 | 27yo | Free
+ style | +194 (2.94)\n• Odds history:\n  ◦ 4 Dec: Conceicao 🟢 -213 (
+ 1.47) | Rojas 🔴 +203 (3.03)\n  ◦ 7 Dec: Conceicao 🟢 -203 (1.49) | 
+ Rojas 🔴 +194 (2.94)\nEvent: UFC 335: Oliveira vs Lopes\nSource: https:/
+ /www.ufc.com/event/ufc-335\nMain calendar: https://staircasewit.github.io/
+ mmacalendar/ufc.ics\nEvent status: Scheduled
 LOCATION:T-Mobile Arena\, Las Vegas\, United States
 URL:https://www.ufc.com/event/ufc-335
 CATEGORIES:UFC,Estimated Fight,Early Prelims
@@ -120,19 +123,20 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ufc-335-fight-13305@ufc-detailed-calendar
 DTSTAMP:20261203T073227Z
-LAST-MODIFIED:20261209T210948Z
-SEQUENCE:3
+LAST-MODIFIED:20261211T233749Z
+SEQUENCE:4
 DTSTART:20261213T010000Z
 DTEND:20261213T013000Z
 SUMMARY:🥊 3. Chase Hooper vs. Chris Padilla (estimated)
 DESCRIPTION:Estimated bout time · UFC · Prelims\nThe scheduled time may m
  ove as earlier fights finish.\n• 155lbs/70kg Lightweight\n• Hooper: 17
- -5-1 | 27yo | Grappler | +180 (2.80)\n• Padilla: 18-6-1 | 31yo | -170 (1
+ -5-1 | 27yo | Grappler | +163 (2.63)\n• Padilla: 18-6-1 | 31yo | -170 (1
  .59)\n• Odds history:\n  ◦ 4 Dec: Hooper 🔴 +203 (3.03) | Padilla 
  🟢 -213 (1.47)\n  ◦ 7 Dec: Hooper 🔴 +180 (2.80) | Padilla 🟢 -170
-  (1.59)\nEvent: UFC 335: Oliveira vs Lopes\nSource: https://www.ufc.com/ev
- ent/ufc-335\nMain calendar: https://staircasewit.github.io/mmacalendar/ufc
- .ics\nEvent status: Scheduled
+  (1.59)\n  ◦ 11 Dec: Hooper 🔴 +163 (2.63) | Padilla 🟢 -170 (1.59)\
+ nEvent: UFC 335: Oliveira vs Lopes\nSource: https://www.ufc.com/event/ufc-
+ 335\nMain calendar: https://staircasewit.github.io/mmacalendar/ufc.ics\nEv
+ ent status: Scheduled
 LOCATION:T-Mobile Arena\, Las Vegas\, United States
 URL:https://www.ufc.com/event/ufc-335
 CATEGORIES:UFC,Estimated Fight,Prelims
@@ -142,19 +146,20 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ufc-335-fight-13306@ufc-detailed-calendar
 DTSTAMP:20261203T073227Z
-LAST-MODIFIED:20261209T210948Z
-SEQUENCE:3
+LAST-MODIFIED:20261211T233749Z
+SEQUENCE:4
 DTSTART:20261213T003000Z
 DTEND:20261213T010000Z
 SUMMARY:🥊 2. Chris Gutierrez vs. Cody Haddon (estimated)
 DESCRIPTION:Estimated bout time · UFC · Prelims\nThe scheduled time may m
  ove as earlier fights finish.\n• 135lbs/61kg Bantamweight\n• Gutierrez
- : 22-6-2 | 35yo | Freestyle | +300 (4.00)\n• Haddon: 9-1-0 | 28yo | MMA 
- | -317 (1.32)\n• Odds history:\n  ◦ 4 Dec: Gutierrez 🔴 +285 (3.85) 
+ : 22-7-2 | 35yo | Freestyle | +317 (4.17)\n• Haddon: 9-1-0 | 28yo | MMA 
+ | -333 (1.30)\n• Odds history:\n  ◦ 4 Dec: Gutierrez 🔴 +285 (3.85) 
  | Haddon 🟢 -300 (1.33)\n  ◦ 7 Dec: Gutierrez 🔴 +300 (4.00) | Haddo
- n 🟢 -317 (1.32)\nEvent: UFC 335: Oliveira vs Lopes\nSource: https://www
- .ufc.com/event/ufc-335\nMain calendar: https://staircasewit.github.io/mmac
- alendar/ufc.ics\nEvent status: Scheduled
+ n 🟢 -317 (1.32)\n  ◦ 11 Dec: Gutierrez 🔴 +317 (4.17) | Haddon 🟢
+  -333 (1.30)\nEvent: UFC 335: Oliveira vs Lopes\nSource: https://www.ufc.c
+ om/event/ufc-335\nMain calendar: https://staircasewit.github.io/mmacalenda
+ r/ufc.ics\nEvent status: Scheduled
 LOCATION:T-Mobile Arena\, Las Vegas\, United States
 URL:https://www.ufc.com/event/ufc-335
 CATEGORIES:UFC,Estimated Fight,Prelims
@@ -164,19 +169,19 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ufc-335-fight-13223@ufc-detailed-calendar
 DTSTAMP:20261016T112942Z
-LAST-MODIFIED:20261209T210948Z
-SEQUENCE:6
+LAST-MODIFIED:20261211T233749Z
+SEQUENCE:7
 DTSTART:20261213T000000Z
 DTEND:20261213T003000Z
 SUMMARY:🥊 1. Quentin Pasley vs. Junior Tafa (estimated)
 DESCRIPTION:Estimated bout time · UFC · Prelims\nThe scheduled time may m
- ove as earlier fights finish.\n• 205lbs/93kg Light Heavyweight\n• Pasl
- ey: 1-0-0 | 25yo | -335 (1.30)\n• Tafa: 7-6-0 | 30yo | Kickboxer | +317 
- (4.17)\n• Odds history:\n  ◦ 4 Dec: Pasley 🟢 -317 (1.32) | Tafa 
- 🔴 +300 (4.00)\n  ◦ 7 Dec: Pasley 🟢 -335 (1.30) | Tafa 🔴 +317 (4
- .17)\nEvent: UFC 335: Oliveira vs Lopes\nSource: https://www.ufc.com/event
- /ufc-335\nMain calendar: https://staircasewit.github.io/mmacalendar/ufc.ic
- s\nEvent status: Scheduled
+ ove as earlier fights finish.\n• Catchweight\n• Pasley: 1-0-0 | 25yo |
+  -317 (1.32)\n• Tafa: 7-6-0 | 30yo | Kickboxer | +300 (4.00)\n• Odds h
+ istory:\n  ◦ 4 Dec: Pasley 🟢 -317 (1.32) | Tafa 🔴 +300 (4.00)\n  
+ ◦ 7 Dec: Pasley 🟢 -335 (1.30) | Tafa 🔴 +317 (4.17)\n  ◦ 11 Dec: 
+ Pasley 🟢 -317 (1.32) | Tafa 🔴 +300 (4.00)\nEvent: UFC 335: Oliveira 
+ vs Lopes\nSource: https://www.ufc.com/event/ufc-335\nMain calendar: https:
+ //staircasewit.github.io/mmacalendar/ufc.ics\nEvent status: Scheduled
 LOCATION:T-Mobile Arena\, Las Vegas\, United States
 URL:https://www.ufc.com/event/ufc-335
 CATEGORIES:UFC,Estimated Fight,Prelims
@@ -186,18 +191,18 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ufc-335-fight-13207@ufc-detailed-calendar
 DTSTAMP:20261007T133000Z
-LAST-MODIFIED:20261207T194431Z
-SEQUENCE:9
+LAST-MODIFIED:20261211T233749Z
+SEQUENCE:10
 DTSTART:20261213T042500Z
 DTEND:20261213T045500Z
 SUMMARY:🥊 5. Charles Oliveira vs. Diego Lopes (estimated)
 DESCRIPTION:Estimated bout time · UFC · Main Card\nThe scheduled time may
   move as earlier fights finish.\n• 155lbs/70kg Lightweight\n• Oliveira
- : 37-11-0 | 37yo | Jiu-Jitsu | -133 (1.75)\n• Lopes: 28-8-0 | 31yo | Jiu
- -Jitsu | +127 (2.27)\n• Odds history:\n  ◦ 30 Nov: Oliveira 🟢 -138 
- (1.72) | Lopes 🔴 +133 (2.33)\n  ◦ 4 Dec: Oliveira 🟢 -127 (1.79) | 
- Lopes 🔴 +126 (2.26)\n  ◦ 7 Dec: Oliveira 🟢 -133 (1.75) | Lopes 
- 🔴 +127 (2.27)\n  ◦ Earlier changes: see full odds log\nEvent: UFC 335
+ : 37-11-0 | 37yo | Jiu-Jitsu | -144 (1.69)\n• Lopes: 28-8-0 | 31yo | Jiu
+ -Jitsu | +138 (2.38)\n• Odds history:\n  ◦ 4 Dec: Oliveira 🟢 -127 (
+ 1.79) | Lopes 🔴 +126 (2.26)\n  ◦ 7 Dec: Oliveira 🟢 -133 (1.75) | L
+ opes 🔴 +127 (2.27)\n  ◦ 11 Dec: Oliveira 🟢 -144 (1.69) | Lopes 
+ 🔴 +138 (2.38)\n  ◦ Earlier changes: see full odds log\nEvent: UFC 335
  : Oliveira vs Lopes\nSource: https://www.ufc.com/event/ufc-335\nMain calen
  dar: https://staircasewit.github.io/mmacalendar/ufc.ics\nEvent status: Sch
  eduled
@@ -210,17 +215,17 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ufc-335-fight-13208@ufc-detailed-calendar
 DTSTAMP:20261007T133000Z
-LAST-MODIFIED:20261207T194431Z
-SEQUENCE:12
+LAST-MODIFIED:20261211T233749Z
+SEQUENCE:13
 DTSTART:20261213T035000Z
 DTEND:20261213T042000Z
 SUMMARY:🥊 4. Alex Pereira vs. Sergei Pavlovich (estimated)
 DESCRIPTION:Estimated bout time · UFC · Main Card\nThe scheduled time may
   move as earlier fights finish.\n• 265lbs/120kg Heavyweight\n• Pereira
- : 13-4-0 | 39yo | Kickboxer | +165 (2.65)\n• Pavlovich: 21-3-0 | 34yo | 
- MMA | -170 (1.59)\n• Odds history:\n  ◦ 30 Nov: Pereira 🔴 +163 (2.6
- 3) | Pavlovich 🟢 -163 (1.61)\n  ◦ 4 Dec: Pereira 🔴 +163 (2.63) | P
- avlovich 🟢 -170 (1.59)\n  ◦ 7 Dec: Pereira 🔴 +165 (2.65) | Pavlovi
+ : 13-4-0 | 39yo | Kickboxer | +163 (2.63)\n• Pavlovich: 21-3-0 | 34yo | 
+ MMA | -170 (1.59)\n• Odds history:\n  ◦ 4 Dec: Pereira 🔴 +163 (2.63
+ ) | Pavlovich 🟢 -170 (1.59)\n  ◦ 7 Dec: Pereira 🔴 +165 (2.65) | Pa
+ vlovich 🟢 -170 (1.59)\n  ◦ 11 Dec: Pereira 🔴 +163 (2.63) | Pavlovi
  ch 🟢 -170 (1.59)\n  ◦ Earlier changes: see full odds log\nEvent: UFC 
  335: Oliveira vs Lopes\nSource: https://www.ufc.com/event/ufc-335\nMain ca
  lendar: https://staircasewit.github.io/mmacalendar/ufc.ics\nEvent status: 
@@ -256,17 +261,18 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ufc-335-fight-13311@ufc-detailed-calendar
 DTSTAMP:20261209T210948Z
-LAST-MODIFIED:20261209T210948Z
-SEQUENCE:0
+LAST-MODIFIED:20261211T233749Z
+SEQUENCE:1
 DTSTART:20261213T023500Z
 DTEND:20261213T030500Z
 SUMMARY:🥊 2. King Green vs. Jared Gordon (estimated)
 DESCRIPTION:Estimated bout time · UFC · Main Card\nThe scheduled time may
   move as earlier fights finish.\n• Catchweight\n• Green: 36-18-1 | 40y
- o | MMA\n• Gordon: 21-10-0 | 38yo | Freestyle\n• Odds history: not che
- cked yet\nEvent: UFC 335: Oliveira vs Lopes\nSource: https://www.ufc.com/e
- vent/ufc-335\nMain calendar: https://staircasewit.github.io/mmacalendar/uf
- c.ics\nEvent status: Scheduled
+ o | MMA | -223 (1.45)\n• Gordon: 21-10-0 | 38yo | Freestyle | +213 (3.13
+ )\n• Odds history:\n  ◦ 11 Dec: Green 🟢 -223 (1.45) | Gordon 🔴 +
+ 213 (3.13)\nEvent: UFC 335: Oliveira vs Lopes\nSource: https://www.ufc.com
+ /event/ufc-335\nMain calendar: https://staircasewit.github.io/mmacalendar/
+ ufc.ics\nEvent status: Scheduled
 LOCATION:T-Mobile Arena\, Las Vegas\, United States
 URL:https://www.ufc.com/event/ufc-335
 CATEGORIES:UFC,Estimated Fight,Main Card
@@ -276,19 +282,20 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ufc-335-fight-13308@ufc-detailed-calendar
 DTSTAMP:20261204T145601Z
-LAST-MODIFIED:20261209T210948Z
-SEQUENCE:2
+LAST-MODIFIED:20261211T233749Z
+SEQUENCE:3
 DTSTART:20261213T020000Z
 DTEND:20261213T023000Z
 SUMMARY:🥊 1. Damian Pinas vs. Chris Ewert (estimated)
 DESCRIPTION:Estimated bout time · UFC · Main Card\nThe scheduled time may
   move as earlier fights finish.\n• 205lbs/93kg Light Heavyweight\n• Pi
- nas: 11-1-0 | 24yo | MMA | -733 (1.14)\n• Ewert: 7-1-0 | 33yo | Striker 
- | +669 (7.69)\n• Odds history:\n  ◦ 4 Dec: Pinas 🟢 -525 (1.19) | Ew
+ nas: 11-1-0 | 24yo | MMA | -900 (1.11)\n• Ewert: 9-2-0 | 33yo | Striker 
+ | +809 (9.09)\n• Odds history:\n  ◦ 4 Dec: Pinas 🟢 -525 (1.19) | Ew
  ert 🔴 +500 (6.00)\n  ◦ 7 Dec: Pinas 🟢 -733 (1.14) | Ewert 🔴 +66
- 9 (7.69)\nEvent: UFC 335: Oliveira vs Lopes\nSource: https://www.ufc.com/e
- vent/ufc-335\nMain calendar: https://staircasewit.github.io/mmacalendar/uf
- c.ics\nEvent status: Scheduled
+ 9 (7.69)\n  ◦ 11 Dec: Pinas 🟢 -900 (1.11) | Ewert 🔴 +809 (9.09)\nE
+ vent: UFC 335: Oliveira vs Lopes\nSource: https://www.ufc.com/event/ufc-33
+ 5\nMain calendar: https://staircasewit.github.io/mmacalendar/ufc.ics\nEven
+ t status: Scheduled
 LOCATION:T-Mobile Arena\, Las Vegas\, United States
 URL:https://www.ufc.com/event/ufc-335
 CATEGORIES:UFC,Estimated Fight,Main Card

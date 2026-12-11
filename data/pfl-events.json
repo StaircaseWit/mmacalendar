@@ -8337,7 +8337,7 @@
     "bouts": [
       {
         "id": "1618",
-        "order": 9,
+        "order": 8,
         "red": {
           "name": "Badreddine Diani",
           "profileUrl": "https://pflmma.com/mena-fighter/badreddine-diani",
@@ -8345,7 +8345,7 @@
           "birthDate": "1996-10-27",
           "record": "12-4-0",
           "style": null,
-          "odds": null
+          "odds": "-110"
         },
         "blue": {
           "name": "Abdelkrim Zouad",
@@ -8354,14 +8354,30 @@
           "birthDate": null,
           "record": "9-2-0",
           "style": null,
-          "odds": null
+          "odds": "+488"
         },
-        "details": "170lbs/77kg Welterweight · Finals",
-        "oddsHistory": []
+        "details": "Winner: Badreddine Diani by Decision",
+        "oddsHistory": [
+          {
+            "checkedAt": "2026-12-11T23:37:49.981Z",
+            "eventName": "PFL MENA 12",
+            "sourceUrl": "https://www.bestfightodds.com/events/pfl-mena-4496",
+            "promotion": "pfl",
+            "eventId": "pflmena-12",
+            "odds": {
+              "badreddine diani": "-110",
+              "abdelkrim zouad": "+488"
+            },
+            "names": {
+              "badreddine diani": "Badreddine Diani",
+              "abdelkrim zouad": "Abdelkrim Zouad"
+            }
+          }
+        ]
       },
       {
         "id": "1617",
-        "order": 8,
+        "order": 7,
         "red": {
           "name": "Ylies Djiroun",
           "profileUrl": "https://pflmma.com/mena-fighter/ylies-djiroun",
@@ -8380,12 +8396,52 @@
           "style": null,
           "odds": null
         },
-        "details": "155lbs/70kg Lightweight · Finals",
+        "details": "Winner: Ylies Djiroun by Submission",
         "oddsHistory": []
       },
       {
+        "id": "1684",
+        "order": 6,
+        "red": {
+          "name": "Ahmed Albrahim",
+          "profileUrl": "https://pflmma.com/mena-fighter/ahmed-albrahim",
+          "countryCode": "SA",
+          "birthDate": "1996-09-17",
+          "record": "1-0-0",
+          "style": null,
+          "odds": "+488"
+        },
+        "blue": {
+          "name": "Hassan Ahmed Moustafa",
+          "profileUrl": "https://pflmma.com/mena-fighter/hassan-ahmedmoustafa",
+          "countryCode": "EG",
+          "birthDate": "2004-03-23",
+          "record": "4-1-0",
+          "style": null,
+          "odds": "+150"
+        },
+        "details": "Winner: Ahmed Albrahim by TKO",
+        "oddsHistory": [
+          {
+            "checkedAt": "2026-12-11T23:37:49.981Z",
+            "eventName": "PFL MENA 12",
+            "sourceUrl": "https://www.bestfightodds.com/events/pfl-mena-4496",
+            "promotion": "pfl",
+            "eventId": "pflmena-12",
+            "odds": {
+              "ahmed albrahim": "+488",
+              "hassan ahmed moustafa": "+150"
+            },
+            "names": {
+              "ahmed albrahim": "Ahmed Albrahim",
+              "hassan ahmed moustafa": "Hassan Ahmed Moustafa"
+            }
+          }
+        ]
+      },
+      {
         "id": "1616",
-        "order": 7,
+        "order": 5,
         "red": {
           "name": "Elias Boudegzdame",
           "profileUrl": "https://pflmma.com/mena-fighter/elias-boudegzdame",
@@ -8404,36 +8460,12 @@
           "style": null,
           "odds": null
         },
-        "details": "145lbs/66kg Featherweight · Finals",
-        "oddsHistory": []
-      },
-      {
-        "id": "1684",
-        "order": 6,
-        "red": {
-          "name": "Ahmed Albrahim",
-          "profileUrl": "https://pflmma.com/mena-fighter/ahmed-albrahim",
-          "countryCode": "SA",
-          "birthDate": "1996-09-17",
-          "record": "1-0-0",
-          "style": null,
-          "odds": null
-        },
-        "blue": {
-          "name": "Hassan Ahmed Moustafa",
-          "profileUrl": "https://pflmma.com/mena-fighter/hassan-ahmedmoustafa",
-          "countryCode": "EG",
-          "birthDate": "2004-03-23",
-          "record": "4-1-0",
-          "style": null,
-          "odds": null
-        },
-        "details": "170lbs/77kg Welterweight",
+        "details": "Winner: Mehdi Saadi by KO",
         "oddsHistory": []
       },
       {
         "id": "1685",
-        "order": 5,
+        "order": 4,
         "red": {
           "name": "Malik Basahel",
           "profileUrl": "https://pflmma.com/mena-fighter/malik-basahel",
@@ -8441,7 +8473,7 @@
           "birthDate": "2001-11-14",
           "record": "4-0-0",
           "style": null,
-          "odds": null
+          "odds": "+456"
         },
         "blue": {
           "name": "Ahmed Taha",
@@ -8450,14 +8482,30 @@
           "birthDate": "2003-10-15",
           "record": "3-1-0",
           "style": null,
-          "odds": null
+          "odds": "+980"
         },
         "details": "125lbs/57kg Flyweight",
-        "oddsHistory": []
+        "oddsHistory": [
+          {
+            "checkedAt": "2026-12-11T23:37:49.981Z",
+            "eventName": "PFL MENA 12",
+            "sourceUrl": "https://www.bestfightodds.com/events/pfl-mena-4496",
+            "promotion": "pfl",
+            "eventId": "pflmena-12",
+            "odds": {
+              "malik basahel": "+456",
+              "ahmed taha": "+980"
+            },
+            "names": {
+              "malik basahel": "Malik Basahel",
+              "ahmed taha": "Ahmed Taha"
+            }
+          }
+        ]
       },
       {
         "id": "1694",
-        "order": 4,
+        "order": 3,
         "red": {
           "name": "Talal Alqallaf",
           "profileUrl": "https://pflmma.com/mena-fighter/talal-alqallaf1",
@@ -8480,30 +8528,6 @@
         "oddsHistory": []
       },
       {
-        "id": "1686",
-        "order": 3,
-        "red": {
-          "name": "Fatima Al Ammari",
-          "profileUrl": "https://pflmma.com/mena-fighter/fatima-alammari",
-          "countryCode": "SA",
-          "birthDate": "2008-09-15",
-          "record": "1-0-0",
-          "style": null,
-          "odds": null
-        },
-        "blue": {
-          "name": "Anna Wakim",
-          "profileUrl": "https://pflmma.com/mena-fighter/anna-wakim",
-          "countryCode": "LB",
-          "birthDate": "2000-07-18",
-          "record": "0-0-0",
-          "style": null,
-          "odds": null
-        },
-        "details": "Amateur Catchweight",
-        "oddsHistory": []
-      },
-      {
         "id": "1687",
         "order": 2,
         "red": {
@@ -8513,7 +8537,7 @@
           "birthDate": "2003-12-26",
           "record": "1-1-0",
           "style": null,
-          "odds": null
+          "odds": "-178"
         },
         "blue": {
           "name": "Ayoub Grimes",
@@ -8522,10 +8546,26 @@
           "birthDate": "2005-10-25",
           "record": "1-0-0",
           "style": null,
-          "odds": null
+          "odds": "+350"
         },
         "details": "125lbs/57kg Flyweight",
-        "oddsHistory": []
+        "oddsHistory": [
+          {
+            "checkedAt": "2026-12-11T23:37:49.981Z",
+            "eventName": "PFL MENA 12",
+            "sourceUrl": "https://www.bestfightodds.com/events/pfl-mena-4496",
+            "promotion": "pfl",
+            "eventId": "pflmena-12",
+            "odds": {
+              "hamad marhoon": "-178",
+              "ayoub grimes": "+350"
+            },
+            "names": {
+              "hamad marhoon": "Hamad Marhoon",
+              "ayoub grimes": "Ayoub Grimes"
+            }
+          }
+        ]
       },
       {
         "id": "1688",
@@ -8537,7 +8577,7 @@
           "birthDate": null,
           "record": "3-0-0",
           "style": null,
-          "odds": null
+          "odds": "+335"
         },
         "blue": {
           "name": "Lilia Osmani",
@@ -8546,10 +8586,26 @@
           "birthDate": "2005-04-20",
           "record": "0-1-0",
           "style": null,
-          "odds": null
+          "odds": "-335"
         },
         "details": "Amateur Catchweight",
-        "oddsHistory": []
+        "oddsHistory": [
+          {
+            "checkedAt": "2026-12-11T23:37:49.981Z",
+            "eventName": "PFL MENA 12",
+            "sourceUrl": "https://www.bestfightodds.com/events/pfl-mena-4496",
+            "promotion": "pfl",
+            "eventId": "pflmena-12",
+            "odds": {
+              "zamzam al hammadi": "+335",
+              "lilia osmani": "-335"
+            },
+            "names": {
+              "zamzam al hammadi": "Zamzam Al-Hammadi",
+              "lilia osmani": "Lilia Osmani"
+            }
+          }
+        ]
       }
     ],
     "cancelledBouts": [
@@ -8602,6 +8658,31 @@
         "details": "145lbs/66kg Featherweight · Finals",
         "oddsHistory": [],
         "note": "Removed from the official PFL card"
+      },
+      {
+        "id": "1686",
+        "order": 3,
+        "red": {
+          "name": "Fatima Al Ammari",
+          "profileUrl": "https://pflmma.com/mena-fighter/fatima-alammari",
+          "countryCode": "SA",
+          "birthDate": "2008-09-15",
+          "record": "1-0-0",
+          "style": null,
+          "odds": null
+        },
+        "blue": {
+          "name": "Anna Wakim",
+          "profileUrl": "https://pflmma.com/mena-fighter/anna-wakim",
+          "countryCode": "LB",
+          "birthDate": "2000-07-18",
+          "record": "0-0-0",
+          "style": null,
+          "odds": null
+        },
+        "details": "Amateur Catchweight",
+        "oddsHistory": [],
+        "note": "Removed from the official PFL card"
       }
     ]
   },
@@ -8633,7 +8714,7 @@
         "red": {
           "name": "Shido Boris Esperança",
           "profileUrl": "https://pflmma.com/africa-fighter/shido-boris-esperana",
-          "odds": null,
+          "odds": "+205",
           "countryCode": "AO",
           "birthDate": "1994-12-21",
           "record": "13-2-0",
@@ -8646,10 +8727,26 @@
           "birthDate": null,
           "record": "7-0-0",
           "style": null,
-          "odds": null
+          "odds": "-250"
         },
         "details": "170lbs/77kg Welterweight · Finals",
-        "oddsHistory": []
+        "oddsHistory": [
+          {
+            "checkedAt": "2026-12-11T23:37:49.981Z",
+            "eventName": "PFL Africa Kigali",
+            "sourceUrl": "https://www.bestfightodds.com/events/lfa-africa-4498",
+            "promotion": "pfl",
+            "eventId": "pfl-africa-kigali-2026",
+            "odds": {
+              "shido boris esperanca": "+205",
+              "david samuel": "-250"
+            },
+            "names": {
+              "shido boris esperanca": "Shido Boris Esperança",
+              "david samuel": "David Samuel"
+            }
+          }
+        ]
       },
       {
         "id": "1897",
@@ -8661,7 +8758,7 @@
           "birthDate": "1994-11-26",
           "record": "10-1-0",
           "style": null,
-          "odds": null
+          "odds": "-136"
         },
         "blue": {
           "name": "Hussain Al Kurdi",
@@ -8670,10 +8767,26 @@
           "birthDate": "2001-06-05",
           "record": "3-0-0",
           "style": null,
-          "odds": null
+          "odds": "+116"
         },
         "details": "155lbs/70kg Lightweight · Finals",
-        "oddsHistory": []
+        "oddsHistory": [
+          {
+            "checkedAt": "2026-12-11T23:37:49.981Z",
+            "eventName": "PFL Africa Kigali",
+            "sourceUrl": "https://www.bestfightodds.com/events/lfa-africa-4498",
+            "promotion": "pfl",
+            "eventId": "pfl-africa-kigali-2026",
+            "odds": {
+              "patrick ocheme": "-136",
+              "hussain al kurdi": "+116"
+            },
+            "names": {
+              "patrick ocheme": "Patrick Ocheme",
+              "hussain al kurdi": "Hussain Al Kurdi"
+            }
+          }
+        ]
       },
       {
         "id": "1671",
@@ -8685,7 +8798,7 @@
           "birthDate": "1989-08-14",
           "record": "17-3-0",
           "style": null,
-          "odds": null
+          "odds": "+108"
         },
         "blue": {
           "name": "Raphael Uchegbu",
@@ -8694,10 +8807,26 @@
           "birthDate": null,
           "record": "11-2-0",
           "style": null,
-          "odds": null
+          "odds": "-110"
         },
         "details": "135lbs/61kg Bantamweight · Finals",
-        "oddsHistory": []
+        "oddsHistory": [
+          {
+            "checkedAt": "2026-12-11T23:37:49.981Z",
+            "eventName": "PFL Africa Kigali",
+            "sourceUrl": "https://www.bestfightodds.com/events/lfa-africa-4498",
+            "promotion": "pfl",
+            "eventId": "pfl-africa-kigali-2026",
+            "odds": {
+              "dwight joseph": "+108",
+              "raphael uchegbu": "-110"
+            },
+            "names": {
+              "dwight joseph": "Dwight Joseph",
+              "raphael uchegbu": "Raphael Uchegbu"
+            }
+          }
+        ]
       },
       {
         "id": "1675",
@@ -8709,7 +8838,7 @@
           "birthDate": "1999-05-25",
           "record": "9-1-0",
           "style": null,
-          "odds": null
+          "odds": "-108"
         },
         "blue": {
           "name": "Benita Van Rooij",
@@ -8718,10 +8847,26 @@
           "birthDate": "1998-11-08",
           "record": "7-2-0",
           "style": null,
-          "odds": null
+          "odds": "-108"
         },
         "details": "Women's Strawweight",
-        "oddsHistory": []
+        "oddsHistory": [
+          {
+            "checkedAt": "2026-12-11T23:37:49.981Z",
+            "eventName": "PFL Africa Kigali",
+            "sourceUrl": "https://www.bestfightodds.com/events/lfa-africa-4498",
+            "promotion": "pfl",
+            "eventId": "pfl-africa-kigali-2026",
+            "odds": {
+              "juliet ukah": "-108",
+              "benita van rooij": "-108"
+            },
+            "names": {
+              "juliet ukah": "Juliet Ukah",
+              "benita van rooij": "Benita Van Rooij"
+            }
+          }
+        ]
       },
       {
         "id": "1898",
@@ -8733,7 +8878,7 @@
           "birthDate": null,
           "record": "5-1-0",
           "style": null,
-          "odds": null
+          "odds": "-450"
         },
         "blue": {
           "name": "Kevin Odongo Ochieno",
@@ -8742,10 +8887,26 @@
           "birthDate": null,
           "record": "3-0-0",
           "style": null,
-          "odds": null
+          "odds": "+360"
         },
         "details": "265lbs/120kg Heavyweight",
-        "oddsHistory": []
+        "oddsHistory": [
+          {
+            "checkedAt": "2026-12-11T23:37:49.981Z",
+            "eventName": "PFL Africa Kigali",
+            "sourceUrl": "https://www.bestfightodds.com/events/lfa-africa-4498",
+            "promotion": "pfl",
+            "eventId": "pfl-africa-kigali-2026",
+            "odds": {
+              "justin clarke": "-450",
+              "kevin odongo ochieno": "+360"
+            },
+            "names": {
+              "justin clarke": "Justin Clarke",
+              "kevin odongo ochieno": "Kevin Odongo Ochieno"
+            }
+          }
+        ]
       },
       {
         "id": "1899",
@@ -8757,7 +8918,7 @@
           "birthDate": "2001-06-07",
           "record": "5-1-0",
           "style": null,
-          "odds": null
+          "odds": "-250"
         },
         "blue": {
           "name": "Emmanuel Lamptey",
@@ -8766,10 +8927,26 @@
           "birthDate": null,
           "record": "4-0-0",
           "style": null,
-          "odds": null
+          "odds": "+205"
         },
         "details": "185lbs/84kg Middleweight",
-        "oddsHistory": []
+        "oddsHistory": [
+          {
+            "checkedAt": "2026-12-11T23:37:49.981Z",
+            "eventName": "PFL Africa Kigali",
+            "sourceUrl": "https://www.bestfightodds.com/events/lfa-africa-4498",
+            "promotion": "pfl",
+            "eventId": "pfl-africa-kigali-2026",
+            "odds": {
+              "jordan fongno": "-250",
+              "emmanuel lamptey": "+205"
+            },
+            "names": {
+              "jordan fongno": "Jordan Fongno",
+              "emmanuel lamptey": "Emmanuel Lamptey"
+            }
+          }
+        ]
       },
       {
         "id": "1900",
@@ -8781,7 +8958,7 @@
           "birthDate": "1997-05-17",
           "record": "4-3-0",
           "style": null,
-          "odds": null
+          "odds": "+205"
         },
         "blue": {
           "name": "Mouhamed Tafsir Ba",
@@ -8790,10 +8967,26 @@
           "birthDate": "2002-12-16",
           "record": "4-1-0",
           "style": null,
-          "odds": null
+          "odds": "-250"
         },
         "details": "170lbs/77kg Welterweight",
-        "oddsHistory": []
+        "oddsHistory": [
+          {
+            "checkedAt": "2026-12-11T23:37:49.981Z",
+            "eventName": "PFL Africa Kigali",
+            "sourceUrl": "https://www.bestfightodds.com/events/lfa-africa-4498",
+            "promotion": "pfl",
+            "eventId": "pfl-africa-kigali-2026",
+            "odds": {
+              "rivaldo pereira": "+205",
+              "mouhamed tafsir ba": "-250"
+            },
+            "names": {
+              "rivaldo pereira": "Rivaldo Pereira",
+              "mouhamed tafsir ba": "Mouhamed Tafsir Ba"
+            }
+          }
+        ]
       },
       {
         "id": "1676",
@@ -8805,7 +8998,7 @@
           "birthDate": "2000-02-14",
           "record": "6-2-1",
           "style": null,
-          "odds": null
+          "odds": "-105"
         },
         "blue": {
           "name": "Sephora Kiala",
@@ -8814,10 +9007,26 @@
           "birthDate": null,
           "record": "4-0-1",
           "style": null,
-          "odds": null
+          "odds": "+112"
         },
         "details": "Women's Strawweight",
-        "oddsHistory": []
+        "oddsHistory": [
+          {
+            "checkedAt": "2026-12-11T23:37:49.981Z",
+            "eventName": "PFL Africa Kigali",
+            "sourceUrl": "https://www.bestfightodds.com/events/lfa-africa-4498",
+            "promotion": "pfl",
+            "eventId": "pfl-africa-kigali-2026",
+            "odds": {
+              "felista mugo": "-105",
+              "sephora kiala": "+112"
+            },
+            "names": {
+              "felista mugo": "Felista Mugo",
+              "sephora kiala": "Sephora Kiala"
+            }
+          }
+        ]
       },
       {
         "id": "1901",
@@ -8829,7 +9038,7 @@
           "birthDate": null,
           "record": null,
           "style": null,
-          "odds": null
+          "odds": "-178"
         },
         "blue": {
           "name": "Berci Noel Moufouha",
@@ -8838,10 +9047,26 @@
           "birthDate": null,
           "record": null,
           "style": null,
-          "odds": null
+          "odds": "+150"
         },
         "details": "Catchweight",
-        "oddsHistory": []
+        "oddsHistory": [
+          {
+            "checkedAt": "2026-12-11T23:37:49.981Z",
+            "eventName": "PFL Africa Kigali",
+            "sourceUrl": "https://www.bestfightodds.com/events/lfa-africa-4498",
+            "promotion": "pfl",
+            "eventId": "pfl-africa-kigali-2026",
+            "odds": {
+              "dona salim zigui": "-178",
+              "berci noel moufouha": "+150"
+            },
+            "names": {
+              "dona salim zigui": "Dona Salim Zigui",
+              "berci noel moufouha": "Berci Noel Moufouha"
+            }
+          }
+        ]
       },
       {
         "id": "1677",
@@ -8853,7 +9078,7 @@
           "birthDate": null,
           "record": "5-3-0",
           "style": null,
-          "odds": null
+          "odds": "-138"
         },
         "blue": {
           "name": "Ridouan Errami",
@@ -8862,10 +9087,26 @@
           "birthDate": null,
           "record": "5-0-0",
           "style": null,
-          "odds": null
+          "odds": "+118"
         },
         "details": "135lbs/61kg Bantamweight",
-        "oddsHistory": []
+        "oddsHistory": [
+          {
+            "checkedAt": "2026-12-11T23:37:49.981Z",
+            "eventName": "PFL Africa Kigali",
+            "sourceUrl": "https://www.bestfightodds.com/events/lfa-africa-4498",
+            "promotion": "pfl",
+            "eventId": "pfl-africa-kigali-2026",
+            "odds": {
+              "boule godogo": "-138",
+              "ridouan errami": "+118"
+            },
+            "names": {
+              "boule godogo": "Boule Godogo",
+              "ridouan errami": "Ridouan Errami"
+            }
+          }
+        ]
       },
       {
         "id": "1902",
@@ -8901,7 +9142,7 @@
           "birthDate": "1995-02-25",
           "record": "12-4-0",
           "style": null,
-          "odds": null
+          "odds": "+150"
         },
         "blue": {
           "name": "Dieye Mor",
@@ -8910,10 +9151,26 @@
           "birthDate": null,
           "record": "6-0-0",
           "style": null,
-          "odds": null
+          "odds": "-175"
         },
         "details": "155lbs/70kg Lightweight",
-        "oddsHistory": []
+        "oddsHistory": [
+          {
+            "checkedAt": "2026-12-11T23:37:49.981Z",
+            "eventName": "PFL Africa Kigali",
+            "sourceUrl": "https://www.bestfightodds.com/events/lfa-africa-4498",
+            "promotion": "pfl",
+            "eventId": "pfl-africa-kigali-2026",
+            "odds": {
+              "cornel thompson": "+150",
+              "dieye mor": "-175"
+            },
+            "names": {
+              "cornel thompson": "Cornel Thompson",
+              "dieye mor": "Dieye Mor"
+            }
+          }
+        ]
       },
       {
         "id": "1904",
@@ -8925,7 +9182,7 @@
           "birthDate": null,
           "record": "2-0-0",
           "style": null,
-          "odds": null
+          "odds": "-310"
         },
         "blue": {
           "name": "Isaac Omeda",
@@ -8934,10 +9191,26 @@
           "birthDate": "1997-07-14",
           "record": "2-0-1",
           "style": null,
-          "odds": null
+          "odds": "+250"
         },
         "details": "135lbs/61kg Bantamweight",
-        "oddsHistory": []
+        "oddsHistory": [
+          {
+            "checkedAt": "2026-12-11T23:37:49.981Z",
+            "eventName": "PFL Africa Kigali",
+            "sourceUrl": "https://www.bestfightodds.com/events/lfa-africa-4498",
+            "promotion": "pfl",
+            "eventId": "pfl-africa-kigali-2026",
+            "odds": {
+              "bilal lamkhanat": "-310",
+              "isaac omeda": "+250"
+            },
+            "names": {
+              "bilal lamkhanat": "Bilal Lamkhanat",
+              "isaac omeda": "Isaac Omeda"
+            }
+          }
+        ]
       }
     ],
     "cancelledBouts": [

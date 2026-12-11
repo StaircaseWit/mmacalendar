@@ -12512,10 +12512,10 @@
   {
     "uid": "6a968d30d3539b67790ecd59",
     "start": "20261211T113007Z",
-    "end": "20261211T163007Z",
+    "end": "20261211T163520Z",
     "summary": "ONE Friday Fights 182 & The Inner Circle 42",
     "location": "Lumpinee Stadium, Bangkok",
-    "description": "Join us for an electrifying night of action at https://watch.onefc.com/events/one-friday-fights-182\n\nDedduanglek Torfunfarm vs. Denis Dotsenko | Muay Thai | Bantamweight\n\nTang Kai vs. Enkh-Orgil Baatarkhuu | Featherweight World Championship\n\nJonathan  Di Bella vs. Wang Junguang | Strawweight World Championship\n\nAziz Calim vs. Iszham Ramlan | Kickboxing | Strawweight\n\nSongchainoi Kiatsongrit vs. Rifdean Masdor | Muay Thai | Atomweight\n\nJohan Ghazali vs. Johan Estupinan | Muay Thai | Flyweight\n\nDownload the ONE Super App Now!",
+    "description": "Join us for an electrifying night of action at https://watch.onefc.com/events/one-friday-fights-182\n\nDedduanglek Torfunfarm vs. Denis Dotsenko | Muay Thai | Bantamweight\n\nSonrak Fairtex vs. Korpai Sor Yingcharoenkarnchang | Muay Thai | Bantamweight\n\nKhunponnoi Sor Sommai vs. Saw Min Min  | Muay Thai | Flyweight\n\nPetsiam  T2A Waterubon vs. Jung Hyun Woo | Kickboxing | Strawweight\n\nRasul Rahimov vs. Moses Mokhari | Mixed Martial Arts | Bantamweight\n\nChalamkhao Sitkhunma vs. Slatan Jitmuangnon | Muay Thai | Bantamweight\n\nBakjo Sitkhunma vs. Fergus Smith | Muay Thai | Strawweight\n\nA’Keitheon Whitner vs. Go Todoroki | Mixed Martial Arts | Featherweight\n\nDoniyor Akhmatov vs. Tomoki Sato | Muay Thai | Flyweight\n\nTang Kai vs. Enkh-Orgil Baatarkhuu | Featherweight World Championship\n\nJonathan  Di Bella vs. Wang Junguang | Strawweight World Championship\n\nAziz Calim vs. Iszham Ramlan | Kickboxing | Strawweight\n\nSongchainoi Kiatsongrit vs. Rifdean Masdor | Muay Thai | Atomweight\n\nJohan Ghazali vs. Johan Estupinan | Muay Thai | Flyweight\n\nDownload the ONE Super App Now!",
     "url": "https://watch.onefc.com/events/one-friday-fights-182",
     "status": "CONFIRMED",
     "bouts": [
@@ -12533,9 +12533,213 @@
         "blueAge": 25,
         "blueRecord": "3-1-0",
         "blueStyle": "Striker",
+        "redOdds": "-150",
+        "blueOdds": "+110",
+        "oddsHistory": [
+          {
+            "checkedAt": "2026-12-11T23:37:49.981Z",
+            "eventName": "ONE Friday Fights 182 & The Inner Circle 42",
+            "sourceUrl": "https://www.bestfightodds.com/events/one-friday-fights-182-4497",
+            "promotion": "one",
+            "eventId": "6a968d30d3539b67790ecd59",
+            "odds": {
+              "dedduanglek torfunfarm": "-150",
+              "denis dotsenko": "+110"
+            },
+            "names": {
+              "dedduanglek torfunfarm": "Dedduanglek Torfunfarm",
+              "denis dotsenko": "Denis Dotsenko"
+            }
+          }
+        ]
+      },
+      {
+        "redName": "Sonrak Fairtex",
+        "blueName": "Korpai Sor Yingcharoenkarnchang",
+        "details": "Bantamweight Muay Thai",
+        "redStyle": "Striker",
+        "blueStyle": "Striker",
+        "redOdds": "-110",
+        "blueOdds": "-120",
+        "oddsHistory": [
+          {
+            "checkedAt": "2026-12-11T23:37:49.981Z",
+            "eventName": "ONE Friday Fights 182 & The Inner Circle 42",
+            "sourceUrl": "https://www.bestfightodds.com/events/one-friday-fights-182-4497",
+            "promotion": "one",
+            "eventId": "6a968d30d3539b67790ecd59",
+            "odds": {
+              "sonrak fairtex": "-110",
+              "korpai sor yingcharoenkarnchang": "-120"
+            },
+            "names": {
+              "sonrak fairtex": "Sonrak Fairtex",
+              "korpai sor yingcharoenkarnchang": "Korpai Sor Yingcharoenkarnchang"
+            }
+          }
+        ]
+      },
+      {
+        "redName": "Khunponnoi Sor Sommai",
+        "blueName": "Saw Min Min",
+        "details": "Flyweight Muay Thai",
+        "redStyle": "Striker",
+        "blueStyle": "Striker",
+        "redOdds": "-400",
+        "blueOdds": "+275",
+        "oddsHistory": [
+          {
+            "checkedAt": "2026-12-11T23:37:49.981Z",
+            "eventName": "ONE Friday Fights 182 & The Inner Circle 42",
+            "sourceUrl": "https://www.bestfightodds.com/events/one-friday-fights-182-4497",
+            "promotion": "one",
+            "eventId": "6a968d30d3539b67790ecd59",
+            "odds": {
+              "khunponnoi sor sommai": "-400",
+              "saw min min": "+275"
+            },
+            "names": {
+              "khunponnoi sor sommai": "Khunponnoi Sor Sommai",
+              "saw min min": "Saw Min Min"
+            }
+          }
+        ]
+      },
+      {
+        "redName": "Petsiam T2A Waterubon",
+        "blueName": "Jung Hyun Woo",
+        "details": "Strawweight Kickboxing",
+        "redStyle": "Striker",
+        "blueStyle": "Striker",
         "redOdds": null,
         "blueOdds": null,
         "oddsHistory": []
+      },
+      {
+        "redName": "Rasul Rahimov",
+        "blueName": "Moses Mokhari",
+        "details": "Bantamweight Mixed Martial Arts",
+        "redOdds": "-163",
+        "blueOdds": "+120",
+        "oddsHistory": [
+          {
+            "checkedAt": "2026-12-11T23:37:49.981Z",
+            "eventName": "ONE Friday Fights 182 & The Inner Circle 42",
+            "sourceUrl": "https://www.bestfightodds.com/events/one-friday-fights-182-4497",
+            "promotion": "one",
+            "eventId": "6a968d30d3539b67790ecd59",
+            "odds": {
+              "rasul rahimov": "-163",
+              "moses mokhari": "+120"
+            },
+            "names": {
+              "rasul rahimov": "Rasul Rahimov",
+              "moses mokhari": "Moses Mokhari"
+            }
+          }
+        ]
+      },
+      {
+        "redName": "Chalamkhao Sitkhunma",
+        "blueName": "Slatan Jitmuangnon",
+        "details": "Bantamweight Muay Thai",
+        "redStyle": "Striker",
+        "blueStyle": "Striker",
+        "redOdds": "-110",
+        "blueOdds": "-120",
+        "oddsHistory": [
+          {
+            "checkedAt": "2026-12-11T23:37:49.981Z",
+            "eventName": "ONE Friday Fights 182 & The Inner Circle 42",
+            "sourceUrl": "https://www.bestfightodds.com/events/one-friday-fights-182-4497",
+            "promotion": "one",
+            "eventId": "6a968d30d3539b67790ecd59",
+            "odds": {
+              "chalamkhao sitkhunma": "-110",
+              "slatan jitmuangnon": "-120"
+            },
+            "names": {
+              "chalamkhao sitkhunma": "Chalamkhao Sitkhunma",
+              "slatan jitmuangnon": "Slatan Jitmuangnon"
+            }
+          }
+        ]
+      },
+      {
+        "redName": "Bakjo Sitkhunma",
+        "blueName": "Fergus Smith",
+        "details": "Strawweight Muay Thai",
+        "redStyle": "Striker",
+        "blueStyle": "Striker",
+        "redOdds": "+130",
+        "blueOdds": "-175",
+        "oddsHistory": [
+          {
+            "checkedAt": "2026-12-11T23:37:49.981Z",
+            "eventName": "ONE Friday Fights 182 & The Inner Circle 42",
+            "sourceUrl": "https://www.bestfightodds.com/events/one-friday-fights-182-4497",
+            "promotion": "one",
+            "eventId": "6a968d30d3539b67790ecd59",
+            "odds": {
+              "bakjo sitkhunma": "+130",
+              "fergus smith": "-175"
+            },
+            "names": {
+              "bakjo sitkhunma": "Bakjo Sitkhunma",
+              "fergus smith": "Fergus Smith"
+            }
+          }
+        ]
+      },
+      {
+        "redName": "A’Keitheon Whitner",
+        "blueName": "Go Todoroki",
+        "details": "Featherweight Mixed Martial Arts",
+        "redOdds": "+110",
+        "blueOdds": "-150",
+        "oddsHistory": [
+          {
+            "checkedAt": "2026-12-11T23:37:49.981Z",
+            "eventName": "ONE Friday Fights 182 & The Inner Circle 42",
+            "sourceUrl": "https://www.bestfightodds.com/events/one-friday-fights-182-4497",
+            "promotion": "one",
+            "eventId": "6a968d30d3539b67790ecd59",
+            "odds": {
+              "a keitheon whitner": "+110",
+              "go todoroki": "-150"
+            },
+            "names": {
+              "a keitheon whitner": "A’Keitheon Whitner",
+              "go todoroki": "Go Todoroki"
+            }
+          }
+        ]
+      },
+      {
+        "redName": "Doniyor Akhmatov",
+        "blueName": "Tomoki Sato",
+        "details": "Flyweight Muay Thai",
+        "redStyle": "Striker",
+        "blueStyle": "Striker",
+        "redOdds": "-163",
+        "blueOdds": "+120",
+        "oddsHistory": [
+          {
+            "checkedAt": "2026-12-11T23:37:49.981Z",
+            "eventName": "ONE Friday Fights 182 & The Inner Circle 42",
+            "sourceUrl": "https://www.bestfightodds.com/events/one-friday-fights-182-4497",
+            "promotion": "one",
+            "eventId": "6a968d30d3539b67790ecd59",
+            "odds": {
+              "doniyor akhmatov": "-163",
+              "tomoki sato": "+120"
+            },
+            "names": {
+              "doniyor akhmatov": "Doniyor Akhmatov",
+              "tomoki sato": "Tomoki Sato"
+            }
+          }
+        ]
       },
       {
         "redName": "Tang Kai",
@@ -12551,9 +12755,25 @@
         "blueAge": 37,
         "blueRecord": "7-2-0",
         "blueStyle": "Grappler",
-        "redOdds": null,
-        "blueOdds": null,
-        "oddsHistory": []
+        "redOdds": "-400",
+        "blueOdds": "+275",
+        "oddsHistory": [
+          {
+            "checkedAt": "2026-12-11T23:37:49.981Z",
+            "eventName": "ONE Friday Fights 182 & The Inner Circle 42",
+            "sourceUrl": "https://www.bestfightodds.com/events/one-friday-fights-182-4497",
+            "promotion": "one",
+            "eventId": "6a968d30d3539b67790ecd59",
+            "odds": {
+              "tang kai": "-400",
+              "enkh orgil baatarkhuu": "+275"
+            },
+            "names": {
+              "tang kai": "Tang Kai",
+              "enkh orgil baatarkhuu": "Enkh-Orgil Baatarkhuu"
+            }
+          }
+        ]
       },
       {
         "redName": "Jonathan Di Bella",
@@ -12569,9 +12789,25 @@
         "blueAge": 31,
         "blueRecord": "2-2-0",
         "blueStyle": "Striker",
-        "redOdds": null,
-        "blueOdds": null,
-        "oddsHistory": []
+        "redOdds": "-549",
+        "blueOdds": "+350",
+        "oddsHistory": [
+          {
+            "checkedAt": "2026-12-11T23:37:49.981Z",
+            "eventName": "ONE Friday Fights 182 & The Inner Circle 42",
+            "sourceUrl": "https://www.bestfightodds.com/events/one-friday-fights-182-4497",
+            "promotion": "one",
+            "eventId": "6a968d30d3539b67790ecd59",
+            "odds": {
+              "jonathan di bella": "-549",
+              "wang junguang": "+350"
+            },
+            "names": {
+              "jonathan di bella": "Jonathan Di Bella",
+              "wang junguang": "Wang Junguang"
+            }
+          }
+        ]
       },
       {
         "redName": "Aziz Calim",
@@ -12586,9 +12822,25 @@
         "redStyle": "Striker",
         "blueAge": 22,
         "blueStyle": "Striker",
-        "redOdds": null,
-        "blueOdds": null,
-        "oddsHistory": []
+        "redOdds": "-150",
+        "blueOdds": "+110",
+        "oddsHistory": [
+          {
+            "checkedAt": "2026-12-11T23:37:49.981Z",
+            "eventName": "ONE Friday Fights 182 & The Inner Circle 42",
+            "sourceUrl": "https://www.bestfightodds.com/events/one-friday-fights-182-4497",
+            "promotion": "one",
+            "eventId": "6a968d30d3539b67790ecd59",
+            "odds": {
+              "aziz calim": "-150",
+              "iszham ramlan": "+110"
+            },
+            "names": {
+              "aziz calim": "Aziz Calim",
+              "iszham ramlan": "Iszham Ramlan"
+            }
+          }
+        ]
       },
       {
         "redName": "Songchainoi Kiatsongrit",
@@ -12604,9 +12856,25 @@
         "blueAge": 24,
         "blueRecord": "7-2-0",
         "blueStyle": "Striker",
-        "redOdds": null,
-        "blueOdds": null,
-        "oddsHistory": []
+        "redOdds": "-163",
+        "blueOdds": "+120",
+        "oddsHistory": [
+          {
+            "checkedAt": "2026-12-11T23:37:49.981Z",
+            "eventName": "ONE Friday Fights 182 & The Inner Circle 42",
+            "sourceUrl": "https://www.bestfightodds.com/events/one-friday-fights-182-4497",
+            "promotion": "one",
+            "eventId": "6a968d30d3539b67790ecd59",
+            "odds": {
+              "songchainoi kiatsongrit": "-163",
+              "rifdean masdor": "+120"
+            },
+            "names": {
+              "songchainoi kiatsongrit": "Songchainoi Kiatsongrit",
+              "rifdean masdor": "Rifdean Masdor"
+            }
+          }
+        ]
       },
       {
         "redName": "Johan Ghazali",
@@ -12622,9 +12890,25 @@
         "blueAge": 24,
         "blueRecord": "6-2-0",
         "blueStyle": "Striker",
-        "redOdds": null,
-        "blueOdds": null,
-        "oddsHistory": []
+        "redOdds": "-105",
+        "blueOdds": "-125",
+        "oddsHistory": [
+          {
+            "checkedAt": "2026-12-11T23:37:49.981Z",
+            "eventName": "ONE Friday Fights 182 & The Inner Circle 42",
+            "sourceUrl": "https://www.bestfightodds.com/events/one-friday-fights-182-4497",
+            "promotion": "one",
+            "eventId": "6a968d30d3539b67790ecd59",
+            "odds": {
+              "johan ghazali": "-105",
+              "johan estupinan": "-125"
+            },
+            "names": {
+              "johan ghazali": "Johan Ghazali",
+              "johan estupinan": "Johan Estupinan"
+            }
+          }
+        ]
       }
     ],
     "detailsUrl": "https://www.onefc.com/events/one-friday-fights-182/"
