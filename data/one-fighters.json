@@ -271,7 +271,7 @@
       "age": 22,
       "record": "3-2-0",
       "style": "Striker",
-      "checkedAt": "2026-09-13T13:20:20.773Z"
+      "checkedAt": "2026-12-15T01:55:52.952Z"
     },
     "https://www.onefc.com/athletes/logan-chan/": {
       "country": "Hong Kong SAR China / Scotland",
@@ -327,7 +327,7 @@
       "age": 33,
       "record": "1-3-0",
       "style": null,
-      "checkedAt": "2026-09-13T13:20:20.773Z"
+      "checkedAt": "2026-12-15T01:55:52.952Z"
     },
     "https://www.onefc.com/athletes/fabio-henrique/": {
       "country": "Brazil",
@@ -541,10 +541,10 @@
     },
     "https://www.onefc.com/athletes/kyo-kawakami/": {
       "country": "Japan",
-      "age": 26,
+      "age": 27,
       "record": "1-0-0",
       "style": null,
-      "checkedAt": "2026-09-13T13:26:38.921Z"
+      "checkedAt": "2026-12-15T01:55:52.952Z"
     },
     "https://www.onefc.com/athletes/panpayak/": {
       "country": "Thailand",
@@ -648,8 +648,8 @@
       "country": "China",
       "age": 29,
       "record": "1-1-0",
-      "style": null,
-      "checkedAt": "2026-09-13T13:26:38.921Z"
+      "style": "Striker",
+      "checkedAt": "2026-12-15T01:55:52.952Z"
     },
     "https://www.onefc.com/athletes/yuri-tanaka/": {
       "country": "Japan",
@@ -915,7 +915,7 @@
       "age": 22,
       "record": "9-3-0",
       "style": "Striker",
-      "checkedAt": "2026-11-13T14:39:03.976Z"
+      "checkedAt": "2026-12-15T01:55:52.952Z"
     },
     "https://www.onefc.com/athletes/shintaro-matsukura/": {
       "country": "Japan",
@@ -1172,9 +1172,9 @@
     "https://www.onefc.com/athletes/yodkatanyu-jitmuangnon/": {
       "country": "Thailand",
       "age": null,
-      "record": null,
+      "record": "1-0-0",
       "style": null,
-      "checkedAt": "2026-09-21T12:54:10.490Z"
+      "checkedAt": "2026-12-15T01:55:52.952Z"
     },
     "https://www.onefc.com/athletes/liu-junchao/": {
       "country": "China",
@@ -1333,9 +1333,9 @@
     "https://www.onefc.com/athletes/konstantin-shakhtarin/": {
       "country": "Russia",
       "age": null,
-      "record": null,
+      "record": "1-0-0",
       "style": null,
-      "checkedAt": "2026-09-23T11:42:56.935Z"
+      "checkedAt": "2026-12-15T01:55:52.952Z"
     },
     "https://www.onefc.com/athletes/arsen-soiyrkas/": {
       "country": "Kazakhstan",
@@ -1570,10 +1570,10 @@
     },
     "https://www.onefc.com/athletes/hiroyuki/": {
       "country": "Japan",
-      "age": 30,
-      "record": "2-2-0",
+      "age": 31,
+      "record": "3-2-0",
       "style": null,
-      "checkedAt": "2026-09-28T14:01:47.609Z"
+      "checkedAt": "2026-12-15T01:55:52.952Z"
     },
     "https://www.onefc.com/athletes/duangdawnoi/": {
       "country": "Thailand",
@@ -1935,9 +1935,9 @@
     "https://www.onefc.com/athletes/jaradchai-maxjandee/": {
       "country": "Thailand",
       "age": 19,
-      "record": "4-0-0",
+      "record": "5-0-0",
       "style": null,
-      "checkedAt": "2026-10-12T15:33:38.535Z"
+      "checkedAt": "2026-12-15T01:55:52.952Z"
     },
     "https://www.onefc.com/athletes/ayoub-yassine/": {
       "country": "Morocco",
@@ -1948,10 +1948,10 @@
     },
     "https://www.onefc.com/athletes/olivia-bahsous/": {
       "country": "Canada",
-      "age": 16,
-      "record": "2-0-0",
+      "age": 17,
+      "record": "3-0-0",
       "style": null,
-      "checkedAt": "2026-10-12T15:33:38.535Z"
+      "checkedAt": "2026-12-15T01:55:52.952Z"
     },
     "https://www.onefc.com/athletes/malia-weaver/": {
       "country": "United States",
@@ -2179,10 +2179,10 @@
     },
     "https://www.onefc.com/athletes/superbest-winnermuaythai/": {
       "country": "Thailand",
-      "age": 28,
-      "record": null,
+      "age": 29,
+      "record": "1-0-0",
       "style": null,
-      "checkedAt": "2026-10-26T13:10:05.194Z"
+      "checkedAt": "2026-12-15T01:55:52.952Z"
     },
     "https://www.onefc.com/athletes/raize/": {
       "country": "Japan",
@@ -3121,6 +3121,97 @@
       "record": null,
       "style": null,
       "checkedAt": "2026-12-09T21:09:48.773Z"
+    },
+    "https://www.onefc.com/athletes/sandro-bosi/": {
+      "country": "France",
+      "age": 17,
+      "record": "2-0-0",
+      "style": null,
+      "checkedAt": "2026-12-15T01:55:52.952Z"
+    },
+    "https://www.onefc.com/athletes/petninmungkorn-namkangiceland/": {
+      "country": "Thailand",
+      "age": 28,
+      "record": "7-0-0",
+      "style": null,
+      "checkedAt": "2026-12-15T01:55:52.952Z"
+    },
+    "https://www.onefc.com/athletes/saw-kyaw-phawt/": {
+      "country": "Myanmar [Burma]",
+      "age": 20,
+      "record": null,
+      "style": null,
+      "checkedAt": "2026-12-15T01:55:52.952Z"
+    },
+    "https://www.onefc.com/athletes/amir-vahabnia/": {
+      "country": "Iran",
+      "age": 22,
+      "record": null,
+      "style": null,
+      "checkedAt": "2026-12-15T01:55:52.952Z"
+    },
+    "https://www.onefc.com/athletes/michel-dirlenbach/": {
+      "country": "Germany",
+      "age": 20,
+      "record": "1-0-0",
+      "style": null,
+      "checkedAt": "2026-12-15T01:55:52.952Z"
+    },
+    "https://www.onefc.com/athletes/michael-baranov/": {
+      "country": "Russia",
+      "age": 23,
+      "record": "2-2-0",
+      "style": null,
+      "checkedAt": "2026-12-15T01:55:52.952Z"
+    },
+    "https://www.onefc.com/athletes/nongfahsai-pooksuphan-pk/": {
+      "country": "Thailand",
+      "age": 30,
+      "record": "4-3-0",
+      "style": null,
+      "checkedAt": "2026-12-15T01:55:52.952Z"
+    },
+    "https://www.onefc.com/athletes/looknam-kor-khomkleaw/": {
+      "country": "Thailand",
+      "age": 30,
+      "record": "1-0-0",
+      "style": null,
+      "checkedAt": "2026-12-15T01:55:52.952Z"
+    },
+    "https://www.onefc.com/athletes/abdallah-ondash/": {
+      "country": "Lebanon",
+      "age": 25,
+      "record": "9-1-0",
+      "style": "Striker",
+      "checkedAt": "2026-12-15T01:55:52.952Z"
+    },
+    "https://www.onefc.com/athletes/jeremy-mercera/": {
+      "country": "Curaçao",
+      "age": 21,
+      "record": null,
+      "style": null,
+      "checkedAt": "2026-12-15T01:55:52.952Z"
+    },
+    "https://www.onefc.com/athletes/karim-el-omrani/": {
+      "country": "Morocco",
+      "age": null,
+      "record": null,
+      "style": null,
+      "checkedAt": "2026-12-15T01:55:52.952Z"
+    },
+    "https://www.onefc.com/athletes/rabiatul-yunus/": {
+      "country": "Malaysia",
+      "age": 20,
+      "record": null,
+      "style": null,
+      "checkedAt": "2026-12-15T01:55:52.952Z"
+    },
+    "https://www.onefc.com/athletes/koyuru-tanoue/": {
+      "country": "Japan",
+      "age": null,
+      "record": "0-1-0",
+      "style": null,
+      "checkedAt": "2026-12-15T01:55:52.952Z"
     }
   }
 }

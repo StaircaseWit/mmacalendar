@@ -11,312 +11,144 @@ X-APPLE-CALENDAR-COLOR:#D8070C
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:ufc-335-fight-13288@ufc-detailed-calendar
-DTSTAMP:20261130T192112Z
-LAST-MODIFIED:20261211T233749Z
-SEQUENCE:4
-DTSTART:20261212T233000Z
-DTEND:20261213T000000Z
-SUMMARY:🥊 4. Jacqueline Cavalcanti vs. Michelle Montague (estimated)
-DESCRIPTION:Estimated bout time · UFC · Early Prelims\nThe scheduled time
-  may move as earlier fights finish.\n• 135lbs/61kg Women's Bantamweight\
- n• Cavalcanti: 10-2-0 | 29yo | Striker | +144 (2.44)\n• Montague: 8-0-
- 0 | 33yo | Wrestling | -150 (1.67)\n• Odds history:\n  ◦ 4 Dec: Cavalc
- anti 🔴 +122 (2.22) | Montague 🟢 -127 (1.79)\n  ◦ 7 Dec: Cavalcanti
-  🔴 +156 (2.56) | Montague 🟢 -155 (1.65)\n  ◦ 11 Dec: Cavalcanti 
- 🔴 +144 (2.44) | Montague 🟢 -150 (1.67)\nEvent: UFC 335: Oliveira vs 
- Lopes\nSource: https://www.ufc.com/event/ufc-335\nMain calendar: https://s
- taircasewit.github.io/mmacalendar/ufc.ics\nEvent status: Scheduled
-LOCATION:T-Mobile Arena\, Las Vegas\, United States
-URL:https://www.ufc.com/event/ufc-335
-CATEGORIES:UFC,Estimated Fight,Early Prelims
-RELATED-TO:ufc-335-early-prelims@ufc-detailed-calendar
-STATUS:TENTATIVE
-END:VEVENT
-BEGIN:VEVENT
-UID:ufc-335-fight-13309@ufc-detailed-calendar
+UID:ufc-fight-night-january-16-2027-fight-13277@ufc-detailed-calendar
 DTSTAMP:20261207T194431Z
-LAST-MODIFIED:20261211T233749Z
-SEQUENCE:2
-DTSTART:20261212T230000Z
-DTEND:20261212T233000Z
-SUMMARY:🥊 3. Malcolm Wellmaker vs. John Yannis (estimated)
-DESCRIPTION:Estimated bout time · UFC · Early Prelims\nThe scheduled time
-  may move as earlier fights finish.\n• 145lbs/66kg Featherweight\n• We
- llmaker: 10-3-0 | 32yo | Striker | -150 (1.67)\n• Yannis: 10-5-0 | 32yo 
- | Freestyle | +144 (2.44)\n• Odds history:\n  ◦ 7 Dec: Wellmaker 🟢 
- -163 (1.61) | Yannis 🔴 +156 (2.56)\n  ◦ 11 Dec: Wellmaker 🟢 -150 (
- 1.67) | Yannis 🔴 +144 (2.44)\nEvent: UFC 335: Oliveira vs Lopes\nSource
- : https://www.ufc.com/event/ufc-335\nMain calendar: https://staircasewit.g
- ithub.io/mmacalendar/ufc.ics\nEvent status: Scheduled
-LOCATION:T-Mobile Arena\, Las Vegas\, United States
-URL:https://www.ufc.com/event/ufc-335
-CATEGORIES:UFC,Estimated Fight,Early Prelims
-RELATED-TO:ufc-335-early-prelims@ufc-detailed-calendar
-STATUS:TENTATIVE
-END:VEVENT
-BEGIN:VEVENT
-UID:ufc-335-fight-13310@ufc-detailed-calendar
-DTSTAMP:20261209T210948Z
-LAST-MODIFIED:20261211T233749Z
+LAST-MODIFIED:20261215T015552Z
 SEQUENCE:1
-DTSTART:20261212T223000Z
-DTEND:20261212T230000Z
-SUMMARY:🥊 2. Angela Hill vs. Shanelle Dyer (estimated)
-DESCRIPTION:Estimated bout time · UFC · Early Prelims\nThe scheduled time
-  may move as earlier fights finish.\n• 115lbs/52kg Women's Strawweight\n
- • Hill: 19-16-0 | 41yo | Muay Thai | +270 (3.70)\n• Dyer: 8-1-0 | 25yo
-  | Muay Thai | -265 (1.38)\n• Odds history:\n  ◦ 11 Dec: Hill 🔴 +27
- 0 (3.70) | Dyer 🟢 -265 (1.38)\nEvent: UFC 335: Oliveira vs Lopes\nSourc
- e: https://www.ufc.com/event/ufc-335\nMain calendar: https://staircasewit.
- github.io/mmacalendar/ufc.ics\nEvent status: Scheduled
-LOCATION:T-Mobile Arena\, Las Vegas\, United States
-URL:https://www.ufc.com/event/ufc-335
-CATEGORIES:UFC,Estimated Fight,Early Prelims
-RELATED-TO:ufc-335-early-prelims@ufc-detailed-calendar
-STATUS:TENTATIVE
-END:VEVENT
-BEGIN:VEVENT
-UID:ufc-335-fight-13289@ufc-detailed-calendar
-DTSTAMP:20261130T192112Z
-LAST-MODIFIED:20261211T233749Z
-SEQUENCE:4
-DTSTART:20261212T220000Z
-DTEND:20261212T223000Z
-SUMMARY:🥊 1. Roque Conceição vs. Nilson Rojas (estimated)
-DESCRIPTION:Estimated bout time · UFC · Early Prelims\nThe scheduled time
-  may move as earlier fights finish.\n• 125lbs/57kg Flyweight\n• Concei
- cao: 12-3-0 | 27yo | Striker | -203 (1.49)\n• Rojas: 9-1-0 | 27yo | Free
- style | +194 (2.94)\n• Odds history:\n  ◦ 4 Dec: Conceicao 🟢 -213 (
- 1.47) | Rojas 🔴 +203 (3.03)\n  ◦ 7 Dec: Conceicao 🟢 -203 (1.49) | 
- Rojas 🔴 +194 (2.94)\nEvent: UFC 335: Oliveira vs Lopes\nSource: https:/
- /www.ufc.com/event/ufc-335\nMain calendar: https://staircasewit.github.io/
- mmacalendar/ufc.ics\nEvent status: Scheduled
-LOCATION:T-Mobile Arena\, Las Vegas\, United States
-URL:https://www.ufc.com/event/ufc-335
-CATEGORIES:UFC,Estimated Fight,Early Prelims
-RELATED-TO:ufc-335-early-prelims@ufc-detailed-calendar
-STATUS:TENTATIVE
-END:VEVENT
-BEGIN:VEVENT
-UID:ufc-335-fight-13269@ufc-detailed-calendar
-DTSTAMP:20261118T154408Z
-LAST-MODIFIED:20261209T210948Z
-SEQUENCE:5
-DTSTART:20261213T013000Z
-DTEND:20261213T020000Z
-SUMMARY:🥊 4. Kyler Phillips vs. Ethyn Ewing (estimated)
+DTSTART:20270117T003000Z
+DTEND:20270117T010000Z
+SUMMARY:🥊 6. Ryan Spann vs. Louie Sutherland (estimated)
 DESCRIPTION:Estimated bout time · UFC · Prelims\nThe scheduled time may m
- ove as earlier fights finish.\n• 135lbs/61kg Bantamweight\n• Phillips:
-  12-5-0 | 31yo | +245 (3.45)\n• Ewing: 10-2-0 | 28yo | MMA | -257 (1.39)
- \n• Odds history:\n  ◦ 4 Dec: Phillips 🔴 +230 (3.30) | Ewing 🟢 -
- 233 (1.43)\n  ◦ 7 Dec: Phillips 🔴 +245 (3.45) | Ewing 🟢 -257 (1.39
- )\nEvent: UFC 335: Oliveira vs Lopes\nSource: https://www.ufc.com/event/uf
- c-335\nMain calendar: https://staircasewit.github.io/mmacalendar/ufc.ics\n
- Event status: Scheduled
-LOCATION:T-Mobile Arena\, Las Vegas\, United States
-URL:https://www.ufc.com/event/ufc-335
+ ove as earlier fights finish.\n• 265lbs/120kg Heavyweight\n• Spann: 24
+ -12-0 | 35yo | MMA\n• Sutherland: 11-6-0 | 32yo | Brawler\n• Odds hist
+ ory: not checked yet\nEvent: UFC Fight Night: Rodriguez vs Garcia\nSource:
+  https://www.ufc.com/event/ufc-fight-night-january-16-2027\nMain calendar:
+  https://staircasewit.github.io/mmacalendar/ufc.ics\nEvent status: Schedul
+ ed
+LOCATION:American Airlines Center\, Dallas\, United States
+URL:https://www.ufc.com/event/ufc-fight-night-january-16-2027
 CATEGORIES:UFC,Estimated Fight,Prelims
-RELATED-TO:ufc-335-prelims@ufc-detailed-calendar
+RELATED-TO:ufc-fight-night-january-16-2027-prelims@ufc-detailed-calendar
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
-UID:ufc-335-fight-13305@ufc-detailed-calendar
-DTSTAMP:20261203T073227Z
-LAST-MODIFIED:20261211T233749Z
-SEQUENCE:4
-DTSTART:20261213T010000Z
-DTEND:20261213T013000Z
-SUMMARY:🥊 3. Chase Hooper vs. Chris Padilla (estimated)
+UID:ufc-fight-night-january-16-2027-fight-13278@ufc-detailed-calendar
+DTSTAMP:20261207T194431Z
+LAST-MODIFIED:20261215T015552Z
+SEQUENCE:1
+DTSTART:20270117T000000Z
+DTEND:20270117T003000Z
+SUMMARY:🥊 5. Kennedy Nzechukwu vs. Elisha Ellison (estimated)
 DESCRIPTION:Estimated bout time · UFC · Prelims\nThe scheduled time may m
- ove as earlier fights finish.\n• 155lbs/70kg Lightweight\n• Hooper: 17
- -5-1 | 27yo | Grappler | +163 (2.63)\n• Padilla: 18-6-1 | 31yo | -170 (1
- .59)\n• Odds history:\n  ◦ 4 Dec: Hooper 🔴 +203 (3.03) | Padilla 
- 🟢 -213 (1.47)\n  ◦ 7 Dec: Hooper 🔴 +180 (2.80) | Padilla 🟢 -170
-  (1.59)\n  ◦ 11 Dec: Hooper 🔴 +163 (2.63) | Padilla 🟢 -170 (1.59)\
- nEvent: UFC 335: Oliveira vs Lopes\nSource: https://www.ufc.com/event/ufc-
- 335\nMain calendar: https://staircasewit.github.io/mmacalendar/ufc.ics\nEv
- ent status: Scheduled
-LOCATION:T-Mobile Arena\, Las Vegas\, United States
-URL:https://www.ufc.com/event/ufc-335
-CATEGORIES:UFC,Estimated Fight,Prelims
-RELATED-TO:ufc-335-prelims@ufc-detailed-calendar
-STATUS:TENTATIVE
-END:VEVENT
-BEGIN:VEVENT
-UID:ufc-335-fight-13306@ufc-detailed-calendar
-DTSTAMP:20261203T073227Z
-LAST-MODIFIED:20261211T233749Z
-SEQUENCE:4
-DTSTART:20261213T003000Z
-DTEND:20261213T010000Z
-SUMMARY:🥊 2. Chris Gutierrez vs. Cody Haddon (estimated)
-DESCRIPTION:Estimated bout time · UFC · Prelims\nThe scheduled time may m
- ove as earlier fights finish.\n• 135lbs/61kg Bantamweight\n• Gutierrez
- : 22-7-2 | 35yo | Freestyle | +317 (4.17)\n• Haddon: 9-1-0 | 28yo | MMA 
- | -333 (1.30)\n• Odds history:\n  ◦ 4 Dec: Gutierrez 🔴 +285 (3.85) 
- | Haddon 🟢 -300 (1.33)\n  ◦ 7 Dec: Gutierrez 🔴 +300 (4.00) | Haddo
- n 🟢 -317 (1.32)\n  ◦ 11 Dec: Gutierrez 🔴 +317 (4.17) | Haddon 🟢
-  -333 (1.30)\nEvent: UFC 335: Oliveira vs Lopes\nSource: https://www.ufc.c
- om/event/ufc-335\nMain calendar: https://staircasewit.github.io/mmacalenda
- r/ufc.ics\nEvent status: Scheduled
-LOCATION:T-Mobile Arena\, Las Vegas\, United States
-URL:https://www.ufc.com/event/ufc-335
-CATEGORIES:UFC,Estimated Fight,Prelims
-RELATED-TO:ufc-335-prelims@ufc-detailed-calendar
-STATUS:TENTATIVE
-END:VEVENT
-BEGIN:VEVENT
-UID:ufc-335-fight-13223@ufc-detailed-calendar
-DTSTAMP:20261016T112942Z
-LAST-MODIFIED:20261211T233749Z
-SEQUENCE:7
-DTSTART:20261213T000000Z
-DTEND:20261213T003000Z
-SUMMARY:🥊 1. Quentin Pasley vs. Junior Tafa (estimated)
-DESCRIPTION:Estimated bout time · UFC · Prelims\nThe scheduled time may m
- ove as earlier fights finish.\n• Catchweight\n• Pasley: 1-0-0 | 25yo |
-  -317 (1.32)\n• Tafa: 7-6-0 | 30yo | Kickboxer | +300 (4.00)\n• Odds h
- istory:\n  ◦ 4 Dec: Pasley 🟢 -317 (1.32) | Tafa 🔴 +300 (4.00)\n  
- ◦ 7 Dec: Pasley 🟢 -335 (1.30) | Tafa 🔴 +317 (4.17)\n  ◦ 11 Dec: 
- Pasley 🟢 -317 (1.32) | Tafa 🔴 +300 (4.00)\nEvent: UFC 335: Oliveira 
- vs Lopes\nSource: https://www.ufc.com/event/ufc-335\nMain calendar: https:
- //staircasewit.github.io/mmacalendar/ufc.ics\nEvent status: Scheduled
-LOCATION:T-Mobile Arena\, Las Vegas\, United States
-URL:https://www.ufc.com/event/ufc-335
-CATEGORIES:UFC,Estimated Fight,Prelims
-RELATED-TO:ufc-335-prelims@ufc-detailed-calendar
-STATUS:TENTATIVE
-END:VEVENT
-BEGIN:VEVENT
-UID:ufc-335-fight-13207@ufc-detailed-calendar
-DTSTAMP:20261007T133000Z
-LAST-MODIFIED:20261211T233749Z
-SEQUENCE:10
-DTSTART:20261213T042500Z
-DTEND:20261213T045500Z
-SUMMARY:🥊 5. Charles Oliveira vs. Diego Lopes (estimated)
-DESCRIPTION:Estimated bout time · UFC · Main Card\nThe scheduled time may
-  move as earlier fights finish.\n• 155lbs/70kg Lightweight\n• Oliveira
- : 37-11-0 | 37yo | Jiu-Jitsu | -144 (1.69)\n• Lopes: 28-8-0 | 31yo | Jiu
- -Jitsu | +138 (2.38)\n• Odds history:\n  ◦ 4 Dec: Oliveira 🟢 -127 (
- 1.79) | Lopes 🔴 +126 (2.26)\n  ◦ 7 Dec: Oliveira 🟢 -133 (1.75) | L
- opes 🔴 +127 (2.27)\n  ◦ 11 Dec: Oliveira 🟢 -144 (1.69) | Lopes 
- 🔴 +138 (2.38)\n  ◦ Earlier changes: see full odds log\nEvent: UFC 335
- : Oliveira vs Lopes\nSource: https://www.ufc.com/event/ufc-335\nMain calen
+ ove as earlier fights finish.\n• 265lbs/120kg Heavyweight\n• Nzechukwu
+ : 14-7-1 | 34yo | Wrestler\n• Ellison: 5-3-0 | 29yo | Striker\n• Odds 
+ history: not checked yet\nEvent: UFC Fight Night: Rodriguez vs Garcia\nSou
+ rce: https://www.ufc.com/event/ufc-fight-night-january-16-2027\nMain calen
  dar: https://staircasewit.github.io/mmacalendar/ufc.ics\nEvent status: Sch
  eduled
-LOCATION:T-Mobile Arena\, Las Vegas\, United States
-URL:https://www.ufc.com/event/ufc-335
-CATEGORIES:UFC,Estimated Fight,Main Card
-RELATED-TO:ufc-335-main-card@ufc-detailed-calendar
+LOCATION:American Airlines Center\, Dallas\, United States
+URL:https://www.ufc.com/event/ufc-fight-night-january-16-2027
+CATEGORIES:UFC,Estimated Fight,Prelims
+RELATED-TO:ufc-fight-night-january-16-2027-prelims@ufc-detailed-calendar
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
-UID:ufc-335-fight-13208@ufc-detailed-calendar
-DTSTAMP:20261007T133000Z
-LAST-MODIFIED:20261211T233749Z
-SEQUENCE:13
-DTSTART:20261213T035000Z
-DTEND:20261213T042000Z
-SUMMARY:🥊 4. Alex Pereira vs. Sergei Pavlovich (estimated)
-DESCRIPTION:Estimated bout time · UFC · Main Card\nThe scheduled time may
-  move as earlier fights finish.\n• 265lbs/120kg Heavyweight\n• Pereira
- : 13-4-0 | 39yo | Kickboxer | +163 (2.63)\n• Pavlovich: 21-3-0 | 34yo | 
- MMA | -170 (1.59)\n• Odds history:\n  ◦ 4 Dec: Pereira 🔴 +163 (2.63
- ) | Pavlovich 🟢 -170 (1.59)\n  ◦ 7 Dec: Pereira 🔴 +165 (2.65) | Pa
- vlovich 🟢 -170 (1.59)\n  ◦ 11 Dec: Pereira 🔴 +163 (2.63) | Pavlovi
- ch 🟢 -170 (1.59)\n  ◦ Earlier changes: see full odds log\nEvent: UFC 
- 335: Oliveira vs Lopes\nSource: https://www.ufc.com/event/ufc-335\nMain ca
- lendar: https://staircasewit.github.io/mmacalendar/ufc.ics\nEvent status: 
- Scheduled
-LOCATION:T-Mobile Arena\, Las Vegas\, United States
-URL:https://www.ufc.com/event/ufc-335
-CATEGORIES:UFC,Estimated Fight,Main Card
-RELATED-TO:ufc-335-main-card@ufc-detailed-calendar
-STATUS:TENTATIVE
-END:VEVENT
-BEGIN:VEVENT
-UID:ufc-335-fight-13219@ufc-detailed-calendar
-DTSTAMP:20261014T115830Z
-LAST-MODIFIED:20261207T194431Z
-SEQUENCE:5
-DTSTART:20261213T031000Z
-DTEND:20261213T034000Z
-SUMMARY:🥊 3. Brandon Moreno vs. Charles Johnson (estimated)
-DESCRIPTION:Estimated bout time · UFC · Main Card\nThe scheduled time may
-  move as earlier fights finish.\n• 125lbs/57kg Flyweight\n• Moreno: 24
- -10-2 | 33yo | Jiu-Jitsu | -223 (1.45)\n• Johnson: 20-9-0 | 35yo | +213 
- (3.13)\n• Odds history:\n  ◦ 4 Dec: Moreno 🟢 -205 (1.49) | Johnson 
- 🔴 +203 (3.03)\n  ◦ 7 Dec: Moreno 🟢 -223 (1.45) | Johnson 🔴 +213
-  (3.13)\nEvent: UFC 335: Oliveira vs Lopes\nSource: https://www.ufc.com/ev
- ent/ufc-335\nMain calendar: https://staircasewit.github.io/mmacalendar/ufc
- .ics\nEvent status: Scheduled
-LOCATION:T-Mobile Arena\, Las Vegas\, United States
-URL:https://www.ufc.com/event/ufc-335
-CATEGORIES:UFC,Estimated Fight,Main Card
-RELATED-TO:ufc-335-main-card@ufc-detailed-calendar
-STATUS:TENTATIVE
-END:VEVENT
-BEGIN:VEVENT
-UID:ufc-335-fight-13311@ufc-detailed-calendar
-DTSTAMP:20261209T210948Z
-LAST-MODIFIED:20261211T233749Z
+UID:ufc-fight-night-january-16-2027-fight-13279@ufc-detailed-calendar
+DTSTAMP:20261207T194431Z
+LAST-MODIFIED:20261215T015552Z
 SEQUENCE:1
-DTSTART:20261213T023500Z
-DTEND:20261213T030500Z
-SUMMARY:🥊 2. King Green vs. Jared Gordon (estimated)
-DESCRIPTION:Estimated bout time · UFC · Main Card\nThe scheduled time may
-  move as earlier fights finish.\n• Catchweight\n• Green: 36-18-1 | 40y
- o | MMA | -223 (1.45)\n• Gordon: 21-10-0 | 38yo | Freestyle | +213 (3.13
- )\n• Odds history:\n  ◦ 11 Dec: Green 🟢 -223 (1.45) | Gordon 🔴 +
- 213 (3.13)\nEvent: UFC 335: Oliveira vs Lopes\nSource: https://www.ufc.com
- /event/ufc-335\nMain calendar: https://staircasewit.github.io/mmacalendar/
- ufc.ics\nEvent status: Scheduled
-LOCATION:T-Mobile Arena\, Las Vegas\, United States
-URL:https://www.ufc.com/event/ufc-335
-CATEGORIES:UFC,Estimated Fight,Main Card
-RELATED-TO:ufc-335-main-card@ufc-detailed-calendar
+DTSTART:20270116T233000Z
+DTEND:20270117T000000Z
+SUMMARY:🥊 4. Gilbert Urbina vs. Robert Valentin (estimated)
+DESCRIPTION:Estimated bout time · UFC · Prelims\nThe scheduled time may m
+ ove as earlier fights finish.\n• 185lbs/84kg Middleweight\n• Urbina: 8
+ -5-0 | 30yo | MMA\n• Valentin: 13-6-0 | 31yo\n• Odds history: not chec
+ ked yet\nEvent: UFC Fight Night: Rodriguez vs Garcia\nSource: https://www.
+ ufc.com/event/ufc-fight-night-january-16-2027\nMain calendar: https://stai
+ rcasewit.github.io/mmacalendar/ufc.ics\nEvent status: Scheduled
+LOCATION:American Airlines Center\, Dallas\, United States
+URL:https://www.ufc.com/event/ufc-fight-night-january-16-2027
+CATEGORIES:UFC,Estimated Fight,Prelims
+RELATED-TO:ufc-fight-night-january-16-2027-prelims@ufc-detailed-calendar
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
-UID:ufc-335-fight-13308@ufc-detailed-calendar
-DTSTAMP:20261204T145601Z
-LAST-MODIFIED:20261211T233749Z
-SEQUENCE:3
-DTSTART:20261213T020000Z
-DTEND:20261213T023000Z
-SUMMARY:🥊 1. Damian Pinas vs. Chris Ewert (estimated)
-DESCRIPTION:Estimated bout time · UFC · Main Card\nThe scheduled time may
-  move as earlier fights finish.\n• 205lbs/93kg Light Heavyweight\n• Pi
- nas: 11-1-0 | 24yo | MMA | -900 (1.11)\n• Ewert: 9-2-0 | 33yo | Striker 
- | +809 (9.09)\n• Odds history:\n  ◦ 4 Dec: Pinas 🟢 -525 (1.19) | Ew
- ert 🔴 +500 (6.00)\n  ◦ 7 Dec: Pinas 🟢 -733 (1.14) | Ewert 🔴 +66
- 9 (7.69)\n  ◦ 11 Dec: Pinas 🟢 -900 (1.11) | Ewert 🔴 +809 (9.09)\nE
- vent: UFC 335: Oliveira vs Lopes\nSource: https://www.ufc.com/event/ufc-33
- 5\nMain calendar: https://staircasewit.github.io/mmacalendar/ufc.ics\nEven
- t status: Scheduled
-LOCATION:T-Mobile Arena\, Las Vegas\, United States
-URL:https://www.ufc.com/event/ufc-335
-CATEGORIES:UFC,Estimated Fight,Main Card
-RELATED-TO:ufc-335-main-card@ufc-detailed-calendar
+UID:ufc-fight-night-january-16-2027-fight-13280@ufc-detailed-calendar
+DTSTAMP:20261207T194431Z
+LAST-MODIFIED:20261215T015552Z
+SEQUENCE:1
+DTSTART:20270116T230000Z
+DTEND:20270116T233000Z
+SUMMARY:🥊 3. Alden Coria vs. Michael Aljarouj (estimated)
+DESCRIPTION:Estimated bout time · UFC · Prelims\nThe scheduled time may m
+ ove as earlier fights finish.\n• 125lbs/57kg Flyweight\n• Coria: 13-4-
+ 0 | 28yo | Freestyle\n• Aljarouj: 13-4-0 | 29yo | MMA\n• Odds history:
+  not checked yet\nEvent: UFC Fight Night: Rodriguez vs Garcia\nSource: htt
+ ps://www.ufc.com/event/ufc-fight-night-january-16-2027\nMain calendar: htt
+ ps://staircasewit.github.io/mmacalendar/ufc.ics\nEvent status: Scheduled
+LOCATION:American Airlines Center\, Dallas\, United States
+URL:https://www.ufc.com/event/ufc-fight-night-january-16-2027
+CATEGORIES:UFC,Estimated Fight,Prelims
+RELATED-TO:ufc-fight-night-january-16-2027-prelims@ufc-detailed-calendar
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:ufc-fight-night-january-16-2027-fight-13283@ufc-detailed-calendar
+DTSTAMP:20261207T194431Z
+LAST-MODIFIED:20261215T015552Z
+SEQUENCE:1
+DTSTART:20270116T223000Z
+DTEND:20270116T230000Z
+SUMMARY:🥊 2. John Garza vs. Toshiomi Kazama (estimated)
+DESCRIPTION:Estimated bout time · UFC · Prelims\nThe scheduled time may m
+ ove as earlier fights finish.\n• 135lbs/61kg Bantamweight\n• Garza: 6-
+ 2-0 | 24yo | Striker\n• Kazama: 11-5-0 | 29yo | Brazilian Jiu-Jitsu\n•
+  Odds history: not checked yet\nEvent: UFC Fight Night: Rodriguez vs Garci
+ a\nSource: https://www.ufc.com/event/ufc-fight-night-january-16-2027\nMain
+  calendar: https://staircasewit.github.io/mmacalendar/ufc.ics\nEvent statu
+ s: Scheduled
+LOCATION:American Airlines Center\, Dallas\, United States
+URL:https://www.ufc.com/event/ufc-fight-night-january-16-2027
+CATEGORIES:UFC,Estimated Fight,Prelims
+RELATED-TO:ufc-fight-night-january-16-2027-prelims@ufc-detailed-calendar
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:ufc-fight-night-january-16-2027-fight-13284@ufc-detailed-calendar
+DTSTAMP:20261207T194431Z
+LAST-MODIFIED:20261215T015552Z
+SEQUENCE:1
+DTSTART:20270116T220000Z
+DTEND:20270116T223000Z
+SUMMARY:🥊 1. Steven Asplund vs. Gokhan Saricam (estimated)
+DESCRIPTION:Estimated bout time · UFC · Prelims\nThe scheduled time may m
+ ove as earlier fights finish.\n• 265lbs/120kg Heavyweight\n• Asplund: 
+ 8-2-0 | 28yo | Kickboxer\n• Saricam: 12-2-0 | 35yo | Boxing\n• Odds hi
+ story: not checked yet\nEvent: UFC Fight Night: Rodriguez vs Garcia\nSourc
+ e: https://www.ufc.com/event/ufc-fight-night-january-16-2027\nMain calenda
+ r: https://staircasewit.github.io/mmacalendar/ufc.ics\nEvent status: Sched
+ uled
+LOCATION:American Airlines Center\, Dallas\, United States
+URL:https://www.ufc.com/event/ufc-fight-night-january-16-2027
+CATEGORIES:UFC,Estimated Fight,Prelims
+RELATED-TO:ufc-fight-night-january-16-2027-prelims@ufc-detailed-calendar
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-fight-night-january-16-2027-fight-13266@ufc-detailed-calendar
 DTSTAMP:20261116T155309Z
-LAST-MODIFIED:20261120T153140Z
-SEQUENCE:1
+LAST-MODIFIED:20261215T015552Z
+SEQUENCE:2
 DTSTART:20270117T033000Z
 DTEND:20270117T040000Z
-SUMMARY:🥊 13. Yair Rodriguez vs. Steve Garcia (estimated)
-DESCRIPTION:Estimated bout time · UFC · card placement TBD\nThe scheduled
-  time may move as earlier fights finish.\n• 145lbs/66kg Featherweight\n
- • Rodriguez: 21-5-0 | 34yo | Freestyle\n• Garcia: 19-6-0 | 34yo | Free
- style\n• Odds history: not checked yet\nEvent: UFC Fight Night: Rodrigue
- z vs Garcia\nSource: https://www.ufc.com/event/ufc-fight-night-january-16-
- 2027\nMain calendar: https://staircasewit.github.io/mmacalendar/ufc.ics\nE
- vent status: Scheduled
+SUMMARY:🥊 6. Yair Rodriguez vs. Steve Garcia (estimated)
+DESCRIPTION:Estimated bout time · UFC · Main Card\nThe scheduled time may
+  move as earlier fights finish.\n• 145lbs/66kg Featherweight\n• Rodrig
+ uez: 21-5-0 | 34yo | Freestyle\n• Garcia: 19-6-0 | 34yo | Freestyle\n•
+  Odds history: not checked yet\nEvent: UFC Fight Night: Rodriguez vs Garci
+ a\nSource: https://www.ufc.com/event/ufc-fight-night-january-16-2027\nMain
+  calendar: https://staircasewit.github.io/mmacalendar/ufc.ics\nEvent statu
+ s: Scheduled
 LOCATION:American Airlines Center\, Dallas\, United States
 URL:https://www.ufc.com/event/ufc-fight-night-january-16-2027
 CATEGORIES:UFC,Estimated Fight,Main Card
@@ -326,18 +158,18 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ufc-fight-night-january-16-2027-fight-13267@ufc-detailed-calendar
 DTSTAMP:20261116T155309Z
-LAST-MODIFIED:20261120T153140Z
-SEQUENCE:1
-DTSTART:20270117T030500Z
-DTEND:20270117T033500Z
-SUMMARY:🥊 12. Daniel Rodriguez vs. Roberto Soldić (estimated)
-DESCRIPTION:Estimated bout time · UFC · card placement TBD\nThe scheduled
-  time may move as earlier fights finish.\n• 170lbs/77kg Welterweight\n
- • Rodriguez: 20-6-0 | 40yo | Freestyle\n• Soldic: 22-4-0 | 31yo | MMA\
- n• Odds history: not checked yet\nEvent: UFC Fight Night: Rodriguez vs G
- arcia\nSource: https://www.ufc.com/event/ufc-fight-night-january-16-2027\n
- Main calendar: https://staircasewit.github.io/mmacalendar/ufc.ics\nEvent s
- tatus: Scheduled
+LAST-MODIFIED:20261215T015552Z
+SEQUENCE:2
+DTSTART:20270117T030000Z
+DTEND:20270117T033000Z
+SUMMARY:🥊 5. Daniel Rodriguez vs. Roberto Soldić (estimated)
+DESCRIPTION:Estimated bout time · UFC · Main Card\nThe scheduled time may
+  move as earlier fights finish.\n• 170lbs/77kg Welterweight\n• Rodrigu
+ ez: 20-6-0 | 40yo | Freestyle\n• Soldic: 22-4-0 | 31yo | MMA\n• Odds h
+ istory: not checked yet\nEvent: UFC Fight Night: Rodriguez vs Garcia\nSour
+ ce: https://www.ufc.com/event/ufc-fight-night-january-16-2027\nMain calend
+ ar: https://staircasewit.github.io/mmacalendar/ufc.ics\nEvent status: Sche
+ duled
 LOCATION:American Airlines Center\, Dallas\, United States
 URL:https://www.ufc.com/event/ufc-fight-night-january-16-2027
 CATEGORIES:UFC,Estimated Fight,Main Card
@@ -347,18 +179,17 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ufc-fight-night-january-16-2027-fight-13276@ufc-detailed-calendar
 DTSTAMP:20261207T194431Z
-LAST-MODIFIED:20261207T194431Z
-SEQUENCE:0
-DTSTART:20270117T023500Z
-DTEND:20270117T030500Z
-SUMMARY:🥊 11. Geoff Neal vs. Chris Curtis (estimated)
-DESCRIPTION:Estimated bout time · UFC · card placement TBD\nThe scheduled
-  time may move as earlier fights finish.\n• 170lbs/77kg Welterweight\n
- • Neal: 16-8-0 | 36yo | Striker\n• Curtis: 32-13-0 | 39yo | MMA\n• O
- dds history: not checked yet\nEvent: UFC Fight Night: Rodriguez vs Garcia\
- nSource: https://www.ufc.com/event/ufc-fight-night-january-16-2027\nMain c
- alendar: https://staircasewit.github.io/mmacalendar/ufc.ics\nEvent status:
-  Scheduled
+LAST-MODIFIED:20261215T015552Z
+SEQUENCE:1
+DTSTART:20270117T023000Z
+DTEND:20270117T030000Z
+SUMMARY:🥊 4. Geoff Neal vs. Chris Curtis (estimated)
+DESCRIPTION:Estimated bout time · UFC · Main Card\nThe scheduled time may
+  move as earlier fights finish.\n• 170lbs/77kg Welterweight\n• Neal: 1
+ 6-8-0 | 36yo | Striker\n• Curtis: 32-13-0 | 39yo | MMA\n• Odds history
+ : not checked yet\nEvent: UFC Fight Night: Rodriguez vs Garcia\nSource: ht
+ tps://www.ufc.com/event/ufc-fight-night-january-16-2027\nMain calendar: ht
+ tps://staircasewit.github.io/mmacalendar/ufc.ics\nEvent status: Scheduled
 LOCATION:American Airlines Center\, Dallas\, United States
 URL:https://www.ufc.com/event/ufc-fight-night-january-16-2027
 CATEGORIES:UFC,Estimated Fight,Main Card
@@ -368,98 +199,14 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ufc-fight-night-january-16-2027-fight-13268@ufc-detailed-calendar
 DTSTAMP:20261116T155309Z
-LAST-MODIFIED:20261120T153140Z
-SEQUENCE:1
-DTSTART:20270117T021000Z
-DTEND:20270117T024000Z
-SUMMARY:🥊 10. Chidi Njokuani vs. Ignacio Bahamondes (estimated)
-DESCRIPTION:Estimated bout time · UFC · card placement TBD\nThe scheduled
-  time may move as earlier fights finish.\n• 170lbs/77kg Welterweight\n
- • Njokuani: 26-12-0 | 38yo | MMA\n• Bahamondes: 18-7-0 | 29yo | Freest
- yle\n• Odds history: not checked yet\nEvent: UFC Fight Night: Rodriguez 
- vs Garcia\nSource: https://www.ufc.com/event/ufc-fight-night-january-16-20
- 27\nMain calendar: https://staircasewit.github.io/mmacalendar/ufc.ics\nEve
- nt status: Scheduled
-LOCATION:American Airlines Center\, Dallas\, United States
-URL:https://www.ufc.com/event/ufc-fight-night-january-16-2027
-CATEGORIES:UFC,Estimated Fight,Main Card
-RELATED-TO:ufc-fight-night-january-16-2027-main-card@ufc-detailed-calendar
-STATUS:TENTATIVE
-END:VEVENT
-BEGIN:VEVENT
-UID:ufc-fight-night-january-16-2027-fight-13277@ufc-detailed-calendar
-DTSTAMP:20261207T194431Z
-LAST-MODIFIED:20261207T194431Z
-SEQUENCE:0
-DTSTART:20270117T014000Z
-DTEND:20270117T021000Z
-SUMMARY:🥊 9. Ryan Spann vs. Louie Sutherland (estimated)
-DESCRIPTION:Estimated bout time · UFC · card placement TBD\nThe scheduled
-  time may move as earlier fights finish.\n• 265lbs/120kg Heavyweight\n
- • Spann: 24-12-0 | 35yo | MMA\n• Sutherland: 11-6-0 | 32yo | Brawler\n
- • Odds history: not checked yet\nEvent: UFC Fight Night: Rodriguez vs Ga
- rcia\nSource: https://www.ufc.com/event/ufc-fight-night-january-16-2027\nM
- ain calendar: https://staircasewit.github.io/mmacalendar/ufc.ics\nEvent st
- atus: Scheduled
-LOCATION:American Airlines Center\, Dallas\, United States
-URL:https://www.ufc.com/event/ufc-fight-night-january-16-2027
-CATEGORIES:UFC,Estimated Fight,Main Card
-RELATED-TO:ufc-fight-night-january-16-2027-main-card@ufc-detailed-calendar
-STATUS:TENTATIVE
-END:VEVENT
-BEGIN:VEVENT
-UID:ufc-fight-night-january-16-2027-fight-13278@ufc-detailed-calendar
-DTSTAMP:20261207T194431Z
-LAST-MODIFIED:20261207T194431Z
-SEQUENCE:0
-DTSTART:20270117T011500Z
-DTEND:20270117T014500Z
-SUMMARY:🥊 8. Kennedy Nzechukwu vs. Elisha Ellison (estimated)
-DESCRIPTION:Estimated bout time · UFC · card placement TBD\nThe scheduled
-  time may move as earlier fights finish.\n• 265lbs/120kg Heavyweight\n
- • Nzechukwu: 14-7-1 | 34yo | Wrestler\n• Ellison: 5-3-0 | 29yo | Strik
- er\n• Odds history: not checked yet\nEvent: UFC Fight Night: Rodriguez v
- s Garcia\nSource: https://www.ufc.com/event/ufc-fight-night-january-16-202
- 7\nMain calendar: https://staircasewit.github.io/mmacalendar/ufc.ics\nEven
- t status: Scheduled
-LOCATION:American Airlines Center\, Dallas\, United States
-URL:https://www.ufc.com/event/ufc-fight-night-january-16-2027
-CATEGORIES:UFC,Estimated Fight,Main Card
-RELATED-TO:ufc-fight-night-january-16-2027-main-card@ufc-detailed-calendar
-STATUS:TENTATIVE
-END:VEVENT
-BEGIN:VEVENT
-UID:ufc-fight-night-january-16-2027-fight-13279@ufc-detailed-calendar
-DTSTAMP:20261207T194431Z
-LAST-MODIFIED:20261207T194431Z
-SEQUENCE:0
-DTSTART:20270117T004500Z
-DTEND:20270117T011500Z
-SUMMARY:🥊 7. Gilbert Urbina vs. Robert Valentin (estimated)
-DESCRIPTION:Estimated bout time · UFC · card placement TBD\nThe scheduled
-  time may move as earlier fights finish.\n• 185lbs/84kg Middleweight\n
- • Urbina: 8-5-0 | 30yo | MMA\n• Valentin: 13-6-0 | 31yo\n• Odds hist
- ory: not checked yet\nEvent: UFC Fight Night: Rodriguez vs Garcia\nSource:
-  https://www.ufc.com/event/ufc-fight-night-january-16-2027\nMain calendar:
-  https://staircasewit.github.io/mmacalendar/ufc.ics\nEvent status: Schedul
- ed
-LOCATION:American Airlines Center\, Dallas\, United States
-URL:https://www.ufc.com/event/ufc-fight-night-january-16-2027
-CATEGORIES:UFC,Estimated Fight,Main Card
-RELATED-TO:ufc-fight-night-january-16-2027-main-card@ufc-detailed-calendar
-STATUS:TENTATIVE
-END:VEVENT
-BEGIN:VEVENT
-UID:ufc-fight-night-january-16-2027-fight-13280@ufc-detailed-calendar
-DTSTAMP:20261207T194431Z
-LAST-MODIFIED:20261207T194431Z
-SEQUENCE:0
-DTSTART:20270117T002000Z
-DTEND:20270117T005000Z
-SUMMARY:🥊 6. Alden Coria vs. Michael Aljarouj (estimated)
-DESCRIPTION:Estimated bout time · UFC · card placement TBD\nThe scheduled
-  time may move as earlier fights finish.\n• 125lbs/57kg Flyweight\n• C
- oria: 13-4-0 | 28yo | Freestyle\n• Aljarouj: 13-4-0 | 29yo | MMA\n• Od
+LAST-MODIFIED:20261215T015552Z
+SEQUENCE:2
+DTSTART:20270117T020000Z
+DTEND:20270117T023000Z
+SUMMARY:🥊 3. Chidi Njokuani vs. Ignacio Bahamondes (estimated)
+DESCRIPTION:Estimated bout time · UFC · Main Card\nThe scheduled time may
+  move as earlier fights finish.\n• 170lbs/77kg Welterweight\n• Njokuan
+ i: 26-12-0 | 38yo | MMA\n• Bahamondes: 18-7-0 | 29yo | Freestyle\n• Od
  ds history: not checked yet\nEvent: UFC Fight Night: Rodriguez vs Garcia\n
  Source: https://www.ufc.com/event/ufc-fight-night-january-16-2027\nMain ca
  lendar: https://staircasewit.github.io/mmacalendar/ufc.ics\nEvent status: 
@@ -473,18 +220,17 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ufc-fight-night-january-16-2027-fight-13281@ufc-detailed-calendar
 DTSTAMP:20261207T194431Z
-LAST-MODIFIED:20261207T194431Z
-SEQUENCE:0
-DTSTART:20270116T235000Z
-DTEND:20270117T002000Z
-SUMMARY:🥊 5. Diego Ferreira vs. MarQuel Mederos (estimated)
-DESCRIPTION:Estimated bout time · UFC · card placement TBD\nThe scheduled
-  time may move as earlier fights finish.\n• 155lbs/70kg Lightweight\n•
-  Ferreira: 20-7-0 | 41yo | MMA\n• Mederos: 12-1-1 | 30yo | MMA\n• Odds
-  history: not checked yet\nEvent: UFC Fight Night: Rodriguez vs Garcia\nSo
- urce: https://www.ufc.com/event/ufc-fight-night-january-16-2027\nMain cale
- ndar: https://staircasewit.github.io/mmacalendar/ufc.ics\nEvent status: Sc
- heduled
+LAST-MODIFIED:20261215T015552Z
+SEQUENCE:1
+DTSTART:20270117T013000Z
+DTEND:20270117T020000Z
+SUMMARY:🥊 2. Diego Ferreira vs. MarQuel Mederos (estimated)
+DESCRIPTION:Estimated bout time · UFC · Main Card\nThe scheduled time may
+  move as earlier fights finish.\n• 155lbs/70kg Lightweight\n• Ferreira
+ : 20-7-0 | 41yo | MMA\n• Mederos: 12-1-1 | 30yo | MMA\n• Odds history:
+  not checked yet\nEvent: UFC Fight Night: Rodriguez vs Garcia\nSource: htt
+ ps://www.ufc.com/event/ufc-fight-night-january-16-2027\nMain calendar: htt
+ ps://staircasewit.github.io/mmacalendar/ufc.ics\nEvent status: Scheduled
 LOCATION:American Airlines Center\, Dallas\, United States
 URL:https://www.ufc.com/event/ufc-fight-night-january-16-2027
 CATEGORIES:UFC,Estimated Fight,Main Card
@@ -494,81 +240,17 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ufc-fight-night-january-16-2027-fight-13282@ufc-detailed-calendar
 DTSTAMP:20261207T194431Z
-LAST-MODIFIED:20261207T194431Z
-SEQUENCE:0
-DTSTART:20270116T232500Z
-DTEND:20270116T235500Z
-SUMMARY:🥊 4. Magomed Zaynukov vs. Piero Guaylupo (estimated)
-DESCRIPTION:Estimated bout time · UFC · card placement TBD\nThe scheduled
-  time may move as earlier fights finish.\n• 155lbs/70kg Lightweight\n•
-  Zaynukov: 9-0-0 | 32yo | Grappler\n• Guaylupo: 1-0-0 | 22yo\n• Odds h
- istory: not checked yet\nEvent: UFC Fight Night: Rodriguez vs Garcia\nSour
- ce: https://www.ufc.com/event/ufc-fight-night-january-16-2027\nMain calend
- ar: https://staircasewit.github.io/mmacalendar/ufc.ics\nEvent status: Sche
- duled
-LOCATION:American Airlines Center\, Dallas\, United States
-URL:https://www.ufc.com/event/ufc-fight-night-january-16-2027
-CATEGORIES:UFC,Estimated Fight,Main Card
-RELATED-TO:ufc-fight-night-january-16-2027-main-card@ufc-detailed-calendar
-STATUS:TENTATIVE
-END:VEVENT
-BEGIN:VEVENT
-UID:ufc-fight-night-january-16-2027-fight-13283@ufc-detailed-calendar
-DTSTAMP:20261207T194431Z
-LAST-MODIFIED:20261207T194431Z
-SEQUENCE:0
-DTSTART:20270116T225500Z
-DTEND:20270116T232500Z
-SUMMARY:🥊 3. John Garza vs. Toshiomi Kazama (estimated)
-DESCRIPTION:Estimated bout time · UFC · card placement TBD\nThe scheduled
-  time may move as earlier fights finish.\n• 135lbs/61kg Bantamweight\n
- • Garza: 6-2-0 | 24yo | Striker\n• Kazama: 11-5-0 | 29yo | Brazilian J
- iu-Jitsu\n• Odds history: not checked yet\nEvent: UFC Fight Night: Rodri
- guez vs Garcia\nSource: https://www.ufc.com/event/ufc-fight-night-january-
- 16-2027\nMain calendar: https://staircasewit.github.io/mmacalendar/ufc.ics
- \nEvent status: Scheduled
-LOCATION:American Airlines Center\, Dallas\, United States
-URL:https://www.ufc.com/event/ufc-fight-night-january-16-2027
-CATEGORIES:UFC,Estimated Fight,Main Card
-RELATED-TO:ufc-fight-night-january-16-2027-main-card@ufc-detailed-calendar
-STATUS:TENTATIVE
-END:VEVENT
-BEGIN:VEVENT
-UID:ufc-fight-night-january-16-2027-fight-13284@ufc-detailed-calendar
-DTSTAMP:20261207T194431Z
-LAST-MODIFIED:20261207T194431Z
-SEQUENCE:0
-DTSTART:20270116T223000Z
-DTEND:20270116T230000Z
-SUMMARY:🥊 2. Steven Asplund vs. Gokhan Saricam (estimated)
-DESCRIPTION:Estimated bout time · UFC · card placement TBD\nThe scheduled
-  time may move as earlier fights finish.\n• 265lbs/120kg Heavyweight\n
- • Asplund: 8-2-0 | 28yo | Kickboxer\n• Saricam: 12-2-0 | 35yo | Boxing
- \n• Odds history: not checked yet\nEvent: UFC Fight Night: Rodriguez vs 
- Garcia\nSource: https://www.ufc.com/event/ufc-fight-night-january-16-2027\
- nMain calendar: https://staircasewit.github.io/mmacalendar/ufc.ics\nEvent 
- status: Scheduled
-LOCATION:American Airlines Center\, Dallas\, United States
-URL:https://www.ufc.com/event/ufc-fight-night-january-16-2027
-CATEGORIES:UFC,Estimated Fight,Main Card
-RELATED-TO:ufc-fight-night-january-16-2027-main-card@ufc-detailed-calendar
-STATUS:TENTATIVE
-END:VEVENT
-BEGIN:VEVENT
-UID:ufc-fight-night-january-16-2027-fight-13285@ufc-detailed-calendar
-DTSTAMP:20261207T194431Z
-LAST-MODIFIED:20261207T194431Z
-SEQUENCE:0
-DTSTART:20270116T220000Z
-DTEND:20270116T223000Z
-SUMMARY:🥊 1. Sam Hughes vs. Karolina Kowalkiewicz (estimated)
-DESCRIPTION:Estimated bout time · UFC · card placement TBD\nThe scheduled
-  time may move as earlier fights finish.\n• 115lbs/52kg Women's Strawwei
- ght\n• Hughes: 11-7-0 | 34yo | Freestyle\n• Kowalkiewicz: 16-10-0 | 41
- yo | MMA\n• Odds history: not checked yet\nEvent: UFC Fight Night: Rodri
- guez vs Garcia\nSource: https://www.ufc.com/event/ufc-fight-night-january-
- 16-2027\nMain calendar: https://staircasewit.github.io/mmacalendar/ufc.ics
- \nEvent status: Scheduled
+LAST-MODIFIED:20261215T015552Z
+SEQUENCE:1
+DTSTART:20270117T010000Z
+DTEND:20270117T013000Z
+SUMMARY:🥊 1. Magomed Zaynukov vs. Piero Guaylupo (estimated)
+DESCRIPTION:Estimated bout time · UFC · Main Card\nThe scheduled time may
+  move as earlier fights finish.\n• 155lbs/70kg Lightweight\n• Zaynukov
+ : 9-0-0 | 32yo | Grappler\n• Guaylupo: 1-0-0 | 22yo\n• Odds history: n
+ ot checked yet\nEvent: UFC Fight Night: Rodriguez vs Garcia\nSource: https
+ ://www.ufc.com/event/ufc-fight-night-january-16-2027\nMain calendar: https
+ ://staircasewit.github.io/mmacalendar/ufc.ics\nEvent status: Scheduled
 LOCATION:American Airlines Center\, Dallas\, United States
 URL:https://www.ufc.com/event/ufc-fight-night-january-16-2027
 CATEGORIES:UFC,Estimated Fight,Main Card
@@ -811,17 +493,17 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ufc-336-fight-13231@ufc-detailed-calendar
 DTSTAMP:20261028T130115Z
-LAST-MODIFIED:20261130T192112Z
-SEQUENCE:5
-DTSTART:20270131T041500Z
-DTEND:20270131T044500Z
+LAST-MODIFIED:20261215T015552Z
+SEQUENCE:6
+DTSTART:20270131T031500Z
+DTEND:20270131T034500Z
 SUMMARY:🥊 9. Joshua Van vs. Manel Kape (estimated)
 DESCRIPTION:Estimated bout time · UFC · card placement TBD\nThe scheduled
   time may move as earlier fights finish.\n• 125lbs/57kg Flyweight · Tit
- le Bout\n• Van: 18-2-0 | 25yo | Freestyle | -121 (1.83)\n• Kape: 23-7-
- 0 | 33yo | MMA | +108 (2.08)\n• Odds history:\n  ◦ 30 Oct: Van 🟢 -1
- 21 (1.83) | Kape 🔴 +108 (2.08)\n  ◦ 9 Nov: Van 🟢 -121 (1.83) | Kap
- e 🔴 +110 (2.10)\n  ◦ 30 Nov: Van 🟢 -121 (1.83) | Kape 🔴 +108 (2
+ le Bout\n• Van: 18-2-0 | 25yo | Freestyle | -125 (1.80)\n• Kape: 23-7-
+ 0 | 33yo | MMA | +108 (2.08)\n• Odds history:\n  ◦ 9 Nov: Van 🟢 -12
+ 1 (1.83) | Kape 🔴 +110 (2.10)\n  ◦ 30 Nov: Van 🟢 -121 (1.83) | Kap
+ e 🔴 +108 (2.08)\n  ◦ 15 Dec: Van 🟢 -125 (1.80) | Kape 🔴 +108 (2
  .08)\n  ◦ Earlier changes: see full odds log\nEvent: UFC 336: Van vs Kap
  e\nSource: https://www.ufc.com/event/ufc-336\nMain calendar: https://stair
  casewit.github.io/mmacalendar/ufc.ics\nEvent status: Rescheduled\; previou
@@ -835,10 +517,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ufc-336-fight-13232@ufc-detailed-calendar
 DTSTAMP:20261028T130115Z
-LAST-MODIFIED:20261125T171801Z
-SEQUENCE:5
-DTSTART:20270131T032500Z
-DTEND:20270131T035500Z
+LAST-MODIFIED:20261215T015552Z
+SEQUENCE:6
+DTSTART:20270131T022500Z
+DTEND:20270131T025500Z
 SUMMARY:🥊 8. Carlos Prates vs. Michael Morales (estimated)
 DESCRIPTION:Estimated bout time · UFC · card placement TBD\nThe scheduled
   time may move as earlier fights finish.\n• 170lbs/77kg Welterweight · 
@@ -859,10 +541,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ufc-336-fight-13271@ufc-detailed-calendar
 DTSTAMP:20261120T153140Z
-LAST-MODIFIED:20261125T171801Z
-SEQUENCE:1
-DTSTART:20270131T024000Z
-DTEND:20270131T031000Z
+LAST-MODIFIED:20261215T015552Z
+SEQUENCE:2
+DTSTART:20270131T014000Z
+DTEND:20270131T021000Z
 SUMMARY:🥊 7. Lance Gibson Jr. vs. Michael Johnson (estimated)
 DESCRIPTION:Estimated bout time · UFC · card placement TBD\nThe scheduled
   time may move as earlier fights finish.\n• 155lbs/70kg Lightweight\n•
@@ -879,10 +561,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ufc-336-fight-13290@ufc-detailed-calendar
 DTSTAMP:20261203T073227Z
-LAST-MODIFIED:20261203T073227Z
-SEQUENCE:0
-DTSTART:20270131T015500Z
-DTEND:20270131T022500Z
+LAST-MODIFIED:20261215T015552Z
+SEQUENCE:1
+DTSTART:20270131T005500Z
+DTEND:20270131T012500Z
 SUMMARY:🥊 6. Tanner Boser vs. José Montanha (estimated)
 DESCRIPTION:Estimated bout time · UFC · card placement TBD\nThe scheduled
   time may move as earlier fights finish.\n• 265lbs/120kg Heavyweight\n
@@ -899,10 +581,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ufc-336-fight-13291@ufc-detailed-calendar
 DTSTAMP:20261203T073227Z
-LAST-MODIFIED:20261203T073227Z
-SEQUENCE:0
-DTSTART:20270131T010500Z
-DTEND:20270131T013500Z
+LAST-MODIFIED:20261215T015552Z
+SEQUENCE:1
+DTSTART:20270131T000500Z
+DTEND:20270131T003500Z
 SUMMARY:🥊 5. Marc-Andre Barriault vs. Tresean Gore (estimated)
 DESCRIPTION:Estimated bout time · UFC · card placement TBD\nThe scheduled
   time may move as earlier fights finish.\n• 185lbs/84kg Middleweight\n
@@ -920,10 +602,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ufc-336-fight-13292@ufc-detailed-calendar
 DTSTAMP:20261203T073227Z
-LAST-MODIFIED:20261203T073227Z
-SEQUENCE:0
-DTSTART:20270131T002000Z
-DTEND:20270131T005000Z
+LAST-MODIFIED:20261215T015552Z
+SEQUENCE:1
+DTSTART:20270130T232000Z
+DTEND:20270130T235000Z
 SUMMARY:🥊 4. Gable Steveson vs. Terrance Chatman (estimated)
 DESCRIPTION:Estimated bout time · UFC · card placement TBD\nThe scheduled
   time may move as earlier fights finish.\n• 265lbs/120kg Heavyweight\n
@@ -940,10 +622,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ufc-336-fight-13272@ufc-detailed-calendar
 DTSTAMP:20261120T153140Z
-LAST-MODIFIED:20261125T171801Z
-SEQUENCE:1
-DTSTART:20270130T233500Z
-DTEND:20270131T000500Z
+LAST-MODIFIED:20261215T015552Z
+SEQUENCE:2
+DTSTART:20270130T223500Z
+DTEND:20270130T230500Z
 SUMMARY:🥊 3. Serhiy Sidey vs. Louis Lee Scott (estimated)
 DESCRIPTION:Estimated bout time · UFC · card placement TBD\nThe scheduled
   time may move as earlier fights finish.\n• 135lbs/61kg Bantamweight\n
@@ -960,10 +642,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ufc-336-fight-13273@ufc-detailed-calendar
 DTSTAMP:20261120T153140Z
-LAST-MODIFIED:20261125T171801Z
-SEQUENCE:1
-DTSTART:20270130T224500Z
-DTEND:20270130T231500Z
+LAST-MODIFIED:20261215T015552Z
+SEQUENCE:2
+DTSTART:20270130T214500Z
+DTEND:20270130T221500Z
 SUMMARY:🥊 2. Cam Nelson vs. Sean Clancy Jr. (estimated)
 DESCRIPTION:Estimated bout time · UFC · card placement TBD\nThe scheduled
   time may move as earlier fights finish.\n• 170lbs/77kg Welterweight\n
@@ -980,10 +662,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ufc-336-fight-13293@ufc-detailed-calendar
 DTSTAMP:20261203T073227Z
-LAST-MODIFIED:20261203T073227Z
-SEQUENCE:0
-DTSTART:20270130T220000Z
-DTEND:20270130T223000Z
+LAST-MODIFIED:20261215T015552Z
+SEQUENCE:1
+DTSTART:20270130T210000Z
+DTEND:20270130T213000Z
 SUMMARY:🥊 1. Julien Leblanc vs. Vlasto Čepo (estimated)
 DESCRIPTION:Estimated bout time · UFC · card placement TBD\nThe scheduled
   time may move as earlier fights finish.\n• 185lbs/84kg Middleweight\n
@@ -1260,6 +942,50 @@ LOCATION:Rocket Arena\, Cleveland\, United States
 URL:https://www.ufc.com/event/ufc-fight-night-february-13-2027
 CATEGORIES:UFC,Estimated Fight,Main Card
 RELATED-TO:ufc-fight-night-february-13-2027-main-card@ufc-detailed-calendar
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:ufc-337-fight-13318@ufc-detailed-calendar
+DTSTAMP:20261215T015552Z
+LAST-MODIFIED:20261215T015552Z
+SEQUENCE:0
+DTSTART:20270221T023000Z
+DTEND:20270221T030000Z
+SUMMARY:🥊 2. Sean Strickland vs. Nassourdine Imavov (estimated)
+DESCRIPTION:Estimated bout time · UFC · Main Card\nThe scheduled time may
+  move as earlier fights finish.\n• 185lbs/84kg Middleweight · Title Bou
+ t\n• Strickland: 31-7-0 | 35yo | MMA | -134 (1.75)\n• Imavov: 17-4-0 |
+  30yo | Striker | +108 (2.08)\n• Odds history:\n  ◦ 15 Dec: Strickland
+  🟢 -134 (1.75) | Imavov 🔴 +108 (2.08)\nEvent: UFC 337: Strickland vs
+  Imavov\nSource: https://www.ufc.com/event/ufc-337\nMain calendar: https:/
+ /staircasewit.github.io/mmacalendar/ufc.ics\nEvent status: Rescheduled\; p
+ reviously 20 Feb 2027
+LOCATION:Kia Center\, Orlando\, United States
+URL:https://www.ufc.com/event/ufc-337
+CATEGORIES:UFC,Estimated Fight,Main Card
+RELATED-TO:ufc-337-main-card@ufc-detailed-calendar
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:ufc-337-fight-13319@ufc-detailed-calendar
+DTSTAMP:20261215T015552Z
+LAST-MODIFIED:20261215T015552Z
+SEQUENCE:0
+DTSTART:20270221T010000Z
+DTEND:20270221T013000Z
+SUMMARY:🥊 1. Jorge Masvidal vs. Mike Perry (estimated)
+DESCRIPTION:Estimated bout time · UFC · Main Card\nThe scheduled time may
+  move as earlier fights finish.\n• 170lbs/77kg Welterweight\n• Masvida
+ l: 35-17-0 | 42yo | Boxer | +138 (2.38)\n• Perry: 14-8-0 | 35yo | Strike
+ r | -175 (1.57)\n• Odds history:\n  ◦ 15 Dec: Masvidal 🔴 +138 (2.38
+ ) | Perry 🟢 -175 (1.57)\nEvent: UFC 337: Strickland vs Imavov\nSource: 
+ https://www.ufc.com/event/ufc-337\nMain calendar: https://staircasewit.git
+ hub.io/mmacalendar/ufc.ics\nEvent status: Rescheduled\; previously 20 Feb 
+ 2027
+LOCATION:Kia Center\, Orlando\, United States
+URL:https://www.ufc.com/event/ufc-337
+CATEGORIES:UFC,Estimated Fight,Main Card
+RELATED-TO:ufc-337-main-card@ufc-detailed-calendar
 STATUS:TENTATIVE
 END:VEVENT
 END:VCALENDAR

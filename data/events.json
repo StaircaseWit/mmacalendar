@@ -5364,7 +5364,7 @@
       },
       "status": "scheduled",
       "firstSeenAt": "2026-09-12T11:18:51.708Z",
-      "lastSeenAt": "2026-12-11T23:37:49.981Z",
+      "lastSeenAt": "2026-12-15T01:55:52.952Z",
       "previousStart": null,
       "missingChecks": 0
     },
@@ -5452,7 +5452,7 @@
       },
       "status": "scheduled",
       "firstSeenAt": "2026-09-12T11:18:51.708Z",
-      "lastSeenAt": "2026-12-11T23:37:49.981Z",
+      "lastSeenAt": "2026-12-15T01:55:52.952Z",
       "previousStart": null,
       "missingChecks": 0
     },
@@ -5888,7 +5888,7 @@
       },
       "status": "scheduled",
       "firstSeenAt": "2026-09-12T11:18:51.708Z",
-      "lastSeenAt": "2026-12-11T23:37:49.981Z",
+      "lastSeenAt": "2026-12-15T01:55:52.952Z",
       "previousStart": null,
       "missingChecks": 0
     },
@@ -6355,7 +6355,7 @@
       },
       "status": "scheduled",
       "firstSeenAt": "2026-09-12T11:18:51.708Z",
-      "lastSeenAt": "2026-12-11T23:37:49.981Z",
+      "lastSeenAt": "2026-12-15T01:55:52.952Z",
       "previousStart": null,
       "missingChecks": 0
     },
@@ -6961,7 +6961,7 @@
       },
       "status": "scheduled",
       "firstSeenAt": "2026-09-12T11:18:51.708Z",
-      "lastSeenAt": "2026-12-11T23:37:49.981Z",
+      "lastSeenAt": "2026-12-15T01:55:52.952Z",
       "previousStart": null,
       "missingChecks": 0
     },
@@ -7742,7 +7742,7 @@
       },
       "status": "rescheduled",
       "firstSeenAt": "2026-09-12T11:18:51.708Z",
-      "lastSeenAt": "2026-12-11T23:37:49.981Z",
+      "lastSeenAt": "2026-12-15T01:55:52.952Z",
       "previousStart": "2026-09-19T21:00:00.000Z",
       "missingChecks": 0
     },
@@ -8427,7 +8427,7 @@
       },
       "status": "scheduled",
       "firstSeenAt": "2026-09-12T11:18:51.708Z",
-      "lastSeenAt": "2026-12-11T23:37:49.981Z",
+      "lastSeenAt": "2026-12-15T01:55:52.952Z",
       "previousStart": null,
       "missingChecks": 0
     },
@@ -9505,7 +9505,7 @@
       },
       "status": "scheduled",
       "firstSeenAt": "2026-09-12T11:18:51.708Z",
-      "lastSeenAt": "2026-12-11T23:37:49.981Z",
+      "lastSeenAt": "2026-12-15T01:55:52.952Z",
       "previousStart": null,
       "missingChecks": 0
     },
@@ -10207,7 +10207,7 @@
       },
       "status": "scheduled",
       "firstSeenAt": "2026-09-12T11:18:51.708Z",
-      "lastSeenAt": "2026-12-11T23:37:49.981Z",
+      "lastSeenAt": "2026-12-15T01:55:52.952Z",
       "previousStart": null,
       "missingChecks": 0
     },
@@ -11008,7 +11008,7 @@
       },
       "status": "scheduled",
       "firstSeenAt": "2026-09-12T11:18:51.708Z",
-      "lastSeenAt": "2026-12-11T23:37:49.981Z",
+      "lastSeenAt": "2026-12-15T01:55:52.952Z",
       "previousStart": null,
       "missingChecks": 0
     },
@@ -11932,7 +11932,7 @@
       },
       "status": "scheduled",
       "firstSeenAt": "2026-09-12T11:18:51.708Z",
-      "lastSeenAt": "2026-12-11T23:37:49.981Z",
+      "lastSeenAt": "2026-12-15T01:55:52.952Z",
       "previousStart": null,
       "missingChecks": 0
     },
@@ -12624,7 +12624,7 @@
       },
       "status": "scheduled",
       "firstSeenAt": "2026-09-12T11:18:51.708Z",
-      "lastSeenAt": "2026-12-11T23:37:49.981Z",
+      "lastSeenAt": "2026-12-15T01:55:52.952Z",
       "previousStart": null,
       "missingChecks": 0
     },
@@ -13570,7 +13570,7 @@
       },
       "status": "rescheduled",
       "firstSeenAt": "2026-09-12T11:18:51.708Z",
-      "lastSeenAt": "2026-12-11T23:37:49.981Z",
+      "lastSeenAt": "2026-12-15T01:55:52.952Z",
       "previousStart": "2026-11-07T20:00:00.000Z",
       "missingChecks": 0
     },
@@ -14717,7 +14717,7 @@
       },
       "status": "scheduled",
       "firstSeenAt": "2026-09-12T11:18:51.708Z",
-      "lastSeenAt": "2026-12-11T23:37:49.981Z",
+      "lastSeenAt": "2026-12-15T01:55:52.952Z",
       "previousStart": null,
       "missingChecks": 0
     },
@@ -14990,7 +14990,6 @@
                   "record": "12-5-0",
                   "birthDate": "1995-06-12",
                   "familyName": "Phillips",
-                  "fightingStyle": null,
                   "odds": "+245"
                 },
                 "blue": {
@@ -15061,7 +15060,6 @@
                   "record": "18-6-1",
                   "birthDate": "1995-09-14",
                   "familyName": "Padilla",
-                  "fightingStyle": null,
                   "odds": "-170"
                 },
                 "oddsHistory": [
@@ -15190,7 +15188,6 @@
                   "record": "1-0-0",
                   "birthDate": "2001-10-15",
                   "familyName": "Pasley",
-                  "fightingStyle": null,
                   "odds": "-317"
                 },
                 "blue": {
@@ -15568,7 +15565,6 @@
                   "record": "20-9-0",
                   "birthDate": "1991-01-10",
                   "familyName": "Johnson",
-                  "fightingStyle": null,
                   "odds": "+213"
                 },
                 "oddsHistory": [
@@ -15741,7 +15737,7 @@
       },
       "status": "scheduled",
       "firstSeenAt": "2026-09-12T11:18:51.708Z",
-      "lastSeenAt": "2026-12-11T23:37:49.981Z",
+      "lastSeenAt": "2026-12-15T01:55:52.952Z",
       "previousStart": null,
       "missingChecks": 0
     },
@@ -16561,7 +16557,7 @@
       },
       "status": "rescheduled",
       "firstSeenAt": "2026-09-18T11:20:58.725Z",
-      "lastSeenAt": "2026-12-11T23:37:49.981Z",
+      "lastSeenAt": "2026-12-15T01:55:52.952Z",
       "previousStart": "2026-11-21T22:00:00.000Z",
       "missingChecks": 0
     },
@@ -16846,7 +16842,7 @@
       },
       "status": "rescheduled",
       "firstSeenAt": "2026-09-30T12:40:52.896Z",
-      "lastSeenAt": "2026-12-11T23:37:49.981Z",
+      "lastSeenAt": "2026-12-15T01:55:52.952Z",
       "previousStart": "2027-02-06T20:00:00.000Z",
       "missingChecks": 0
     },
@@ -16856,14 +16852,14 @@
         "url": "https://www.ufc.com/event/ufc-336",
         "title": "UFC 336: Van vs Kape",
         "location": "Scotiabank Arena, Toronto, Canada",
-        "heroStart": "2027-01-31T02:00:00.000Z",
+        "heroStart": "2027-01-31T01:00:00.000Z",
         "sections": [
           {
             "key": "early-prelims",
             "label": "Early Prelims",
             "selector": "div.fight-card-prelims-early[id^=\"early-prelims\"]",
             "fallbackDurationHours": 2,
-            "start": "2027-01-30T22:00:00.000Z",
+            "start": "2027-01-30T21:00:00.000Z",
             "fights": [],
             "provisional": true
           },
@@ -16872,7 +16868,7 @@
             "label": "Prelims",
             "selector": "div.fight-card-prelims[id^=\"prelims-card\"]",
             "fallbackDurationHours": 3,
-            "start": "2027-01-31T00:00:00.000Z",
+            "start": "2027-01-30T23:00:00.000Z",
             "fights": [],
             "provisional": true
           },
@@ -16881,7 +16877,7 @@
             "label": "Main Card",
             "selector": "div.main-card[id^=\"main-card\"]",
             "fallbackDurationHours": 3,
-            "start": "2027-01-31T02:00:00.000Z",
+            "start": "2027-01-31T01:00:00.000Z",
             "fights": [
               {
                 "id": "13231",
@@ -16892,12 +16888,12 @@
                   "profileUrl": "https://www.ufc.com/athlete/joshua-van",
                   "country": "Myanmar",
                   "countryCode": "MM",
-                  "sourceOdds": "-135",
+                  "sourceOdds": "-125",
                   "record": "18-2-0",
                   "birthDate": "2001-10-10",
                   "familyName": "Van",
                   "fightingStyle": "Freestyle",
-                  "odds": "-121"
+                  "odds": "-125"
                 },
                 "blue": {
                   "name": "Manel Kape",
@@ -16905,7 +16901,7 @@
                   "profileUrl": "https://www.ufc.com/athlete/manel-kape",
                   "country": "Portugal",
                   "countryCode": "PT",
-                  "sourceOdds": "+115",
+                  "sourceOdds": "+105",
                   "record": "23-7-0",
                   "birthDate": "1993-11-14",
                   "familyName": "Kape",
@@ -16964,6 +16960,19 @@
                       "joshua van": "Joshua Van",
                       "manel kape": "Manel Kape"
                     }
+                  },
+                  {
+                    "checkedAt": "2026-12-15T01:55:52.952Z",
+                    "eventName": "UFC 336: Van vs Kape",
+                    "sourceUrl": "https://www.bestfightodds.com/events/future-events-197",
+                    "odds": {
+                      "joshua van": "-125",
+                      "manel kape": "+108"
+                    },
+                    "names": {
+                      "joshua van": "Joshua Van",
+                      "manel kape": "Manel Kape"
+                    }
                   }
                 ]
               },
@@ -16976,7 +16985,7 @@
                   "profileUrl": "https://www.ufc.com/athlete/carlos-prates",
                   "country": "Brazil",
                   "countryCode": "BR",
-                  "sourceOdds": "-155",
+                  "sourceOdds": "-160",
                   "record": "24-7-0",
                   "birthDate": "1993-08-17",
                   "familyName": "Prates",
@@ -16989,7 +16998,7 @@
                   "profileUrl": "https://www.ufc.com/athlete/michael-morales",
                   "country": "Ecuador",
                   "countryCode": "EC",
-                  "sourceOdds": "+130",
+                  "sourceOdds": "+135",
                   "record": "19-0-0",
                   "birthDate": "1999-06-24",
                   "familyName": "Morales",
@@ -17277,7 +17286,7 @@
       },
       "status": "rescheduled",
       "firstSeenAt": "2026-10-21T11:55:56.716Z",
-      "lastSeenAt": "2026-12-11T23:37:49.981Z",
+      "lastSeenAt": "2026-12-15T01:55:52.952Z",
       "previousStart": "2027-01-31T00:00:00.000Z",
       "missingChecks": 0
     },
@@ -17295,8 +17304,194 @@
             "selector": "div.fight-card-prelims[id^=\"prelims-card\"]",
             "fallbackDurationHours": 3,
             "start": "2027-01-16T22:00:00.000Z",
-            "fights": [],
-            "provisional": true
+            "fights": [
+              {
+                "id": "13277",
+                "weightClass": "Heavyweight Bout",
+                "red": {
+                  "name": "Ryan Spann",
+                  "rank": null,
+                  "profileUrl": "https://www.ufc.com/athlete/ryan-spann",
+                  "country": "United States",
+                  "countryCode": "US",
+                  "sourceOdds": null,
+                  "record": "24-12-0",
+                  "birthDate": "1991-08-24",
+                  "familyName": "Spann",
+                  "fightingStyle": "MMA",
+                  "odds": null
+                },
+                "blue": {
+                  "name": "Louie Sutherland",
+                  "rank": null,
+                  "profileUrl": "https://www.ufc.com/athlete/louie-sutherland",
+                  "country": "England",
+                  "countryCode": "EN",
+                  "sourceOdds": null,
+                  "record": "11-6-0",
+                  "birthDate": "1994-02-08",
+                  "familyName": "Sutherland",
+                  "fightingStyle": "Brawler",
+                  "odds": null
+                },
+                "oddsHistory": []
+              },
+              {
+                "id": "13278",
+                "weightClass": "Heavyweight Bout",
+                "red": {
+                  "name": "Kennedy Nzechukwu",
+                  "rank": null,
+                  "profileUrl": "https://www.ufc.com/athlete/kennedy-nzechukwu",
+                  "country": "Nigeria",
+                  "countryCode": "NG",
+                  "sourceOdds": null,
+                  "record": "14-7-1",
+                  "birthDate": "1992-06-13",
+                  "familyName": "Nzechukwu",
+                  "fightingStyle": "Wrestler",
+                  "odds": null
+                },
+                "blue": {
+                  "name": "Elisha Ellison",
+                  "rank": null,
+                  "profileUrl": "https://www.ufc.com/athlete/elisha-ellison",
+                  "country": "United States",
+                  "countryCode": "US",
+                  "sourceOdds": null,
+                  "record": "5-3-0",
+                  "birthDate": "1997-03-05",
+                  "familyName": "Ellison",
+                  "fightingStyle": "Striker",
+                  "odds": null
+                },
+                "oddsHistory": []
+              },
+              {
+                "id": "13279",
+                "weightClass": "Middleweight Bout",
+                "red": {
+                  "name": "Gilbert Urbina",
+                  "rank": null,
+                  "profileUrl": "https://www.ufc.com/athlete/gilbert-urbina",
+                  "country": "United States",
+                  "countryCode": "US",
+                  "sourceOdds": null,
+                  "record": "8-5-0",
+                  "birthDate": "1996-04-05",
+                  "familyName": "Urbina",
+                  "fightingStyle": "MMA",
+                  "odds": null
+                },
+                "blue": {
+                  "name": "Robert Valentin",
+                  "rank": null,
+                  "profileUrl": "https://www.ufc.com/athlete/robert-valentin-frey",
+                  "country": "Switzerland",
+                  "countryCode": "CH",
+                  "sourceOdds": null,
+                  "record": "13-6-0",
+                  "birthDate": "1995-03-31",
+                  "familyName": "Valentin",
+                  "fightingStyle": null,
+                  "odds": null
+                },
+                "oddsHistory": []
+              },
+              {
+                "id": "13280",
+                "weightClass": "Flyweight Bout",
+                "red": {
+                  "name": "Alden Coria",
+                  "rank": null,
+                  "profileUrl": "https://www.ufc.com/athlete/alden-coria",
+                  "country": "United States",
+                  "countryCode": "US",
+                  "sourceOdds": null,
+                  "record": "13-4-0",
+                  "birthDate": "1998-04-24",
+                  "familyName": "Coria",
+                  "fightingStyle": "Freestyle",
+                  "odds": null
+                },
+                "blue": {
+                  "name": "Michael Aljarouj",
+                  "rank": null,
+                  "profileUrl": "https://www.ufc.com/athlete/michael-aljarouj",
+                  "country": "France",
+                  "countryCode": "FR",
+                  "sourceOdds": null,
+                  "record": "13-4-0",
+                  "birthDate": "1997-08-21",
+                  "familyName": "Aljarouj",
+                  "fightingStyle": "MMA",
+                  "odds": null
+                },
+                "oddsHistory": []
+              },
+              {
+                "id": "13283",
+                "weightClass": "Bantamweight Bout",
+                "red": {
+                  "name": "John Garza",
+                  "rank": null,
+                  "profileUrl": "https://www.ufc.com/athlete/john-garza",
+                  "country": "United States",
+                  "countryCode": "US",
+                  "sourceOdds": null,
+                  "record": "6-2-0",
+                  "birthDate": "2002-10-30",
+                  "familyName": "Garza",
+                  "fightingStyle": "Striker",
+                  "odds": null
+                },
+                "blue": {
+                  "name": "Toshiomi Kazama",
+                  "rank": null,
+                  "profileUrl": "https://www.ufc.com/athlete/toshiomi-kazama",
+                  "country": "Japan",
+                  "countryCode": "JP",
+                  "sourceOdds": null,
+                  "record": "11-5-0",
+                  "birthDate": "1997-05-15",
+                  "familyName": "Kazama",
+                  "fightingStyle": "Brazilian Jiu-Jitsu",
+                  "odds": null
+                },
+                "oddsHistory": []
+              },
+              {
+                "id": "13284",
+                "weightClass": "Heavyweight Bout",
+                "red": {
+                  "name": "Steven Asplund",
+                  "rank": null,
+                  "profileUrl": "https://www.ufc.com/athlete/steven-asplund",
+                  "country": "United States",
+                  "countryCode": "US",
+                  "sourceOdds": null,
+                  "record": "8-2-0",
+                  "birthDate": "1998-07-16",
+                  "familyName": "Asplund",
+                  "fightingStyle": "Kickboxer",
+                  "odds": null
+                },
+                "blue": {
+                  "name": "Gokhan Saricam",
+                  "rank": null,
+                  "profileUrl": "https://www.ufc.com/athlete/gokhan-saricam",
+                  "country": "Türkiye",
+                  "countryCode": "TR",
+                  "sourceOdds": null,
+                  "record": "12-2-0",
+                  "birthDate": "1991-02-28",
+                  "familyName": "Saricam",
+                  "fightingStyle": "Boxing",
+                  "odds": null
+                },
+                "oddsHistory": []
+              }
+            ]
           },
           {
             "key": "main-card",
@@ -17430,130 +17625,6 @@
                 "oddsHistory": []
               },
               {
-                "id": "13277",
-                "weightClass": "Heavyweight Bout",
-                "red": {
-                  "name": "Ryan Spann",
-                  "rank": null,
-                  "profileUrl": "https://www.ufc.com/athlete/ryan-spann",
-                  "country": "United States",
-                  "countryCode": "US",
-                  "sourceOdds": null,
-                  "record": "24-12-0",
-                  "birthDate": "1991-08-24",
-                  "familyName": "Spann",
-                  "fightingStyle": "MMA",
-                  "odds": null
-                },
-                "blue": {
-                  "name": "Louie Sutherland",
-                  "rank": null,
-                  "profileUrl": "https://www.ufc.com/athlete/louie-sutherland",
-                  "country": "England",
-                  "countryCode": "EN",
-                  "sourceOdds": null,
-                  "record": "11-6-0",
-                  "birthDate": "1994-02-08",
-                  "familyName": "Sutherland",
-                  "fightingStyle": "Brawler",
-                  "odds": null
-                },
-                "oddsHistory": []
-              },
-              {
-                "id": "13278",
-                "weightClass": "Heavyweight Bout",
-                "red": {
-                  "name": "Kennedy Nzechukwu",
-                  "rank": null,
-                  "profileUrl": "https://www.ufc.com/athlete/kennedy-nzechukwu",
-                  "country": "Nigeria",
-                  "countryCode": "NG",
-                  "sourceOdds": null,
-                  "record": "14-7-1",
-                  "birthDate": "1992-06-13",
-                  "familyName": "Nzechukwu",
-                  "fightingStyle": "Wrestler",
-                  "odds": null
-                },
-                "blue": {
-                  "name": "Elisha Ellison",
-                  "rank": null,
-                  "profileUrl": "https://www.ufc.com/athlete/elisha-ellison",
-                  "country": "United States",
-                  "countryCode": "US",
-                  "sourceOdds": null,
-                  "record": "5-3-0",
-                  "birthDate": "1997-03-05",
-                  "familyName": "Ellison",
-                  "fightingStyle": "Striker",
-                  "odds": null
-                },
-                "oddsHistory": []
-              },
-              {
-                "id": "13279",
-                "weightClass": "Middleweight Bout",
-                "red": {
-                  "name": "Gilbert Urbina",
-                  "rank": null,
-                  "profileUrl": "https://www.ufc.com/athlete/gilbert-urbina",
-                  "country": "United States",
-                  "countryCode": "US",
-                  "sourceOdds": null,
-                  "record": "8-5-0",
-                  "birthDate": "1996-04-05",
-                  "familyName": "Urbina",
-                  "fightingStyle": "MMA",
-                  "odds": null
-                },
-                "blue": {
-                  "name": "Robert Valentin",
-                  "rank": null,
-                  "profileUrl": "https://www.ufc.com/athlete/robert-valentin-frey",
-                  "country": "Switzerland",
-                  "countryCode": "CH",
-                  "sourceOdds": null,
-                  "record": "13-6-0",
-                  "birthDate": "1995-03-31",
-                  "familyName": "Valentin",
-                  "fightingStyle": null,
-                  "odds": null
-                },
-                "oddsHistory": []
-              },
-              {
-                "id": "13280",
-                "weightClass": "Flyweight Bout",
-                "red": {
-                  "name": "Alden Coria",
-                  "rank": null,
-                  "profileUrl": "https://www.ufc.com/athlete/alden-coria",
-                  "country": "United States",
-                  "countryCode": "US",
-                  "sourceOdds": null,
-                  "record": "13-4-0",
-                  "birthDate": "1998-04-24",
-                  "familyName": "Coria",
-                  "fightingStyle": "Freestyle",
-                  "odds": null
-                },
-                "blue": {
-                  "name": "Michael Aljarouj",
-                  "rank": null,
-                  "profileUrl": "https://www.ufc.com/athlete/michael-aljarouj",
-                  "country": "France",
-                  "countryCode": "FR",
-                  "sourceOdds": null,
-                  "record": "13-4-0",
-                  "birthDate": "1997-08-21",
-                  "familyName": "Aljarouj",
-                  "fightingStyle": "MMA",
-                  "odds": null
-                },
-                "oddsHistory": []
-              },
-              {
                 "id": "13281",
                 "weightClass": "Lightweight Bout",
                 "red": {
@@ -17614,110 +17685,25 @@
                   "odds": null
                 },
                 "oddsHistory": []
-              },
-              {
-                "id": "13283",
-                "weightClass": "Bantamweight Bout",
-                "red": {
-                  "name": "John Garza",
-                  "rank": null,
-                  "profileUrl": "https://www.ufc.com/athlete/john-garza",
-                  "country": "United States",
-                  "countryCode": "US",
-                  "sourceOdds": null,
-                  "record": "6-2-0",
-                  "birthDate": "2002-10-30",
-                  "familyName": "Garza",
-                  "fightingStyle": "Striker",
-                  "odds": null
-                },
-                "blue": {
-                  "name": "Toshiomi Kazama",
-                  "rank": null,
-                  "profileUrl": "https://www.ufc.com/athlete/toshiomi-kazama",
-                  "country": "Japan",
-                  "countryCode": "JP",
-                  "sourceOdds": null,
-                  "record": "11-5-0",
-                  "birthDate": "1997-05-15",
-                  "familyName": "Kazama",
-                  "fightingStyle": "Brazilian Jiu-Jitsu",
-                  "odds": null
-                },
-                "oddsHistory": []
-              },
-              {
-                "id": "13284",
-                "weightClass": "Heavyweight Bout",
-                "red": {
-                  "name": "Steven Asplund",
-                  "rank": null,
-                  "profileUrl": "https://www.ufc.com/athlete/steven-asplund",
-                  "country": "United States",
-                  "countryCode": "US",
-                  "sourceOdds": null,
-                  "record": "8-2-0",
-                  "birthDate": "1998-07-16",
-                  "familyName": "Asplund",
-                  "fightingStyle": "Kickboxer",
-                  "odds": null
-                },
-                "blue": {
-                  "name": "Gokhan Saricam",
-                  "rank": null,
-                  "profileUrl": "https://www.ufc.com/athlete/gokhan-saricam",
-                  "country": "Türkiye",
-                  "countryCode": "TR",
-                  "sourceOdds": null,
-                  "record": "12-2-0",
-                  "birthDate": "1991-02-28",
-                  "familyName": "Saricam",
-                  "fightingStyle": "Boxing",
-                  "odds": null
-                },
-                "oddsHistory": []
-              },
-              {
-                "id": "13285",
-                "weightClass": "Women's Strawweight Bout",
-                "red": {
-                  "name": "Sam Hughes",
-                  "rank": null,
-                  "profileUrl": "https://www.ufc.com/athlete/sam-hughes",
-                  "country": "United States",
-                  "countryCode": "US",
-                  "sourceOdds": null,
-                  "record": "11-7-0",
-                  "birthDate": "1992-06-28",
-                  "familyName": "Hughes",
-                  "fightingStyle": "Freestyle",
-                  "odds": null
-                },
-                "blue": {
-                  "name": "Karolina Kowalkiewicz",
-                  "rank": null,
-                  "profileUrl": "https://www.ufc.com/athlete/karolina-kowalkiewicz",
-                  "country": "Poland",
-                  "countryCode": "PL",
-                  "sourceOdds": null,
-                  "record": "16-10-0",
-                  "birthDate": "1985-10-15",
-                  "familyName": "Kowalkiewicz",
-                  "fightingStyle": "MMA",
-                  "odds": null
-                },
-                "oddsHistory": []
               }
-            ],
-            "provisional": true
+            ]
           }
         ],
         "sourceStatus": "scheduled",
-        "cancelledBouts": []
+        "cancelledBouts": [
+          {
+            "id": "13285",
+            "redName": "Sam Hughes",
+            "blueName": "Karolina Kowalkiewicz",
+            "weightClass": "Women's Strawweight Bout",
+            "reason": "Removed from the UFC card",
+            "detectedAt": "2026-12-15T01:55:52.952Z"
+          }
+        ]
       },
       "status": "scheduled",
       "firstSeenAt": "2026-10-30T13:00:53.522Z",
-      "lastSeenAt": "2026-12-11T23:37:49.981Z",
+      "lastSeenAt": "2026-12-15T01:55:52.952Z",
       "previousStart": null,
       "missingChecks": 0
     },
@@ -18864,7 +18850,7 @@
       },
       "status": "scheduled",
       "firstSeenAt": "2026-11-11T14:28:13.039Z",
-      "lastSeenAt": "2026-12-11T23:37:49.981Z",
+      "lastSeenAt": "2026-12-15T01:55:52.952Z",
       "previousStart": null,
       "missingChecks": 0
     },
@@ -19269,7 +19255,7 @@
       },
       "status": "rescheduled",
       "firstSeenAt": "2026-11-16T15:53:09.022Z",
-      "lastSeenAt": "2026-12-11T23:37:49.981Z",
+      "lastSeenAt": "2026-12-15T01:55:52.952Z",
       "previousStart": "2027-01-23T20:00:00.000Z",
       "missingChecks": 0
     },
@@ -19523,7 +19509,7 @@
       },
       "status": "rescheduled",
       "firstSeenAt": "2026-11-16T15:53:09.022Z",
-      "lastSeenAt": "2026-12-11T23:37:49.981Z",
+      "lastSeenAt": "2026-12-15T01:55:52.952Z",
       "previousStart": "2027-02-13T20:00:00.000Z",
       "missingChecks": 0
     },
@@ -19531,16 +19517,16 @@
       "event": {
         "slug": "ufc-337",
         "url": "https://www.ufc.com/event/ufc-337",
-        "title": "UFC 337: TBD vs TBD",
+        "title": "UFC 337: Strickland vs Imavov",
         "location": "Kia Center, Orlando, United States",
-        "heroStart": "2027-02-20T22:00:00.000Z",
+        "heroStart": "2027-02-21T01:00:00.000Z",
         "sections": [
           {
             "key": "prelims",
             "label": "Prelims",
             "selector": "div.fight-card-prelims[id^=\"prelims-card\"]",
             "fallbackDurationHours": 3,
-            "start": "2027-02-20T20:00:00.000Z",
+            "start": "2027-02-20T23:00:00.000Z",
             "fights": [],
             "provisional": true
           },
@@ -19549,18 +19535,108 @@
             "label": "Main Card",
             "selector": "div.main-card[id^=\"main-card\"]",
             "fallbackDurationHours": 3,
-            "start": "2027-02-20T22:00:00.000Z",
-            "fights": [],
-            "provisional": true
+            "start": "2027-02-21T01:00:00.000Z",
+            "fights": [
+              {
+                "id": "13318",
+                "weightClass": "Middleweight Title Bout",
+                "red": {
+                  "name": "Sean Strickland",
+                  "rank": "C",
+                  "profileUrl": "https://www.ufc.com/athlete/sean-strickland",
+                  "country": "United States",
+                  "countryCode": "US",
+                  "sourceOdds": null,
+                  "record": "31-7-0",
+                  "birthDate": "1991-02-27",
+                  "familyName": "Strickland",
+                  "fightingStyle": "MMA",
+                  "odds": "-134"
+                },
+                "blue": {
+                  "name": "Nassourdine Imavov",
+                  "rank": "3",
+                  "profileUrl": "https://www.ufc.com/athlete/nassourdine-imavov",
+                  "country": "France",
+                  "countryCode": "FR",
+                  "sourceOdds": null,
+                  "record": "17-4-0",
+                  "birthDate": "1996-03-01",
+                  "familyName": "Imavov",
+                  "fightingStyle": "Striker",
+                  "odds": "+108"
+                },
+                "oddsHistory": [
+                  {
+                    "checkedAt": "2026-12-15T01:55:52.952Z",
+                    "eventName": "UFC 337: Strickland vs Imavov",
+                    "sourceUrl": "https://www.bestfightodds.com/events/ufc-4504",
+                    "odds": {
+                      "sean strickland": "-134",
+                      "nassourdine imavov": "+108"
+                    },
+                    "names": {
+                      "sean strickland": "Sean Strickland",
+                      "nassourdine imavov": "Nassourdine Imavov"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "13319",
+                "weightClass": "Welterweight Bout",
+                "red": {
+                  "name": "Jorge Masvidal",
+                  "rank": null,
+                  "profileUrl": "https://www.ufc.com/athlete/jorge-masvidal",
+                  "country": "United States",
+                  "countryCode": "US",
+                  "sourceOdds": null,
+                  "record": "35-17-0",
+                  "birthDate": "1984-11-12",
+                  "familyName": "Masvidal",
+                  "fightingStyle": "Boxer",
+                  "odds": "+138"
+                },
+                "blue": {
+                  "name": "Mike Perry",
+                  "rank": null,
+                  "profileUrl": "https://www.ufc.com/athlete/mike-perry",
+                  "country": "United States",
+                  "countryCode": "US",
+                  "sourceOdds": null,
+                  "record": "14-8-0",
+                  "birthDate": "1991-09-15",
+                  "familyName": "Perry",
+                  "fightingStyle": "Striker",
+                  "odds": "-175"
+                },
+                "oddsHistory": [
+                  {
+                    "checkedAt": "2026-12-15T01:55:52.952Z",
+                    "eventName": "UFC 337: Strickland vs Imavov",
+                    "sourceUrl": "https://www.bestfightodds.com/events/ufc-4504",
+                    "odds": {
+                      "jorge masvidal": "+138",
+                      "mike perry": "-175"
+                    },
+                    "names": {
+                      "jorge masvidal": "Jorge Masvidal",
+                      "mike perry": "Mike Perry"
+                    }
+                  }
+                ]
+              }
+            ]
           }
         ],
         "sourceStatus": "scheduled",
         "cancelledBouts": []
       },
-      "status": "scheduled",
+      "status": "rescheduled",
       "firstSeenAt": "2026-11-20T15:31:40.369Z",
-      "lastSeenAt": "2026-12-11T23:37:49.981Z",
-      "previousStart": null,
+      "lastSeenAt": "2026-12-15T01:55:52.952Z",
+      "previousStart": "2027-02-20T20:00:00.000Z",
       "missingChecks": 0
     },
     "ufc-fight-night-february-27-2027": {
@@ -19595,7 +19671,7 @@
       },
       "status": "scheduled",
       "firstSeenAt": "2026-12-07T19:44:31.888Z",
-      "lastSeenAt": "2026-12-11T23:37:49.981Z",
+      "lastSeenAt": "2026-12-15T01:55:52.952Z",
       "previousStart": null,
       "missingChecks": 0
     },
@@ -19631,7 +19707,7 @@
       },
       "status": "scheduled",
       "firstSeenAt": "2026-12-09T21:09:48.773Z",
-      "lastSeenAt": "2026-12-11T23:37:49.981Z",
+      "lastSeenAt": "2026-12-15T01:55:52.952Z",
       "previousStart": null,
       "missingChecks": 0
     }

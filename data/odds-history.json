@@ -1,5 +1,5 @@
 {
-  "lastCheckedAt": "2026-12-11T23:37:49.981Z",
+  "lastCheckedAt": "2026-12-15T01:55:52.952Z",
   "fights": {
     "ufc-fight-night-september-12-2026::edgar chairez--tim elliott": [
       {
@@ -3385,6 +3385,19 @@
           "joshua van": "Joshua Van",
           "manel kape": "Manel Kape"
         }
+      },
+      {
+        "checkedAt": "2026-12-15T01:55:52.952Z",
+        "eventName": "UFC 336: Van vs Kape",
+        "sourceUrl": "https://www.bestfightodds.com/events/future-events-197",
+        "odds": {
+          "joshua van": "-125",
+          "manel kape": "+108"
+        },
+        "names": {
+          "joshua van": "Joshua Van",
+          "manel kape": "Manel Kape"
+        }
       }
     ],
     "ufc-336::carlos prates--michael morales": [
@@ -6122,6 +6135,36 @@
         "names": {
           "king green": "King Green",
           "jared gordon": "Jared Gordon"
+        }
+      }
+    ],
+    "ufc-337::nassourdine imavov--sean strickland": [
+      {
+        "checkedAt": "2026-12-15T01:55:52.952Z",
+        "eventName": "UFC 337: Strickland vs Imavov",
+        "sourceUrl": "https://www.bestfightodds.com/events/ufc-4504",
+        "odds": {
+          "sean strickland": "-134",
+          "nassourdine imavov": "+108"
+        },
+        "names": {
+          "sean strickland": "Sean Strickland",
+          "nassourdine imavov": "Nassourdine Imavov"
+        }
+      }
+    ],
+    "ufc-337::jorge masvidal--mike perry": [
+      {
+        "checkedAt": "2026-12-15T01:55:52.952Z",
+        "eventName": "UFC 337: Strickland vs Imavov",
+        "sourceUrl": "https://www.bestfightodds.com/events/ufc-4504",
+        "odds": {
+          "jorge masvidal": "+138",
+          "mike perry": "-175"
+        },
+        "names": {
+          "jorge masvidal": "Jorge Masvidal",
+          "mike perry": "Mike Perry"
         }
       }
     ]

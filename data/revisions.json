@@ -1,24 +1,6 @@
 {
   "schemaVersion": 1,
   "events": {
-    "ufc:split:ufc-330:early-prelims": {
-      "hash": "dcf654ffab9a31836f5d03a2a09d196c6c16a9d775d4497b75aa0ccb3fc58a04",
-      "sequence": 2,
-      "createdAt": "2026-09-13T14:45:07.860Z",
-      "lastModified": "2026-09-13T16:22:42.553Z"
-    },
-    "ufc:split:ufc-330:prelims": {
-      "hash": "127982f9ff62161ae58e7bf5bbbcbe3ef6223c6a880ec493480e57f3c9f6ac26",
-      "sequence": 2,
-      "createdAt": "2026-09-13T14:45:07.860Z",
-      "lastModified": "2026-09-13T16:22:42.553Z"
-    },
-    "ufc:split:ufc-330:main-card": {
-      "hash": "223f56473cac0f5c5349ca0dd7aff757d62a45ccecad05b5c1a4251d9939d652",
-      "sequence": 2,
-      "createdAt": "2026-09-13T14:45:07.860Z",
-      "lastModified": "2026-09-13T16:22:42.553Z"
-    },
     "ufc:split:ufc-fight-night-august-22-2026:prelims": {
       "hash": "81fd30886350a77f3afd772be09d7f9362b48b36b4050f2a40f79fbaca6b52f3",
       "sequence": 2,
@@ -222,12 +204,6 @@
       "sequence": 20,
       "createdAt": "2026-09-13T14:45:07.860Z",
       "lastModified": "2026-12-11T23:37:49.981Z"
-    },
-    "ufc:combined:ufc-330": {
-      "hash": "2e577b275dd3c4950fcaf5d16bb74cc3655c322202ab611c7f94b8fc86e6d128",
-      "sequence": 2,
-      "createdAt": "2026-09-13T14:45:07.860Z",
-      "lastModified": "2026-09-13T16:22:42.553Z"
     },
     "ufc:combined:ufc-fight-night-august-22-2026": {
       "hash": "f9598382109f483452ae9f6240af361d2ba57b92b6448d0c11de7700955f124a",
@@ -638,10 +614,10 @@
       "lastModified": "2026-12-03T07:32:27.666Z"
     },
     "one:6a968d70687675b16b9f8e3f": {
-      "hash": "a1a42567d2f39e8448fe3c941aa9f82d540e45003355b77e0a48de49e2818d83",
-      "sequence": 4,
+      "hash": "be43151e20c26787e1755d467b9f2b7732fb1ec12140646c777a55fab801564b",
+      "sequence": 5,
       "createdAt": "2026-09-13T14:45:07.860Z",
-      "lastModified": "2026-11-13T14:39:03.976Z"
+      "lastModified": "2026-12-15T01:55:52.952Z"
     },
     "rizin:17813447": {
       "hash": "2582ee04e1fb9a4ad9bda9b47e69a44ef1f1af06207725b5e80110021efb116b",
@@ -877,30 +853,6 @@
       "createdAt": "2026-10-05T14:47:16.208Z",
       "lastModified": "2026-10-05T14:47:16.208Z"
     },
-    "ufc:fight:ufc-335-fight-13207@ufc-detailed-calendar": {
-      "hash": "5867b413cc491c15fbbd890f09684fb905b4290043541ef2a3a56d36d9956713",
-      "sequence": 10,
-      "createdAt": "2026-10-07T13:30:00.229Z",
-      "lastModified": "2026-12-11T23:37:49.981Z"
-    },
-    "ufc:fight:ufc-335-fight-13208@ufc-detailed-calendar": {
-      "hash": "a6259d5e87e73c42abaee20d881641920c7fed914628df1b9c08bf97da844576",
-      "sequence": 13,
-      "createdAt": "2026-10-07T13:30:00.229Z",
-      "lastModified": "2026-12-11T23:37:49.981Z"
-    },
-    "ufc:fight:ufc-335-fight-13219@ufc-detailed-calendar": {
-      "hash": "92548f47e3c37d65cc4b600c38fed38282a3d7fbbcc534030cede7bd5c4b5483",
-      "sequence": 5,
-      "createdAt": "2026-10-14T11:58:30.931Z",
-      "lastModified": "2026-12-07T19:44:31.888Z"
-    },
-    "ufc:fight:ufc-335-fight-13223@ufc-detailed-calendar": {
-      "hash": "b23e16a6da4e469dd478ff5d690029663e67a3fc6032b5f1ee8d0398ca7bff96",
-      "sequence": 7,
-      "createdAt": "2026-10-16T11:29:42.405Z",
-      "lastModified": "2026-12-11T23:37:49.981Z"
-    },
     "pfl:pfl-africa-kigali-2026": {
       "hash": "4ef231685cd4423cafadb9bdd035fe41559cba7ce143601c2500b98d84be88af",
       "sequence": 6,
@@ -908,58 +860,58 @@
       "lastModified": "2026-12-11T23:37:49.981Z"
     },
     "ufc:split:ufc-336:prelims": {
-      "hash": "76f449f3cfa5de5798923a41d1cf3dbbf907fbf8fa69968370b308453747ae9e",
-      "sequence": 2,
+      "hash": "3568af223e68bb4f4680b51104fdab6d453904229b08767ba9d827b663a3bd4f",
+      "sequence": 3,
       "createdAt": "2026-10-21T11:55:56.716Z",
-      "lastModified": "2026-10-30T13:00:53.522Z"
+      "lastModified": "2026-12-15T01:55:52.952Z"
     },
     "ufc:split:ufc-336:main-card": {
-      "hash": "a502ff16daa2d1a69e3d77db9d1784859a7f6b5c6230a13c9417a556b94d4940",
-      "sequence": 8,
+      "hash": "54f080a047ee0a095fddf228347f2d6bed77e4bb268f19648848b23dadc9abff",
+      "sequence": 9,
       "createdAt": "2026-10-21T11:55:56.716Z",
-      "lastModified": "2026-11-30T19:21:12.228Z"
+      "lastModified": "2026-12-15T01:55:52.952Z"
     },
     "ufc:combined:ufc-336": {
-      "hash": "fd9e659a44fa8c52169b16051a95c61baec8b31408c8b57c113031f8ebe4d802",
-      "sequence": 8,
+      "hash": "77179eb7264feee61dfbc9c9cc19a167d8b6bce3440e53465ecac6c0a3fcc327",
+      "sequence": 9,
       "createdAt": "2026-10-21T11:55:56.716Z",
-      "lastModified": "2026-11-30T19:21:12.228Z"
+      "lastModified": "2026-12-15T01:55:52.952Z"
     },
     "ufc:fight:ufc-336-fight-13231@ufc-detailed-calendar": {
-      "hash": "01b0451b8670b991f398f5bd1cb301e4890a29199ac157e2ccc121c6d5091687",
-      "sequence": 5,
+      "hash": "6b07ddae48f9a6cdf1a35709e642bb1e0cf35a4ec49ad293501c5bb5b0ba1516",
+      "sequence": 6,
       "createdAt": "2026-10-28T13:01:15.055Z",
-      "lastModified": "2026-11-30T19:21:12.228Z"
+      "lastModified": "2026-12-15T01:55:52.952Z"
     },
     "ufc:fight:ufc-336-fight-13232@ufc-detailed-calendar": {
-      "hash": "d71d4ad0eef69ff2281353d44069335ff932302bc590601c11eda74ef8e862c8",
-      "sequence": 5,
+      "hash": "c32b6c9c722bbef06602623d99754a9acdae710edd475fb46ae04a99aa517174",
+      "sequence": 6,
       "createdAt": "2026-10-28T13:01:15.055Z",
-      "lastModified": "2026-11-25T17:18:01.789Z"
+      "lastModified": "2026-12-15T01:55:52.952Z"
     },
     "ufc:split:ufc-fight-night-january-16-2027:prelims": {
-      "hash": "df77d78a524d0e216124647eb3f306b34c541315e819a43e15f76e01c5d9cf81",
-      "sequence": 1,
+      "hash": "30c1786291d6b79d8d6cdd2fbf119805be290002358310fd6de092ae5e5f4d85",
+      "sequence": 2,
       "createdAt": "2026-10-30T13:00:53.522Z",
-      "lastModified": "2026-11-16T15:53:09.022Z"
+      "lastModified": "2026-12-15T01:55:52.952Z"
     },
     "ufc:split:ufc-fight-night-january-16-2027:main-card": {
-      "hash": "c0b45f4c2d2440333e06de37eb752b9fd81d18e44f81f8ae27697a56c2beda11",
-      "sequence": 4,
+      "hash": "58567b6666c4941bc107c82fe4e8b9fa0092fcf63724e90b7aff6f817fd63610",
+      "sequence": 5,
       "createdAt": "2026-10-30T13:00:53.522Z",
-      "lastModified": "2026-11-25T17:18:01.789Z"
+      "lastModified": "2026-12-15T01:55:52.952Z"
     },
     "ufc:split:ufc-336:early-prelims": {
-      "hash": "56c45760aad7cdc0363e9c032c7ac402e0421245ca38c8a7dec467c5ca9b13df",
-      "sequence": 0,
+      "hash": "e970c63a71567d8291c72c1ab4acbf95036cf465131201bb6b856ca3a6fce549",
+      "sequence": 1,
       "createdAt": "2026-10-30T13:00:53.522Z",
-      "lastModified": "2026-10-30T13:00:53.522Z"
+      "lastModified": "2026-12-15T01:55:52.952Z"
     },
     "ufc:combined:ufc-fight-night-january-16-2027": {
-      "hash": "002eb9e8f5b910ce305fccc6a4d124db25e421dd183ca5344eb2f302a839aff2",
-      "sequence": 4,
+      "hash": "1d7811388b501532ab68af9764085e2ee405b6847da146ffab45199f9145ef91",
+      "sequence": 5,
       "createdAt": "2026-10-30T13:00:53.522Z",
-      "lastModified": "2026-11-25T17:18:01.789Z"
+      "lastModified": "2026-12-15T01:55:52.952Z"
     },
     "ufc:fight:ufc-fight-night-february-06-2027-fight-13240@ufc-detailed-calendar": {
       "hash": "330fe7d52c249b7ff403cb19a9f61c6fbb534280f92d9a4f281a7c2463cdc718",
@@ -1124,22 +1076,22 @@
       "lastModified": "2026-12-09T21:09:48.773Z"
     },
     "ufc:fight:ufc-fight-night-january-16-2027-fight-13266@ufc-detailed-calendar": {
-      "hash": "0924046d7ecd6e57daeb09ae87169612b2ba8710bf91d6bda66d660733c9f424",
-      "sequence": 1,
+      "hash": "db52944d3f2ef0343c4fb082684ff53e6491d67de67bb558de73c220eb6b1b56",
+      "sequence": 2,
       "createdAt": "2026-11-16T15:53:09.022Z",
-      "lastModified": "2026-11-20T15:31:40.369Z"
+      "lastModified": "2026-12-15T01:55:52.952Z"
     },
     "ufc:fight:ufc-fight-night-january-16-2027-fight-13267@ufc-detailed-calendar": {
-      "hash": "d54636d579881c8c2cbf1ba6179e58293adc3d92c1c419fb36f237fc687417b0",
-      "sequence": 1,
+      "hash": "baa397e7feb54116b4a09a9b63231d97b3e0c332a042a5165bf38f26c586fbfc",
+      "sequence": 2,
       "createdAt": "2026-11-16T15:53:09.022Z",
-      "lastModified": "2026-11-20T15:31:40.369Z"
+      "lastModified": "2026-12-15T01:55:52.952Z"
     },
     "ufc:fight:ufc-fight-night-january-16-2027-fight-13268@ufc-detailed-calendar": {
-      "hash": "451292ea95c77ada6c9e1a05637312e2c3195b2e764968a8318d124c44917db0",
-      "sequence": 1,
+      "hash": "cbb509b59ae1ccdaef74bfd04128b8f202bd17e2e753836e145850a5e20ff0f1",
+      "sequence": 2,
       "createdAt": "2026-11-16T15:53:09.022Z",
-      "lastModified": "2026-11-20T15:31:40.369Z"
+      "lastModified": "2026-12-15T01:55:52.952Z"
     },
     "ufc:fight:ufc-fight-night-january-23-2027-fight-13265@ufc-detailed-calendar": {
       "hash": "4832e56c8a2110f0639017a93223bd790f41f4b4ad5c15119bb4e442af91a329",
@@ -1153,12 +1105,6 @@
       "createdAt": "2026-11-16T15:53:09.022Z",
       "lastModified": "2026-12-09T21:09:48.773Z"
     },
-    "ufc:fight:ufc-335-fight-13269@ufc-detailed-calendar": {
-      "hash": "0948203090fdc007fbcb8c02d3e3f06fabb00279f00aaa7696bc527104df9d39",
-      "sequence": 5,
-      "createdAt": "2026-11-18T15:44:08.790Z",
-      "lastModified": "2026-12-09T21:09:48.773Z"
-    },
     "one:691962b41a5f7bbe93610ca2": {
       "hash": "f120da1ded41f80a4176a78d867e35ea502792f83b58a2837e297fcc295a4c78",
       "sequence": 2,
@@ -1166,40 +1112,40 @@
       "lastModified": "2026-11-25T17:18:01.789Z"
     },
     "ufc:split:ufc-337:prelims": {
-      "hash": "2c34d163f57aefcecbf5617cf5a8e22f90fa58e63f72d3eacd86d0b7f75752d7",
-      "sequence": 0,
+      "hash": "8041df7d8370aa6e23a11dcabd179afa20410ba525b56b6806d16cdab7d92f8b",
+      "sequence": 1,
       "createdAt": "2026-11-20T15:31:40.369Z",
-      "lastModified": "2026-11-20T15:31:40.369Z"
+      "lastModified": "2026-12-15T01:55:52.952Z"
     },
     "ufc:split:ufc-337:main-card": {
-      "hash": "5b9e88363505cc0e4b65167a3d917421066867df2994b75a1ad01a609d4be83d",
-      "sequence": 0,
+      "hash": "eabe184631b82e4c37b17ff1b2da229c143c4fe3f7ba91bb3d566e1466e5caa3",
+      "sequence": 1,
       "createdAt": "2026-11-20T15:31:40.369Z",
-      "lastModified": "2026-11-20T15:31:40.369Z"
+      "lastModified": "2026-12-15T01:55:52.952Z"
     },
     "ufc:combined:ufc-337": {
-      "hash": "c0ae880b58ea80acaab7ab070c5d0c0b098ba4aeef2d0f0bbeeeda5f95d5175c",
-      "sequence": 0,
+      "hash": "4668c0379e7bdea91aae18a9bb817c74821a483f16ab9fe2c3224e1715fdb182",
+      "sequence": 1,
       "createdAt": "2026-11-20T15:31:40.369Z",
-      "lastModified": "2026-11-20T15:31:40.369Z"
+      "lastModified": "2026-12-15T01:55:52.952Z"
     },
     "ufc:fight:ufc-336-fight-13271@ufc-detailed-calendar": {
-      "hash": "b1a815af2626e4685fa8d41e613bd0195e8e89618e6eecf6038b4c93422c68f7",
-      "sequence": 1,
+      "hash": "9ddbc224c3d66d50d5c0aea94edf338df1ec5ebc532ecef3e62de62a68502838",
+      "sequence": 2,
       "createdAt": "2026-11-20T15:31:40.369Z",
-      "lastModified": "2026-11-25T17:18:01.789Z"
+      "lastModified": "2026-12-15T01:55:52.952Z"
     },
     "ufc:fight:ufc-336-fight-13272@ufc-detailed-calendar": {
-      "hash": "2c4f99ab852df9ce086d3dd74165f8e8ea89478bebc4d2f5f68bcaf02faed69d",
-      "sequence": 1,
+      "hash": "916965fc80cc354078f961c80ade2c71b8a9db72cf1a64ec30e32a10672f4746",
+      "sequence": 2,
       "createdAt": "2026-11-20T15:31:40.369Z",
-      "lastModified": "2026-11-25T17:18:01.789Z"
+      "lastModified": "2026-12-15T01:55:52.952Z"
     },
     "ufc:fight:ufc-336-fight-13273@ufc-detailed-calendar": {
-      "hash": "d1678b35313645452c37bf0a08d75a6b2d2367d59ba4d11c557e0c363a3b7a95",
-      "sequence": 1,
+      "hash": "1b044d127537fd2c04bfc67f85e28c2ab8d96dc545686cfbba199c71591f9d07",
+      "sequence": 2,
       "createdAt": "2026-11-20T15:31:40.369Z",
-      "lastModified": "2026-11-25T17:18:01.789Z"
+      "lastModified": "2026-12-15T01:55:52.952Z"
     },
     "ufc:fight:ufc-fight-night-february-06-2027-fight-13275@ufc-detailed-calendar": {
       "hash": "d4cf7e287281ba37b1536713ef6c471ce9d180d4f0e562664cf2b6c2c1f0876b",
@@ -1212,30 +1158,6 @@
       "sequence": 1,
       "createdAt": "2026-11-27T16:44:11.269Z",
       "lastModified": "2026-11-30T19:21:12.228Z"
-    },
-    "ufc:fight:ufc-335-fight-13288@ufc-detailed-calendar": {
-      "hash": "62738cb1b2c66a045220a8a02badff28bee19baafa23715c7ed6845ce4f42bd5",
-      "sequence": 4,
-      "createdAt": "2026-11-30T19:21:12.228Z",
-      "lastModified": "2026-12-11T23:37:49.981Z"
-    },
-    "ufc:fight:ufc-335-fight-13289@ufc-detailed-calendar": {
-      "hash": "c0fc2e27eda11fc879feb7faf1ebc6ac0cf807742cc5db30fba0467ffc64f700",
-      "sequence": 4,
-      "createdAt": "2026-11-30T19:21:12.228Z",
-      "lastModified": "2026-12-11T23:37:49.981Z"
-    },
-    "ufc:fight:ufc-335-fight-13305@ufc-detailed-calendar": {
-      "hash": "d6205a65e43e629b732600c16f54ef33c7c5bbf24d8732df64cca4282520804c",
-      "sequence": 4,
-      "createdAt": "2026-12-03T07:32:27.666Z",
-      "lastModified": "2026-12-11T23:37:49.981Z"
-    },
-    "ufc:fight:ufc-335-fight-13306@ufc-detailed-calendar": {
-      "hash": "606651d9c05879fe1622eb535c52ab41711ee34b3c13c256cc6f06d36e476865",
-      "sequence": 4,
-      "createdAt": "2026-12-03T07:32:27.666Z",
-      "lastModified": "2026-12-11T23:37:49.981Z"
     },
     "ufc:fight:ufc-fight-night-january-23-2027-fight-13294@ufc-detailed-calendar": {
       "hash": "49cf789c5c7c909ec28cacd44fa8480f49efe52f5675db807bb00bddd94570e7",
@@ -1298,40 +1220,34 @@
       "lastModified": "2026-12-03T07:32:27.666Z"
     },
     "ufc:fight:ufc-336-fight-13290@ufc-detailed-calendar": {
-      "hash": "51da1668558ef05c4840c2b0d9483133d1c94fd8e1189210838e414c4dd4606b",
-      "sequence": 0,
-      "createdAt": "2026-12-03T07:32:27.666Z",
-      "lastModified": "2026-12-03T07:32:27.666Z"
-    },
-    "ufc:fight:ufc-336-fight-13291@ufc-detailed-calendar": {
-      "hash": "5824ac11af2232cc5337164a4cd03eca64f33b6c03914569986b0862cd52da82",
-      "sequence": 0,
-      "createdAt": "2026-12-03T07:32:27.666Z",
-      "lastModified": "2026-12-03T07:32:27.666Z"
-    },
-    "ufc:fight:ufc-336-fight-13292@ufc-detailed-calendar": {
-      "hash": "26303f22dbda07dd43ee854421bd4a4102a40622d3037d65484043cd79d4a73e",
-      "sequence": 0,
-      "createdAt": "2026-12-03T07:32:27.666Z",
-      "lastModified": "2026-12-03T07:32:27.666Z"
-    },
-    "ufc:fight:ufc-336-fight-13293@ufc-detailed-calendar": {
-      "hash": "183b67b57e24b24113e1cb3202cd9324cfd671e9279e1976b69878dd036acdf4",
-      "sequence": 0,
-      "createdAt": "2026-12-03T07:32:27.666Z",
-      "lastModified": "2026-12-03T07:32:27.666Z"
-    },
-    "one:6aec2b96f2afe807f904b2b0": {
-      "hash": "67a1835e59ee0231b915f064d7d9d212a42f5f5a736d64aed77827d845f0d021",
+      "hash": "095d7f04e6b148f71d7cd1673e228c9b640669b61357a88f168d0a6c0df34524",
       "sequence": 1,
       "createdAt": "2026-12-03T07:32:27.666Z",
-      "lastModified": "2026-12-04T14:56:01.423Z"
+      "lastModified": "2026-12-15T01:55:52.952Z"
     },
-    "ufc:fight:ufc-335-fight-13308@ufc-detailed-calendar": {
-      "hash": "60e3b0e8056df0bd235e7d1847b8646ba18eed8e0deeacab96478e56cea5b022",
-      "sequence": 3,
-      "createdAt": "2026-12-04T14:56:01.423Z",
-      "lastModified": "2026-12-11T23:37:49.981Z"
+    "ufc:fight:ufc-336-fight-13291@ufc-detailed-calendar": {
+      "hash": "235a92b00c5dd80030cd234b55377584a60aca4af5450569250f7c07d2ebfedc",
+      "sequence": 1,
+      "createdAt": "2026-12-03T07:32:27.666Z",
+      "lastModified": "2026-12-15T01:55:52.952Z"
+    },
+    "ufc:fight:ufc-336-fight-13292@ufc-detailed-calendar": {
+      "hash": "5afcaef1e025b63d46ff39d0bb09b4aa1f54dbea0032cea14add7f3a26fc648d",
+      "sequence": 1,
+      "createdAt": "2026-12-03T07:32:27.666Z",
+      "lastModified": "2026-12-15T01:55:52.952Z"
+    },
+    "ufc:fight:ufc-336-fight-13293@ufc-detailed-calendar": {
+      "hash": "7ab812c46e0e925239da102853d42e3e0d098a1c99f7b77f5fc5472434730cdf",
+      "sequence": 1,
+      "createdAt": "2026-12-03T07:32:27.666Z",
+      "lastModified": "2026-12-15T01:55:52.952Z"
+    },
+    "one:6aec2b96f2afe807f904b2b0": {
+      "hash": "d8d348a8b1041cb168640b9015f2b9cbc1ef35d89170750e20205f76c5ee3f8e",
+      "sequence": 2,
+      "createdAt": "2026-12-03T07:32:27.666Z",
+      "lastModified": "2026-12-15T01:55:52.952Z"
     },
     "ufc:split:ufc-fight-night-february-27-2027:prelims": {
       "hash": "9e92b15acc3680796c9d93c4b7118c03a354094bb7984970144e9d6ce8ab4f2f",
@@ -1351,203 +1267,59 @@
       "createdAt": "2026-12-07T19:44:31.888Z",
       "lastModified": "2026-12-07T19:44:31.888Z"
     },
-    "ufc:fight:ufc-335-fight-13309@ufc-detailed-calendar": {
-      "hash": "fd89aaa11fba2188efd3d845667e2379edaad49bef896418f941d3c21904cdef",
-      "sequence": 2,
-      "createdAt": "2026-12-07T19:44:31.888Z",
-      "lastModified": "2026-12-11T23:37:49.981Z"
-    },
     "ufc:fight:ufc-fight-night-january-16-2027-fight-13276@ufc-detailed-calendar": {
-      "hash": "c489219724ae30b6e755ecc6e301ad825ad974421052225f6d49ee6909bd4075",
-      "sequence": 0,
+      "hash": "4a9af5683317e3acc71b585ef2460be8af35f1ac7b43d3970f65cb4be8f1879b",
+      "sequence": 1,
       "createdAt": "2026-12-07T19:44:31.888Z",
-      "lastModified": "2026-12-07T19:44:31.888Z"
+      "lastModified": "2026-12-15T01:55:52.952Z"
     },
     "ufc:fight:ufc-fight-night-january-16-2027-fight-13277@ufc-detailed-calendar": {
-      "hash": "5d50a3dd7565f6a5bace549183167a6c77668ba6e2e5832ee4e8798544fdf804",
-      "sequence": 0,
+      "hash": "e31c33545fda1543aaf66b955ec25a511b0b37b169b12c8f6f1daf99d1dc9b57",
+      "sequence": 1,
       "createdAt": "2026-12-07T19:44:31.888Z",
-      "lastModified": "2026-12-07T19:44:31.888Z"
+      "lastModified": "2026-12-15T01:55:52.952Z"
     },
     "ufc:fight:ufc-fight-night-january-16-2027-fight-13278@ufc-detailed-calendar": {
-      "hash": "83a1e5a8954f253cdd8910b1b3a2739da0e1318ae8774dc4ff9b4a704bf9baf5",
-      "sequence": 0,
+      "hash": "9aa8f9d52e635a62caeabe0c47c985985b5b8742f0c6184f2fc503fff99a502c",
+      "sequence": 1,
       "createdAt": "2026-12-07T19:44:31.888Z",
-      "lastModified": "2026-12-07T19:44:31.888Z"
+      "lastModified": "2026-12-15T01:55:52.952Z"
     },
     "ufc:fight:ufc-fight-night-january-16-2027-fight-13279@ufc-detailed-calendar": {
-      "hash": "5459515d7a03d2f95c0157ff57e1560afb661d323788b5bcbe3fecc06e55428c",
-      "sequence": 0,
+      "hash": "7a629ad25c88979dca9257b0e4b4488d505d3a041901e293c78e9c49926b8b76",
+      "sequence": 1,
       "createdAt": "2026-12-07T19:44:31.888Z",
-      "lastModified": "2026-12-07T19:44:31.888Z"
+      "lastModified": "2026-12-15T01:55:52.952Z"
     },
     "ufc:fight:ufc-fight-night-january-16-2027-fight-13280@ufc-detailed-calendar": {
-      "hash": "102421e965e5808c0c05b4a79b1678c48fc1e5961ed93c9afcfe68be46d5565b",
-      "sequence": 0,
+      "hash": "66ba2412b3a0c11979a481688519bb412b29df5035c267b63d7e2d596a698f5e",
+      "sequence": 1,
       "createdAt": "2026-12-07T19:44:31.888Z",
-      "lastModified": "2026-12-07T19:44:31.888Z"
+      "lastModified": "2026-12-15T01:55:52.952Z"
     },
     "ufc:fight:ufc-fight-night-january-16-2027-fight-13281@ufc-detailed-calendar": {
-      "hash": "5e5b7929d90da4763558bdf31f4fbabad8ed192974908bfdcb0f7dc17cd6dbd3",
-      "sequence": 0,
+      "hash": "2c9717f99218585da00d21b988d3cb4744afc41ef598d24b45eeec9b0fda5f9a",
+      "sequence": 1,
       "createdAt": "2026-12-07T19:44:31.888Z",
-      "lastModified": "2026-12-07T19:44:31.888Z"
+      "lastModified": "2026-12-15T01:55:52.952Z"
     },
     "ufc:fight:ufc-fight-night-january-16-2027-fight-13282@ufc-detailed-calendar": {
-      "hash": "39fbfd9f4d397a0772abb9bcf8fb46f7d07db37c66cc737a6776de9b0fdaef12",
-      "sequence": 0,
+      "hash": "4ae1b97a7d976da2d618c074f930647d2a25d8bd3e863e1c0d13695b7c0a6259",
+      "sequence": 1,
       "createdAt": "2026-12-07T19:44:31.888Z",
-      "lastModified": "2026-12-07T19:44:31.888Z"
+      "lastModified": "2026-12-15T01:55:52.952Z"
     },
     "ufc:fight:ufc-fight-night-january-16-2027-fight-13283@ufc-detailed-calendar": {
-      "hash": "01838e8bfb041b84b62a758f887a150fbe0c57670d4f26836ab25c707dca9ced",
-      "sequence": 0,
+      "hash": "8246acaa1a134618997b6c74785fadd66f8cc86c4ae5a379ed92a53e9cbe6694",
+      "sequence": 1,
       "createdAt": "2026-12-07T19:44:31.888Z",
-      "lastModified": "2026-12-07T19:44:31.888Z"
+      "lastModified": "2026-12-15T01:55:52.952Z"
     },
     "ufc:fight:ufc-fight-night-january-16-2027-fight-13284@ufc-detailed-calendar": {
-      "hash": "982a2eebf1cf6429394acf5b29888cfc7bbca1677ba5758041ad65d9e3cf7bf6",
-      "sequence": 0,
+      "hash": "93b2bd699f42b0562b2fbd700f7d73cec0dbcacee822c8fb3bea91159e9c519e",
+      "sequence": 1,
       "createdAt": "2026-12-07T19:44:31.888Z",
-      "lastModified": "2026-12-07T19:44:31.888Z"
-    },
-    "ufc:fight:ufc-fight-night-january-16-2027-fight-13285@ufc-detailed-calendar": {
-      "hash": "511c75a03bcec1796ac8a822f36f0aa812c50709dda89976dbf9addbc205acb6",
-      "sequence": 0,
-      "createdAt": "2026-12-07T19:44:31.888Z",
-      "lastModified": "2026-12-07T19:44:31.888Z"
-    },
-    "ufc:split:ufc-fight-night-may-16-2026:prelims": {
-      "hash": "a86f4fd2d6c58c048ec77cf8e97e5f44c05512a77174a016898dd685df1c5116",
-      "sequence": 0,
-      "createdAt": "2026-12-09T21:09:48.773Z",
-      "lastModified": "2026-12-09T21:09:48.773Z"
-    },
-    "ufc:split:ufc-fight-night-may-16-2026:main-card": {
-      "hash": "30d749c91630dfc1b054d9d6b67d15b5d0ee5b7bfbfa4680d2f6e38c48b60bed",
-      "sequence": 0,
-      "createdAt": "2026-12-09T21:09:48.773Z",
-      "lastModified": "2026-12-09T21:09:48.773Z"
-    },
-    "ufc:split:ufc-fight-night-may-30-2026:prelims": {
-      "hash": "6227110116474f5a222df474e3151f14328f11be537c82c166c8d923f307b6ec",
-      "sequence": 0,
-      "createdAt": "2026-12-09T21:09:48.773Z",
-      "lastModified": "2026-12-09T21:09:48.773Z"
-    },
-    "ufc:split:ufc-fight-night-may-30-2026:main-card": {
-      "hash": "c082fc3fdd633d587ced67e86aabaf5927da9ce60fe3d932be0eb6bc27843808",
-      "sequence": 0,
-      "createdAt": "2026-12-09T21:09:48.773Z",
-      "lastModified": "2026-12-09T21:09:48.773Z"
-    },
-    "ufc:split:ufc-fight-night-june-06-2026:prelims": {
-      "hash": "e90de78f83fca8f0058a9235657c731c90f5510e4938ea4c002597d4b5f12276",
-      "sequence": 0,
-      "createdAt": "2026-12-09T21:09:48.773Z",
-      "lastModified": "2026-12-09T21:09:48.773Z"
-    },
-    "ufc:split:ufc-fight-night-june-06-2026:main-card": {
-      "hash": "9cde2091f2b054edc60128e3527d4f5c8734ee8682ab40f8573e5969a586995f",
-      "sequence": 0,
-      "createdAt": "2026-12-09T21:09:48.773Z",
-      "lastModified": "2026-12-09T21:09:48.773Z"
-    },
-    "ufc:split:ufc-freedom-250:main-card": {
-      "hash": "e5e57ae1740daedc3df03b6a14ba47e5fc433921491e8d83b8951ae58f52aa94",
-      "sequence": 0,
-      "createdAt": "2026-12-09T21:09:48.773Z",
-      "lastModified": "2026-12-09T21:09:48.773Z"
-    },
-    "ufc:split:ufc-fight-night-june-20-2026:prelims": {
-      "hash": "f2343c19a1114bfb4543e1fae9fe7c893b8236c2f2344a0ad1fe226e9a0df0e3",
-      "sequence": 0,
-      "createdAt": "2026-12-09T21:09:48.773Z",
-      "lastModified": "2026-12-09T21:09:48.773Z"
-    },
-    "ufc:split:ufc-fight-night-june-20-2026:main-card": {
-      "hash": "8ffc95f0ce89ddb7458524b97acc8aa041ffb797f60280843e8e8c54e1c80c38",
-      "sequence": 0,
-      "createdAt": "2026-12-09T21:09:48.773Z",
-      "lastModified": "2026-12-09T21:09:48.773Z"
-    },
-    "ufc:split:ufc-fight-night-june-27-2026:prelims": {
-      "hash": "285c8d456a1f9efc478566595048430aa2468a6d6a2c53b9ed2885366d4350af",
-      "sequence": 0,
-      "createdAt": "2026-12-09T21:09:48.773Z",
-      "lastModified": "2026-12-09T21:09:48.773Z"
-    },
-    "ufc:split:ufc-fight-night-june-27-2026:main-card": {
-      "hash": "af067b4f68af6dcbc0c130bdc285bbdc8835583c5459750645ecc4ed604858b4",
-      "sequence": 0,
-      "createdAt": "2026-12-09T21:09:48.773Z",
-      "lastModified": "2026-12-09T21:09:48.773Z"
-    },
-    "ufc:split:ufc-329:early-prelims": {
-      "hash": "7ef2a52699de5c5ea604c2e4dfa29761eeacc9808984be5b4dffb15e72bf0469",
-      "sequence": 0,
-      "createdAt": "2026-12-09T21:09:48.773Z",
-      "lastModified": "2026-12-09T21:09:48.773Z"
-    },
-    "ufc:split:ufc-329:prelims": {
-      "hash": "665b877fcc5aab76684c02029cb3b9a00ec834750025cd0a319983b41a97961b",
-      "sequence": 0,
-      "createdAt": "2026-12-09T21:09:48.773Z",
-      "lastModified": "2026-12-09T21:09:48.773Z"
-    },
-    "ufc:split:ufc-329:main-card": {
-      "hash": "1a79261fb55cb6334bd0e9cfbde9b38fd4c7b1e2a9a4987afe12be52b018fdca",
-      "sequence": 0,
-      "createdAt": "2026-12-09T21:09:48.773Z",
-      "lastModified": "2026-12-09T21:09:48.773Z"
-    },
-    "ufc:split:ufc-fight-night-july-18-2026:prelims": {
-      "hash": "8ff905613bf4d711876aa3ddd114c6a124055c9d759c1a903e4f2996e8bc7b09",
-      "sequence": 0,
-      "createdAt": "2026-12-09T21:09:48.773Z",
-      "lastModified": "2026-12-09T21:09:48.773Z"
-    },
-    "ufc:split:ufc-fight-night-july-18-2026:main-card": {
-      "hash": "22086d27b74d1c97a4a2823414b2765089d1e89dd69a5fd2a043f6a4e9cd86ba",
-      "sequence": 0,
-      "createdAt": "2026-12-09T21:09:48.773Z",
-      "lastModified": "2026-12-09T21:09:48.773Z"
-    },
-    "ufc:split:ufc-fight-night-july-25-2026:prelims": {
-      "hash": "e9219eae783bd8576cc9f2350ed18b669353e1a5a33efee71885e1dd6bc1589d",
-      "sequence": 0,
-      "createdAt": "2026-12-09T21:09:48.773Z",
-      "lastModified": "2026-12-09T21:09:48.773Z"
-    },
-    "ufc:split:ufc-fight-night-july-25-2026:main-card": {
-      "hash": "45652d454e879c7b624b20732cc36c1c88e89a86db8b4724b32fec26d8471bc5",
-      "sequence": 0,
-      "createdAt": "2026-12-09T21:09:48.773Z",
-      "lastModified": "2026-12-09T21:09:48.773Z"
-    },
-    "ufc:split:ufc-fight-night-august-01-2026:prelims": {
-      "hash": "f0f1a575e9e4a514b4844d7877521a0ce8cf286a80e097cdee740ff7ba5f3ffe",
-      "sequence": 0,
-      "createdAt": "2026-12-09T21:09:48.773Z",
-      "lastModified": "2026-12-09T21:09:48.773Z"
-    },
-    "ufc:split:ufc-fight-night-august-01-2026:main-card": {
-      "hash": "2f3b7365c2645883d898955f68a84d38958ca0e27a5fc0bda5b3f4425d1d5d2b",
-      "sequence": 0,
-      "createdAt": "2026-12-09T21:09:48.773Z",
-      "lastModified": "2026-12-09T21:09:48.773Z"
-    },
-    "ufc:split:ufc-fight-night-august-08-2026:prelims": {
-      "hash": "477441f2bd373a9a84c2eee6aa0b97fd97191d3b320c90aedc1eb627fe37830e",
-      "sequence": 0,
-      "createdAt": "2026-12-09T21:09:48.773Z",
-      "lastModified": "2026-12-09T21:09:48.773Z"
-    },
-    "ufc:split:ufc-fight-night-august-08-2026:main-card": {
-      "hash": "d8dad8bcbcda30b742ae0dcc3039f893049b7f17fd647e92b995757921c94c6c",
-      "sequence": 0,
-      "createdAt": "2026-12-09T21:09:48.773Z",
-      "lastModified": "2026-12-09T21:09:48.773Z"
+      "lastModified": "2026-12-15T01:55:52.952Z"
     },
     "ufc:split:ufc-fight-night-march-06-2027:prelims": {
       "hash": "3895e76356ce86311c4d6ce192f0e82d133705661ccc6ccb2e91403e3788aeab",
@@ -1561,89 +1333,11 @@
       "createdAt": "2026-12-09T21:09:48.773Z",
       "lastModified": "2026-12-09T21:09:48.773Z"
     },
-    "ufc:combined:ufc-fight-night-may-16-2026": {
-      "hash": "8412a864c0f0861c1e433bbae6c9321a1b7c617921bcaa83e4264dbef680d111",
-      "sequence": 0,
-      "createdAt": "2026-12-09T21:09:48.773Z",
-      "lastModified": "2026-12-09T21:09:48.773Z"
-    },
-    "ufc:combined:ufc-fight-night-may-30-2026": {
-      "hash": "d4bf54d8db055f622817abf3c865a4cb86a196435d7b36d5710c1476b4482710",
-      "sequence": 0,
-      "createdAt": "2026-12-09T21:09:48.773Z",
-      "lastModified": "2026-12-09T21:09:48.773Z"
-    },
-    "ufc:combined:ufc-fight-night-june-06-2026": {
-      "hash": "937bb56dac6fa55b918405ae01aacfc538d7f335045679eed9cce01d340b97de",
-      "sequence": 0,
-      "createdAt": "2026-12-09T21:09:48.773Z",
-      "lastModified": "2026-12-09T21:09:48.773Z"
-    },
-    "ufc:combined:ufc-freedom-250": {
-      "hash": "d05211ff310785b9c986b8365d69cea3a9217857eb6eba230046857a57bd1124",
-      "sequence": 0,
-      "createdAt": "2026-12-09T21:09:48.773Z",
-      "lastModified": "2026-12-09T21:09:48.773Z"
-    },
-    "ufc:combined:ufc-fight-night-june-20-2026": {
-      "hash": "edfd655d5014ff12fa1b231f5e993722674c346beb67ea41c6b4366cfb35ddac",
-      "sequence": 0,
-      "createdAt": "2026-12-09T21:09:48.773Z",
-      "lastModified": "2026-12-09T21:09:48.773Z"
-    },
-    "ufc:combined:ufc-fight-night-june-27-2026": {
-      "hash": "6148f7571c7bfda14dd3f17fe4cecb4d6436ea5717252dd959a8564a2b49b9c6",
-      "sequence": 0,
-      "createdAt": "2026-12-09T21:09:48.773Z",
-      "lastModified": "2026-12-09T21:09:48.773Z"
-    },
-    "ufc:combined:ufc-329": {
-      "hash": "6c210bf2aec3a5594c15001995b472116f2a14b60653adae034854e73109fdb0",
-      "sequence": 0,
-      "createdAt": "2026-12-09T21:09:48.773Z",
-      "lastModified": "2026-12-09T21:09:48.773Z"
-    },
-    "ufc:combined:ufc-fight-night-july-18-2026": {
-      "hash": "839c8c251867b86f4708eda14bbbabfc8eec5556df756cee1ab23a2f236ab41b",
-      "sequence": 0,
-      "createdAt": "2026-12-09T21:09:48.773Z",
-      "lastModified": "2026-12-09T21:09:48.773Z"
-    },
-    "ufc:combined:ufc-fight-night-july-25-2026": {
-      "hash": "7c3b2814be3db231e56a55eed627c8812053b769f0441f73c331d26f6b6f1971",
-      "sequence": 0,
-      "createdAt": "2026-12-09T21:09:48.773Z",
-      "lastModified": "2026-12-09T21:09:48.773Z"
-    },
-    "ufc:combined:ufc-fight-night-august-01-2026": {
-      "hash": "d1fdc7eecc50b3c8ae7fc312aba925c811fdab3709353d6a1e54aa948c58108a",
-      "sequence": 0,
-      "createdAt": "2026-12-09T21:09:48.773Z",
-      "lastModified": "2026-12-09T21:09:48.773Z"
-    },
-    "ufc:combined:ufc-fight-night-august-08-2026": {
-      "hash": "6baf46f2bb063de54cc67d35bc03f0c6e9b1d390954275b5cecc4f133f414e50",
-      "sequence": 0,
-      "createdAt": "2026-12-09T21:09:48.773Z",
-      "lastModified": "2026-12-09T21:09:48.773Z"
-    },
     "ufc:combined:ufc-fight-night-march-06-2027": {
       "hash": "8a5d80f197eea6533b208b6b10b7905c74157a3f06719797859403d30bcb3072",
       "sequence": 0,
       "createdAt": "2026-12-09T21:09:48.773Z",
       "lastModified": "2026-12-09T21:09:48.773Z"
-    },
-    "ufc:fight:ufc-335-fight-13310@ufc-detailed-calendar": {
-      "hash": "9362ecc2827984d6cc09fa92f22cb4381e67dc2fa19bcd87231911edfe1e6a36",
-      "sequence": 1,
-      "createdAt": "2026-12-09T21:09:48.773Z",
-      "lastModified": "2026-12-11T23:37:49.981Z"
-    },
-    "ufc:fight:ufc-335-fight-13311@ufc-detailed-calendar": {
-      "hash": "f8bb18b6e814561b22473a6afbb9d688c265c484a0cd07b4f83a1a3779117ccf",
-      "sequence": 1,
-      "createdAt": "2026-12-09T21:09:48.773Z",
-      "lastModified": "2026-12-11T23:37:49.981Z"
     },
     "ufc:fight:ufc-fight-night-february-13-2027-fight-carlos-vera-cody-garbrandt@ufc-detailed-calendar": {
       "hash": "e72474b7870f49e623c9985c1edc9ea8c59f1bf793c33bec4524f8846c9cdb85",
@@ -1680,6 +1374,18 @@
       "sequence": 0,
       "createdAt": "2026-12-09T21:09:48.773Z",
       "lastModified": "2026-12-09T21:09:48.773Z"
+    },
+    "ufc:fight:ufc-337-fight-13318@ufc-detailed-calendar": {
+      "hash": "9c31e59d19d1fd1bdffefecd444def891dc63f205862ccda87e2c520b09ffcd4",
+      "sequence": 0,
+      "createdAt": "2026-12-15T01:55:52.952Z",
+      "lastModified": "2026-12-15T01:55:52.952Z"
+    },
+    "ufc:fight:ufc-337-fight-13319@ufc-detailed-calendar": {
+      "hash": "3193693eb1b78e06777bc24dabe7812af9e240e534df7dff500c2e20b02b39a6",
+      "sequence": 0,
+      "createdAt": "2026-12-15T01:55:52.952Z",
+      "lastModified": "2026-12-15T01:55:52.952Z"
     }
   }
 }
