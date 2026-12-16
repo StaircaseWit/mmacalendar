@@ -1424,9 +1424,9 @@
     "https://www.onefc.com/athletes/yu-yau-pui/": {
       "country": "Hong Kong SAR China",
       "age": 33,
-      "record": "7-3-0",
+      "record": "8-3-0",
       "style": "Striker",
-      "checkedAt": "2026-09-23T11:42:56.935Z"
+      "checkedAt": "2026-12-16T17:18:39.230Z"
     },
     "https://www.onefc.com/athletes/marie-mcmanamon/": {
       "country": "England / Ireland",
@@ -2329,7 +2329,7 @@
       "age": 35,
       "record": "4-3-0",
       "style": "Grappler",
-      "checkedAt": "2026-10-30T13:00:53.522Z"
+      "checkedAt": "2026-12-16T17:18:39.230Z"
     },
     "https://www.onefc.com/athletes/bampara-kouyate/": {
       "country": "France / Mali",
@@ -3212,6 +3212,20 @@
       "record": "0-1-0",
       "style": null,
       "checkedAt": "2026-12-15T01:55:52.952Z"
+    },
+    "https://www.onefc.com/athletes/enzo-sanchez/": {
+      "country": "Argentina",
+      "age": 34,
+      "record": null,
+      "style": null,
+      "checkedAt": "2026-12-16T17:18:39.230Z"
+    },
+    "https://www.onefc.com/athletes/makoto-komori/": {
+      "country": "Japan",
+      "age": 22,
+      "record": null,
+      "style": null,
+      "checkedAt": "2026-12-16T17:18:39.230Z"
     }
   }
 }

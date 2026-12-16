@@ -13209,7 +13209,7 @@
     "end": "20261219T080017Z",
     "summary": "ONE Fight Night 50",
     "location": "Lumpinee Stadium, Bangkok",
-    "description": "Join us for an electrifying night of action at https://watch.onefc.com/events/one-fight-night-50\n\nRicardo Bravo vs. Bampara Kouyate | Muay Thai | Featherweight\n\nDiogo Reis vs. Bebeto Oliveira | Flyweight World Championship\n\nSuablack Tor Pran49 vs. Jordan  Estupinan | Muay Thai | Flyweight\n\nAntonio  Cesar vs. Viet Anh Do | Mixed Martial Arts | Flyweight\n\nSelina  Flores vs. Kana | Muay Thai | Atomweight\n\nPedro Dantas vs. Adlan Umarov | Mixed Martial Arts | Featherweight\n\nFerrari Fairtex vs. Denis Souza Jr | Kickboxing | Bantamweight\n\nMaurice  Abevi vs. Dzhabir Dzhabrailov | Mixed Martial Arts | Welterweight\n\nDownload the ONE Super App Now!",
+    "description": "Join us for an electrifying night of action at https://watch.onefc.com/events/one-fight-night-50\n\nRicardo Bravo vs. Bampara Kouyate | Muay Thai | Featherweight\n\nDiogo Reis vs. Bebeto Oliveira | Flyweight World Championship\n\nSuablack Tor Pran49 vs. Jordan  Estupinan | Muay Thai | Flyweight\n\nOk Rae Yoon vs. Enzo Sanchez | Mixed Martial Arts | Lightweight\n\nAntonio  Cesar vs. Viet Anh Do | Mixed Martial Arts | Flyweight\n\nYu Yau Pui vs. Kana | Muay Thai | Atomweight\n\nPedro Dantas vs. Adlan Umarov | Mixed Martial Arts | Featherweight\n\nFerrari Fairtex vs. Denis Souza Jr | Kickboxing | Bantamweight\n\nMaurice  Abevi vs. Dzhabir Dzhabrailov | Mixed Martial Arts | Welterweight\n\nDownload the ONE Super App Now!",
     "url": "https://watch.onefc.com/events/one-fight-night-50",
     "status": "CONFIRMED",
     "bouts": [
@@ -13267,6 +13267,22 @@
         "oddsHistory": []
       },
       {
+        "redName": "Ok Rae Yoon",
+        "blueName": "Enzo Sanchez",
+        "details": "Lightweight MMA",
+        "redProfileUrl": "https://www.onefc.com/athletes/ok-rae-yoon/",
+        "blueProfileUrl": "https://www.onefc.com/athletes/enzo-sanchez/",
+        "redCountry": "South Korea",
+        "blueCountry": "Argentina",
+        "redAge": 35,
+        "redRecord": "4-3-0",
+        "redStyle": "Grappler",
+        "blueAge": 34,
+        "redOdds": null,
+        "blueOdds": null,
+        "oddsHistory": []
+      },
+      {
         "redName": "Antonio Cesar",
         "blueName": "Viet Anh Do",
         "details": "Flyweight MMA",
@@ -13283,22 +13299,22 @@
         "blueRecord": "6-0-0"
       },
       {
-        "redName": "Selina Flores",
-        "blueName": "Kana",
+        "redName": "Kana",
+        "blueName": "Yu Yau Pui",
         "details": "Atomweight Muay Thai",
-        "redProfileUrl": "https://www.onefc.com/athletes/selina-flores/",
-        "blueProfileUrl": "https://www.onefc.com/athletes/kana/",
-        "redCountry": "United States",
-        "blueCountry": "Japan",
-        "redAge": 28,
-        "redRecord": "1-1-0",
+        "redProfileUrl": "https://www.onefc.com/athletes/kana/",
+        "blueProfileUrl": "https://www.onefc.com/athletes/yu-yau-pui/",
+        "redCountry": "Japan",
+        "blueCountry": "Hong Kong SAR China",
+        "redAge": 34,
+        "redRecord": "3-3-0",
         "redStyle": "Striker",
+        "blueAge": 33,
+        "blueRecord": "8-3-0",
         "blueStyle": "Striker",
         "redOdds": null,
         "blueOdds": null,
-        "oddsHistory": [],
-        "blueAge": 34,
-        "blueRecord": "3-3-0"
+        "oddsHistory": []
       },
       {
         "redName": "Pedro Dantas",
@@ -13348,17 +13364,6 @@
     "detailsUrl": "https://www.onefc.com/events/onefightnight50/"
   },
   {
-    "uid": "6ae98f0a181f90020ae64c39",
-    "start": "20270108T113034Z",
-    "end": "20270108T163034Z",
-    "summary": "ONE Friday Fights 184 & The Inner Circle 44",
-    "location": "Lumpinee Stadium, Bangkok",
-    "description": "Join us for an electrifying night of action at https://watch.onefc.com/events/one-friday-fights-184\n\nDownload the ONE Super App Now!",
-    "url": "https://watch.onefc.com/events/one-friday-fights-184",
-    "status": "CONFIRMED",
-    "bouts": []
-  },
-  {
     "uid": "6ae99e5e3c7b93b092468663",
     "start": "20270109T020032Z",
     "end": "20270109T080032Z",
@@ -13370,23 +13375,12 @@
     "bouts": []
   },
   {
-    "uid": "6ae98fe1181f90020ae64c3d",
-    "start": "20270115T113050Z",
-    "end": "20270115T163050Z",
-    "summary": "ONE Friday Fights 185 & The Inner Circle 45",
-    "location": "Lumpinee Stadium, Bangkok",
-    "description": "Join us for an electrifying night of action at https://watch.onefc.com/events/one-friday-fights-185\n\nDownload the ONE Super App Now!",
-    "url": "https://watch.onefc.com/events/one-friday-fights-185",
-    "status": "CONFIRMED",
-    "bouts": []
-  },
-  {
     "uid": "6aec2b96f2afe807f904b2b0",
     "start": "20270116T083033Z",
     "end": "20270116T143033Z",
     "summary": "ONE Samurai 7",
     "location": "EBARA WAVE Arena Ota, Tokyo",
-    "description": "Join us for an electrifying night of action at https://watch.onefc.com/events/one-samurai-7\n\nAvazbek Kholmirzaev vs. Yuya Wakamatsu | Flyweight World Championship\n\nHyu vs. Kongthoranee Sor Sommai | Kickboxing | Flyweight\n\nRyohei Kurosawa vs. Koyuru Tanoue | Mixed Martial Arts | Strawweight\n\nDownload the ONE Super App Now!",
+    "description": "Join us for an electrifying night of action at https://watch.onefc.com/events/one-samurai-7\n\nAvazbek Kholmirzaev vs. Yuya Wakamatsu | Flyweight World Championship\n\nHyu vs. Kongthoranee Sor Sommai | Kickboxing | Flyweight\n\nRyohei Kurosawa vs. Koyuru Tanoue | Mixed Martial Arts | Strawweight\n\nMakoto Komori vs. Klarob NuiCafeboran | Muay Thai | Flyweight\n\nDownload the ONE Super App Now!",
     "url": "https://watch.onefc.com/events/one-samurai-7",
     "status": "CONFIRMED",
     "bouts": [
@@ -13439,14 +13433,53 @@
         "redOdds": null,
         "blueOdds": null,
         "oddsHistory": []
+      },
+      {
+        "redName": "Makoto Komori",
+        "blueName": "Klarob NuiCafeboran",
+        "details": "Flyweight Muay Thai",
+        "redProfileUrl": "https://www.onefc.com/athletes/makoto-komori/",
+        "blueProfileUrl": "https://www.onefc.com/athletes/klarob-nuicafeboran/",
+        "redCountry": "Japan",
+        "blueCountry": "Thailand",
+        "redAge": 22,
+        "redStyle": "Striker",
+        "blueAge": 26,
+        "blueRecord": "4-1-0",
+        "blueStyle": "Striker",
+        "redOdds": null,
+        "blueOdds": null,
+        "oddsHistory": []
       }
     ],
     "detailsUrl": "https://www.onefc.com/events/one-samurai-7/"
   },
   {
+    "uid": "6ae98f0a181f90020ae64c39",
+    "start": "20270122T113034Z",
+    "end": "20270122T163034Z",
+    "summary": "ONE Friday Fights 184 & The Inner Circle 44",
+    "location": "Lumpinee Stadium, Bangkok",
+    "description": "Join us for an electrifying night of action at https://watch.onefc.com/events/one-friday-fights-184\n\nDownload the ONE Super App Now!",
+    "url": "https://watch.onefc.com/events/one-friday-fights-184",
+    "status": "CONFIRMED",
+    "bouts": []
+  },
+  {
+    "uid": "6ae98fe1181f90020ae64c3d",
+    "start": "20270129T113050Z",
+    "end": "20270129T163050Z",
+    "summary": "ONE Friday Fights 185 & The Inner Circle 45",
+    "location": "Lumpinee Stadium, Bangkok",
+    "description": "Join us for an electrifying night of action at https://watch.onefc.com/events/one-friday-fights-185\n\nDownload the ONE Super App Now!",
+    "url": "https://watch.onefc.com/events/one-friday-fights-185",
+    "status": "CONFIRMED",
+    "bouts": []
+  },
+  {
     "uid": "6ae99012181f90020ae64c41",
-    "start": "20270122T113044Z",
-    "end": "20270122T163044Z",
+    "start": "20270205T113044Z",
+    "end": "20270205T163044Z",
     "summary": "ONE Friday Fights 186 & The Inner Circle 46",
     "location": "Lumpinee Stadium, Bangkok",
     "description": "Join us for an electrifying night of action at https://watch.onefc.com/events/one-friday-fights-186\n\nDownload the ONE Super App Now!",
@@ -13455,9 +13488,20 @@
     "bouts": []
   },
   {
+    "uid": "6aec2bcdf2afe807f904b2b5",
+    "start": "20270211T083034Z",
+    "end": "20270211T143034Z",
+    "summary": "ONE Samurai 8",
+    "location": "Yokohama Buntai, Yokohama",
+    "description": "Join us for an electrifying night of action at https://watch.onefc.com/events/one-samurai-8\n\nDownload the ONE Super App Now!",
+    "url": "https://watch.onefc.com/events/one-samurai-8",
+    "status": "CONFIRMED",
+    "bouts": []
+  },
+  {
     "uid": "6ae9904c181f90020ae64c45",
-    "start": "20270129T113035Z",
-    "end": "20270129T163035Z",
+    "start": "20270212T113035Z",
+    "end": "20270212T163035Z",
     "summary": "ONE Friday Fights 187 & The Inner Circle 47",
     "location": "Lumpinee Stadium, Bangkok",
     "description": "Join us for an electrifying night of action at https://watch.onefc.com/events/one-friday-fights-187\n\nDownload the ONE Super App Now!",
@@ -13467,23 +13511,12 @@
   },
   {
     "uid": "6ae9907ff2afe807f904a569",
-    "start": "20270212T113019Z",
-    "end": "20270212T163019Z",
+    "start": "20270219T113019Z",
+    "end": "20270219T163019Z",
     "summary": "ONE Friday Fights 188 & The Inner Circle 48",
     "location": "Lumpinee Stadium, Bangkok",
     "description": "Join us for an electrifying night of action at https://watch.onefc.com/events/one-friday-fights-188\n\nDownload the ONE Super App Now!",
     "url": "https://watch.onefc.com/events/one-friday-fights-188",
-    "status": "CONFIRMED",
-    "bouts": []
-  },
-  {
-    "uid": "6ae990adf2afe807f904a570",
-    "start": "20270219T113009Z",
-    "end": "20270219T163009Z",
-    "summary": "ONE Friday Fights 189 & The Inner Circle 49",
-    "location": "Lumpinee Stadium, Bangkok",
-    "description": "Join us for an electrifying night of action at https://watch.onefc.com/events/one-friday-fights-189\n\nDownload the ONE Super App Now!",
-    "url": "https://watch.onefc.com/events/one-friday-fights-189",
     "status": "CONFIRMED",
     "bouts": []
   },
@@ -13495,6 +13528,17 @@
     "location": "Lumpinee Stadium, Bangkok",
     "description": "Join us for an electrifying night of action at https://watch.onefc.com/events/one-fight-night-52\n\nDownload the ONE Super App Now!",
     "url": "https://watch.onefc.com/events/one-fight-night-52",
+    "status": "CONFIRMED",
+    "bouts": []
+  },
+  {
+    "uid": "6ae990adf2afe807f904a570",
+    "start": "20270226T113009Z",
+    "end": "20270226T163009Z",
+    "summary": "ONE Friday Fights 189 & The Inner Circle 49",
+    "location": "Lumpinee Stadium, Bangkok",
+    "description": "Join us for an electrifying night of action at https://watch.onefc.com/events/one-friday-fights-189\n\nDownload the ONE Super App Now!",
+    "url": "https://watch.onefc.com/events/one-friday-fights-189",
     "status": "CONFIRMED",
     "bouts": []
   },

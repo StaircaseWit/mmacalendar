@@ -457,7 +457,7 @@
       "birthDate": "1988-12-13",
       "record": "5-4-0",
       "style": "All-rounder",
-      "checkedAt": "2026-09-13T12:47:10.519Z"
+      "checkedAt": "2026-12-16T17:18:39.230Z"
     },
     "https://jp.rizinff.com/_tags/%E6%BF%B1%E5%8F%A3%E5%A5%8F%E7%90%89": {
       "name": "Soul Hamaguchi",
@@ -1139,9 +1139,9 @@
       "origin": "アゼルバイジャン",
       "countryCode": "AZ",
       "birthDate": "1992-02-20",
-      "record": "7-4-0",
+      "record": "8-4-0",
       "style": "All-rounder",
-      "checkedAt": "2026-09-13T12:47:10.519Z"
+      "checkedAt": "2026-12-16T17:18:39.230Z"
     },
     "https://jp.rizinff.com/_tags/YA-MAN": {
       "name": "YA-MAN",
@@ -1535,10 +1535,10 @@
       "birthDate": null,
       "record": null,
       "style": null,
-      "checkedAt": "2026-12-15T01:55:52.952Z"
+      "checkedAt": "2026-12-16T17:18:39.230Z"
     },
     "https://jp.rizinff.com/_tags/YAMAN": {
-      "checkedAt": "2026-12-15T01:55:52.952Z"
+      "checkedAt": "2026-12-16T17:18:39.230Z"
     },
     "https://jp.rizinff.com/_tags/%E6%9D%91%E5%85%83%E5%8F%8B%E5%A4%AA%E9%83%8E": {
       "name": "Yutaro Muramoto",
@@ -1647,6 +1647,24 @@
       "record": "1-1-0",
       "style": "Grappler",
       "checkedAt": "2026-11-23T18:17:02.229Z"
+    },
+    "https://jp.rizinff.com/_tags/%E4%B8%89%E4%BA%95%E4%BF%8A%E5%B8%8C": {
+      "name": "Shunki Mitsui",
+      "origin": "日本 大阪府",
+      "countryCode": "JP",
+      "birthDate": "2004-08-26",
+      "record": null,
+      "style": "All-rounder",
+      "checkedAt": "2026-12-16T17:18:39.230Z"
+    },
+    "https://jp.rizinff.com/_tags/%E4%BA%95%E5%8E%9F%E8%89%AF%E5%A4%AA%E9%83%8E": {
+      "name": "Ryotaro Ihara",
+      "origin": "日本 東京都",
+      "countryCode": "JP",
+      "birthDate": "1995-10-09",
+      "record": null,
+      "style": "Striker",
+      "checkedAt": "2026-12-16T17:18:39.230Z"
     }
   }
 }
