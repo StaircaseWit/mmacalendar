@@ -1,5 +1,5 @@
 {
-  "lastCheckedAt": "2026-12-15T01:55:52.952Z",
+  "lastCheckedAt": "2026-12-18T12:53:34.757Z",
   "fights": {
     "ufc-fight-night-september-12-2026::edgar chairez--tim elliott": [
       {
@@ -3398,6 +3398,19 @@
           "joshua van": "Joshua Van",
           "manel kape": "Manel Kape"
         }
+      },
+      {
+        "checkedAt": "2026-12-18T12:53:34.757Z",
+        "eventName": "UFC 336: Van vs Kape",
+        "sourceUrl": "https://www.bestfightodds.com/events/future-events-197",
+        "odds": {
+          "joshua van": "-125",
+          "manel kape": "+110"
+        },
+        "names": {
+          "joshua van": "Joshua Van",
+          "manel kape": "Manel Kape"
+        }
       }
     ],
     "ufc-336::carlos prates--michael morales": [
@@ -3447,6 +3460,19 @@
         "odds": {
           "carlos prates": "-167",
           "michael morales": "+142"
+        },
+        "names": {
+          "carlos prates": "Carlos Prates",
+          "michael morales": "Michael Morales"
+        }
+      },
+      {
+        "checkedAt": "2026-12-18T12:53:34.757Z",
+        "eventName": "UFC 336: Van vs Kape",
+        "sourceUrl": "https://www.bestfightodds.com/events/future-events-197",
+        "odds": {
+          "carlos prates": "-175",
+          "michael morales": "+145"
         },
         "names": {
           "carlos prates": "Carlos Prates",
@@ -5759,6 +5785,19 @@
           "sean brady": "Sean Brady",
           "gabriel bonfim": "Gabriel Bonfim"
         }
+      },
+      {
+        "checkedAt": "2026-12-18T12:53:34.757Z",
+        "eventName": "UFC Fight Night: Brady vs Bonfim",
+        "sourceUrl": "https://www.bestfightodds.com/events/ufc-vegas-125-4477",
+        "odds": {
+          "sean brady": "+128",
+          "gabriel bonfim": "-150"
+        },
+        "names": {
+          "sean brady": "Sean Brady",
+          "gabriel bonfim": "Gabriel Bonfim"
+        }
       }
     ],
     "ufc-fight-night-december-05-2026::anvarbek daniyalbekov--robert bryczek": [
@@ -6151,6 +6190,19 @@
           "sean strickland": "Sean Strickland",
           "nassourdine imavov": "Nassourdine Imavov"
         }
+      },
+      {
+        "checkedAt": "2026-12-18T12:53:34.757Z",
+        "eventName": "UFC 337: Strickland vs Imavov 2",
+        "sourceUrl": "https://www.bestfightodds.com/events/ufc-4504",
+        "odds": {
+          "sean strickland": "-135",
+          "nassourdine imavov": "+112"
+        },
+        "names": {
+          "sean strickland": "Sean Strickland",
+          "nassourdine imavov": "Nassourdine Imavov"
+        }
       }
     ],
     "ufc-337::jorge masvidal--mike perry": [
@@ -6165,6 +6217,34 @@
         "names": {
           "jorge masvidal": "Jorge Masvidal",
           "mike perry": "Mike Perry"
+        }
+      },
+      {
+        "checkedAt": "2026-12-18T12:53:34.757Z",
+        "eventName": "UFC 337: Strickland vs Imavov 2",
+        "sourceUrl": "https://www.bestfightodds.com/events/ufc-4504",
+        "odds": {
+          "jorge masvidal": "+150",
+          "mike perry": "-175"
+        },
+        "names": {
+          "jorge masvidal": "Jorge Masvidal",
+          "mike perry": "Mike Perry"
+        }
+      }
+    ],
+    "ufc-fight-night-january-16-2027::steve garcia--yair rodriguez": [
+      {
+        "checkedAt": "2026-12-18T12:53:34.757Z",
+        "eventName": "UFC Fight Night: Rodriguez vs Garcia",
+        "sourceUrl": "https://www.bestfightodds.com/events/ufc-4512",
+        "odds": {
+          "yair rodriguez": "+105",
+          "steve garcia": "-124"
+        },
+        "names": {
+          "yair rodriguez": "Yair Rodriguez",
+          "steve garcia": "Steve Garcia"
         }
       }
     ]

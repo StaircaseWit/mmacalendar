@@ -9261,7 +9261,7 @@
           "birthDate": "1992-04-07",
           "record": "25-4-0",
           "style": "All-rounder",
-          "odds": null
+          "odds": "-230"
         },
         "blue": {
           "name": "Mitch McKee",
@@ -9270,10 +9270,26 @@
           "birthDate": "1997-12-23",
           "record": "11-0-0",
           "style": "Grappler",
-          "odds": null
+          "odds": "+200"
         },
         "details": "135lbs/61kg Bantamweight · World Title",
-        "oddsHistory": []
+        "oddsHistory": [
+          {
+            "checkedAt": "2026-12-18T12:53:34.757Z",
+            "eventName": "PFL Lyon",
+            "sourceUrl": "https://www.bestfightodds.com/events/pfl-lyon-4507",
+            "promotion": "pfl",
+            "eventId": "pfl-lyon-2026",
+            "odds": {
+              "taylor lapilus": "-230",
+              "mitch mckee": "+200"
+            },
+            "names": {
+              "taylor lapilus": "Taylor Lapilus",
+              "mitch mckee": "Mitch McKee"
+            }
+          }
+        ]
       },
       {
         "id": "1589",
@@ -9285,7 +9301,7 @@
           "birthDate": "1999-04-30",
           "record": "9-0-0",
           "style": null,
-          "odds": null
+          "odds": "-210"
         },
         "blue": {
           "name": "Bryan Battle",
@@ -9294,10 +9310,26 @@
           "birthDate": "1994-09-20",
           "record": "13-3-0",
           "style": null,
-          "odds": null
+          "odds": "+205"
         },
         "details": "185lbs/84kg Middleweight",
-        "oddsHistory": []
+        "oddsHistory": [
+          {
+            "checkedAt": "2026-12-18T12:53:34.757Z",
+            "eventName": "PFL Lyon",
+            "sourceUrl": "https://www.bestfightodds.com/events/pfl-lyon-4507",
+            "promotion": "pfl",
+            "eventId": "pfl-lyon-2026",
+            "odds": {
+              "boris atangana": "-210",
+              "bryan battle": "+205"
+            },
+            "names": {
+              "boris atangana": "Boris Atangana",
+              "bryan battle": "Bryan Battle"
+            }
+          }
+        ]
       },
       {
         "id": "1600",
@@ -9309,7 +9341,7 @@
           "birthDate": "1995-07-31",
           "record": "20-1-0",
           "style": null,
-          "odds": null
+          "odds": "-310"
         },
         "blue": {
           "name": "Andreeas Binder",
@@ -9318,10 +9350,26 @@
           "birthDate": "1996-09-12",
           "record": "12-2-0",
           "style": null,
-          "odds": null
+          "odds": "+285"
         },
         "details": "170lbs/77kg Welterweight",
-        "oddsHistory": []
+        "oddsHistory": [
+          {
+            "checkedAt": "2026-12-18T12:53:34.757Z",
+            "eventName": "PFL Lyon",
+            "sourceUrl": "https://www.bestfightodds.com/events/pfl-lyon-4507",
+            "promotion": "pfl",
+            "eventId": "pfl-lyon-2026",
+            "odds": {
+              "abdoul abdouraguimov": "-310",
+              "andreeas binder": "+285"
+            },
+            "names": {
+              "abdoul abdouraguimov": "Abdoul Abdouraguimov",
+              "andreeas binder": "Andreeas Binder"
+            }
+          }
+        ]
       },
       {
         "id": "1680",
@@ -9337,7 +9385,7 @@
         },
         "blue": {
           "name": "Alex Lohoré",
-          "profileUrl": "https://pflmma.com/wt-fighter/alex-lohor%C3%A9",
+          "profileUrl": "https://pflmma.com/wt-fighter/alex-lohore",
           "countryCode": "GB",
           "birthDate": "1989-12-18",
           "record": "26-12-0",
@@ -9357,7 +9405,7 @@
           "birthDate": "1993-03-23",
           "record": "16-5-0",
           "style": "Striker",
-          "odds": null
+          "odds": "-230"
         },
         "blue": {
           "name": "Ilian Bouafia",
@@ -9366,10 +9414,26 @@
           "birthDate": "1996-11-12",
           "record": "8-1-0",
           "style": null,
-          "odds": null
+          "odds": "+190"
         },
         "details": "185lbs/84kg Middleweight",
-        "oddsHistory": []
+        "oddsHistory": [
+          {
+            "checkedAt": "2026-12-18T12:53:34.757Z",
+            "eventName": "PFL Lyon",
+            "sourceUrl": "https://www.bestfightodds.com/events/pfl-lyon-4507",
+            "promotion": "pfl",
+            "eventId": "pfl-lyon-2026",
+            "odds": {
+              "fabian edwards": "-230",
+              "ilian bouafia": "+190"
+            },
+            "names": {
+              "fabian edwards": "Fabian Edwards",
+              "ilian bouafia": "Ilian Bouafia"
+            }
+          }
+        ]
       },
       {
         "id": "1689",
@@ -9381,7 +9445,7 @@
           "birthDate": "1999-04-30",
           "record": "10-2-0",
           "style": null,
-          "odds": null
+          "odds": "-125"
         },
         "blue": {
           "name": "Jack Cartwright",
@@ -9390,10 +9454,26 @@
           "birthDate": "1994-05-25",
           "record": "14-2-0",
           "style": null,
-          "odds": null
+          "odds": "+110"
         },
         "details": "135lbs/61kg Bantamweight",
-        "oddsHistory": []
+        "oddsHistory": [
+          {
+            "checkedAt": "2026-12-18T12:53:34.757Z",
+            "eventName": "PFL Lyon",
+            "sourceUrl": "https://www.bestfightodds.com/events/pfl-lyon-4507",
+            "promotion": "pfl",
+            "eventId": "pfl-lyon-2026",
+            "odds": {
+              "baris adiguzel": "-125",
+              "jack cartwright": "+110"
+            },
+            "names": {
+              "baris adiguzel": "Baris Adiguzel",
+              "jack cartwright": "Jack Cartwright"
+            }
+          }
+        ]
       },
       {
         "id": "1673",
@@ -9405,7 +9485,7 @@
           "birthDate": null,
           "record": "4-0-0",
           "style": null,
-          "odds": null
+          "odds": "-350"
         },
         "blue": {
           "name": "Coby Bradford",
@@ -9414,10 +9494,26 @@
           "birthDate": "1994-10-25",
           "record": "6-4-0",
           "style": null,
-          "odds": null
+          "odds": "+290"
         },
         "details": "205lbs/93kg Light Heavyweight",
-        "oddsHistory": []
+        "oddsHistory": [
+          {
+            "checkedAt": "2026-12-18T12:53:34.757Z",
+            "eventName": "PFL Lyon",
+            "sourceUrl": "https://www.bestfightodds.com/events/pfl-lyon-4507",
+            "promotion": "pfl",
+            "eventId": "pfl-lyon-2026",
+            "odds": {
+              "bafode gassama": "-350",
+              "coby bradford": "+290"
+            },
+            "names": {
+              "bafode gassama": "Bafode Gassama",
+              "coby bradford": "Coby Bradford"
+            }
+          }
+        ]
       },
       {
         "id": "1678",
@@ -9429,7 +9525,7 @@
           "birthDate": "1988-07-24",
           "record": "15-4-1",
           "style": null,
-          "odds": null
+          "odds": "+205"
         },
         "blue": {
           "name": "Bryce Meredith",
@@ -9438,10 +9534,26 @@
           "birthDate": "1995-04-28",
           "record": "8-1-0",
           "style": "Grappler",
-          "odds": null
+          "odds": "-225"
         },
         "details": "135lbs/61kg Bantamweight",
-        "oddsHistory": []
+        "oddsHistory": [
+          {
+            "checkedAt": "2026-12-18T12:53:34.757Z",
+            "eventName": "PFL Lyon",
+            "sourceUrl": "https://www.bestfightodds.com/events/pfl-lyon-4507",
+            "promotion": "pfl",
+            "eventId": "pfl-lyon-2026",
+            "odds": {
+              "dean garnett": "+205",
+              "bryce meredith": "-225"
+            },
+            "names": {
+              "dean garnett": "Dean Garnett",
+              "bryce meredith": "Bryce Meredith"
+            }
+          }
+        ]
       },
       {
         "id": "1905",
@@ -9453,7 +9565,7 @@
           "birthDate": null,
           "record": "11-0-0",
           "style": null,
-          "odds": null
+          "odds": "+145"
         },
         "blue": {
           "name": "Luciano Pereira",
@@ -9462,10 +9574,26 @@
           "birthDate": "2001-01-08",
           "record": "16-1-0",
           "style": null,
-          "odds": null
+          "odds": "-168"
         },
         "details": "135lbs/61kg Bantamweight",
-        "oddsHistory": []
+        "oddsHistory": [
+          {
+            "checkedAt": "2026-12-18T12:53:34.757Z",
+            "eventName": "PFL Lyon",
+            "sourceUrl": "https://www.bestfightodds.com/events/pfl-lyon-4507",
+            "promotion": "pfl",
+            "eventId": "pfl-lyon-2026",
+            "odds": {
+              "mauricio partida": "+145",
+              "luciano pereira": "-168"
+            },
+            "names": {
+              "mauricio partida": "Mauricio Partida",
+              "luciano pereira": "Luciano Pereira"
+            }
+          }
+        ]
       },
       {
         "id": "1619",
@@ -9477,7 +9605,7 @@
           "birthDate": "2004-11-27",
           "record": "9-1-0",
           "style": null,
-          "odds": null
+          "odds": "-175"
         },
         "blue": {
           "name": "Adam Meskini",
@@ -9486,10 +9614,26 @@
           "birthDate": "1996-07-28",
           "record": "11-3-0",
           "style": null,
-          "odds": null
+          "odds": "+148"
         },
         "details": "145lbs/66kg Featherweight",
-        "oddsHistory": []
+        "oddsHistory": [
+          {
+            "checkedAt": "2026-12-18T12:53:34.757Z",
+            "eventName": "PFL Lyon",
+            "sourceUrl": "https://www.bestfightodds.com/events/pfl-lyon-4507",
+            "promotion": "pfl",
+            "eventId": "pfl-lyon-2026",
+            "odds": {
+              "brandon brachet": "-175",
+              "adam meskini": "+148"
+            },
+            "names": {
+              "brandon brachet": "Brandon Brachet",
+              "adam meskini": "Adam Meskini"
+            }
+          }
+        ]
       },
       {
         "id": "1800",
@@ -9501,7 +9645,7 @@
           "birthDate": "1995-05-24",
           "record": "10-1-0",
           "style": null,
-          "odds": null
+          "odds": "+120"
         },
         "blue": {
           "name": "Gocha Shainidze",
@@ -9510,10 +9654,26 @@
           "birthDate": null,
           "record": "10-0-0",
           "style": null,
-          "odds": null
+          "odds": "-144"
         },
         "details": "135lbs/61kg Bantamweight",
-        "oddsHistory": []
+        "oddsHistory": [
+          {
+            "checkedAt": "2026-12-18T12:53:34.757Z",
+            "eventName": "PFL Lyon",
+            "sourceUrl": "https://www.bestfightodds.com/events/pfl-lyon-4507",
+            "promotion": "pfl",
+            "eventId": "pfl-lyon-2026",
+            "odds": {
+              "ciaran clarke": "+120",
+              "gocha shainidze": "-144"
+            },
+            "names": {
+              "ciaran clarke": "Ciarán Clarke",
+              "gocha shainidze": "Gocha Shainidze"
+            }
+          }
+        ]
       },
       {
         "id": "1682",
@@ -9525,7 +9685,7 @@
           "birthDate": "2001-07-12",
           "record": "4-0-0",
           "style": null,
-          "odds": null
+          "odds": "-220"
         },
         "blue": {
           "name": "Amin Bouazza",
@@ -9534,10 +9694,26 @@
           "birthDate": "1995-05-10",
           "record": "4-0-0",
           "style": null,
-          "odds": null
+          "odds": "+180"
         },
         "details": "145lbs/66kg Featherweight",
-        "oddsHistory": []
+        "oddsHistory": [
+          {
+            "checkedAt": "2026-12-18T12:53:34.757Z",
+            "eventName": "PFL Lyon",
+            "sourceUrl": "https://www.bestfightodds.com/events/pfl-lyon-4507",
+            "promotion": "pfl",
+            "eventId": "pfl-lyon-2026",
+            "odds": {
+              "zakaria hamou": "-220",
+              "amin bouazza": "+180"
+            },
+            "names": {
+              "zakaria hamou": "Zakaria Hamou",
+              "amin bouazza": "Amin Bouazza"
+            }
+          }
+        ]
       },
       {
         "id": "1690",
@@ -9549,7 +9725,7 @@
           "birthDate": "2000-12-27",
           "record": "4-0-0",
           "style": null,
-          "odds": null
+          "odds": "-200"
         },
         "blue": {
           "name": "Stiven Shehu",
@@ -9558,10 +9734,26 @@
           "birthDate": null,
           "record": "4-1-0",
           "style": null,
-          "odds": null
+          "odds": "+170"
         },
         "details": "155lbs/70kg Lightweight",
-        "oddsHistory": []
+        "oddsHistory": [
+          {
+            "checkedAt": "2026-12-18T12:53:34.757Z",
+            "eventName": "PFL Lyon",
+            "sourceUrl": "https://www.bestfightodds.com/events/pfl-lyon-4507",
+            "promotion": "pfl",
+            "eventId": "pfl-lyon-2026",
+            "odds": {
+              "lorenzo parente": "-200",
+              "stiven shehu": "+170"
+            },
+            "names": {
+              "lorenzo parente": "Lorenzo Parente",
+              "stiven shehu": "Stiven Shehu"
+            }
+          }
+        ]
       },
       {
         "id": "1622",
@@ -9636,6 +9828,31 @@
           "odds": null
         },
         "details": "135lbs/61kg Bantamweight",
+        "oddsHistory": [],
+        "note": "Removed from the official PFL card"
+      },
+      {
+        "id": "1680",
+        "order": 11,
+        "red": {
+          "name": "Oualy Tandia",
+          "profileUrl": "https://pflmma.com/wt-fighter/oualy-tandia",
+          "countryCode": null,
+          "birthDate": "2002-05-12",
+          "record": "6-0-0",
+          "style": null,
+          "odds": null
+        },
+        "blue": {
+          "name": "Alex Lohoré",
+          "profileUrl": "https://pflmma.com/wt-fighter/alex-lohor%C3%A9",
+          "countryCode": "GB",
+          "birthDate": "1989-12-18",
+          "record": "26-12-0",
+          "style": null,
+          "odds": null
+        },
+        "details": "170lbs/77kg Welterweight",
         "oddsHistory": [],
         "note": "Removed from the official PFL card"
       }

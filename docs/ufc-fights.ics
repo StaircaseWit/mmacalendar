@@ -158,18 +158,19 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ufc-fight-night-january-16-2027-fight-13266@ufc-detailed-calendar
 DTSTAMP:20261116T155309Z
-LAST-MODIFIED:20261215T015552Z
-SEQUENCE:2
+LAST-MODIFIED:20261218T125334Z
+SEQUENCE:3
 DTSTART:20270117T033000Z
 DTEND:20270117T040000Z
 SUMMARY:🥊 6. Yair Rodriguez vs. Steve Garcia (estimated)
 DESCRIPTION:Estimated bout time · UFC · Main Card\nThe scheduled time may
   move as earlier fights finish.\n• 145lbs/66kg Featherweight\n• Rodrig
- uez: 21-5-0 | 34yo | Freestyle\n• Garcia: 19-6-0 | 34yo | Freestyle\n•
-  Odds history: not checked yet\nEvent: UFC Fight Night: Rodriguez vs Garci
- a\nSource: https://www.ufc.com/event/ufc-fight-night-january-16-2027\nMain
-  calendar: https://staircasewit.github.io/mmacalendar/ufc.ics\nEvent statu
- s: Scheduled
+ uez: 21-5-0 | 34yo | Freestyle | +105 (2.05)\n• Garcia: 19-6-0 | 34yo | 
+ Freestyle | -124 (1.81)\n• Odds history:\n  ◦ 18 Dec: Rodriguez 🔴 +
+ 105 (2.05) | Garcia 🟢 -124 (1.81)\nEvent: UFC Fight Night: Rodriguez vs
+  Garcia\nSource: https://www.ufc.com/event/ufc-fight-night-january-16-2027
+ \nMain calendar: https://staircasewit.github.io/mmacalendar/ufc.ics\nEvent
+  status: Scheduled
 LOCATION:American Airlines Center\, Dallas\, United States
 URL:https://www.ufc.com/event/ufc-fight-night-january-16-2027
 CATEGORIES:UFC,Estimated Fight,Main Card
@@ -281,20 +282,21 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ufc-fight-night-january-23-2027-fight-13265@ufc-detailed-calendar
 DTSTAMP:20261116T155309Z
-LAST-MODIFIED:20261216T171839Z
-SEQUENCE:5
+LAST-MODIFIED:20261218T125334Z
+SEQUENCE:6
 DTSTART:20270124T033000Z
 DTEND:20270124T040000Z
 SUMMARY:🥊 12. Sean Brady vs. Gabriel Bonfim (estimated)
 DESCRIPTION:Estimated bout time · UFC · card placement TBD\nThe scheduled
   time may move as earlier fights finish.\n• 170lbs/77kg Welterweight\n
- • Brady: 19-2-0 | 34yo | Jiu-Jitsu | +125 (2.25)\n• Bonfim: 20-1-0 | 2
+ • Brady: 19-2-0 | 34yo | Jiu-Jitsu | +128 (2.28)\n• Bonfim: 20-1-0 | 2
  9yo | Striker | -150 (1.67)\n• Odds history:\n  ◦ 30 Nov: Brady 🔴 +
  120 (2.20) | Bonfim 🟢 -150 (1.67)\n  ◦ 7 Dec: Brady 🔴 +125 (2.25) 
- | Bonfim 🟢 -150 (1.67)\nEvent: UFC Fight Night: Brady vs Bonfim\nSource
- : https://www.ufc.com/event/ufc-fight-night-january-23-2027\nMain calendar
- : https://staircasewit.github.io/mmacalendar/ufc.ics\nEvent status: Resche
- duled\; previously 23 Jan 2027
+ | Bonfim 🟢 -150 (1.67)\n  ◦ 18 Dec: Brady 🔴 +128 (2.28) | Bonfim 
+ 🟢 -150 (1.67)\nEvent: UFC Fight Night: Brady vs Bonfim\nSource: https:/
+ /www.ufc.com/event/ufc-fight-night-january-23-2027\nMain calendar: https:/
+ /staircasewit.github.io/mmacalendar/ufc.ics\nEvent status: Rescheduled\; p
+ reviously 23 Jan 2027
 LOCATION:Meta APEX\, Las Vegas\, United States
 URL:https://www.ufc.com/event/ufc-fight-night-january-23-2027
 CATEGORIES:UFC,Estimated Fight,Main Card
@@ -536,21 +538,21 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ufc-336-fight-13231@ufc-detailed-calendar
 DTSTAMP:20261028T130115Z
-LAST-MODIFIED:20261215T015552Z
-SEQUENCE:6
+LAST-MODIFIED:20261218T125334Z
+SEQUENCE:7
 DTSTART:20270131T031500Z
 DTEND:20270131T034500Z
 SUMMARY:🥊 9. Joshua Van vs. Manel Kape (estimated)
 DESCRIPTION:Estimated bout time · UFC · card placement TBD\nThe scheduled
   time may move as earlier fights finish.\n• 125lbs/57kg Flyweight · Tit
  le Bout\n• Van: 18-2-0 | 25yo | Freestyle | -125 (1.80)\n• Kape: 23-7-
- 0 | 33yo | MMA | +108 (2.08)\n• Odds history:\n  ◦ 9 Nov: Van 🟢 -12
- 1 (1.83) | Kape 🔴 +110 (2.10)\n  ◦ 30 Nov: Van 🟢 -121 (1.83) | Kap
- e 🔴 +108 (2.08)\n  ◦ 15 Dec: Van 🟢 -125 (1.80) | Kape 🔴 +108 (2
- .08)\n  ◦ Earlier changes: see full odds log\nEvent: UFC 336: Van vs Kap
- e\nSource: https://www.ufc.com/event/ufc-336\nMain calendar: https://stair
- casewit.github.io/mmacalendar/ufc.ics\nEvent status: Rescheduled\; previou
- sly 31 Jan 2027
+ 0 | 33yo | MMA | +110 (2.10)\n• Odds history:\n  ◦ 30 Nov: Van 🟢 -1
+ 21 (1.83) | Kape 🔴 +108 (2.08)\n  ◦ 15 Dec: Van 🟢 -125 (1.80) | Ka
+ pe 🔴 +108 (2.08)\n  ◦ 18 Dec: Van 🟢 -125 (1.80) | Kape 🔴 +110 (
+ 2.10)\n  ◦ Earlier changes: see full odds log\nEvent: UFC 336: Van vs Ka
+ pe\nSource: https://www.ufc.com/event/ufc-336\nMain calendar: https://stai
+ rcasewit.github.io/mmacalendar/ufc.ics\nEvent status: Rescheduled\; previo
+ usly 31 Jan 2027
 LOCATION:Scotiabank Arena\, Toronto\, Canada
 URL:https://www.ufc.com/event/ufc-336
 CATEGORIES:UFC,Estimated Fight,Main Card
@@ -560,21 +562,21 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ufc-336-fight-13232@ufc-detailed-calendar
 DTSTAMP:20261028T130115Z
-LAST-MODIFIED:20261215T015552Z
-SEQUENCE:6
+LAST-MODIFIED:20261218T125334Z
+SEQUENCE:7
 DTSTART:20270131T022500Z
 DTEND:20270131T025500Z
 SUMMARY:🥊 8. Carlos Prates vs. Michael Morales (estimated)
 DESCRIPTION:Estimated bout time · UFC · card placement TBD\nThe scheduled
   time may move as earlier fights finish.\n• 170lbs/77kg Welterweight · 
- Title Bout\n• Prates: 24-7-0 | 33yo | Striker | -167 (1.60)\n• Morales
- : 19-0-0 | 27yo | Striker | +142 (2.42)\n• Odds history:\n  ◦ 30 Oct: 
- Prates 🟢 -138 (1.72) | Morales 🔴 +142 (2.42)\n  ◦ 6 Nov: Prates 
- 🟢 -150 (1.67) | Morales 🔴 +142 (2.42)\n  ◦ 9 Nov: Prates 🟢 -167
-  (1.60) | Morales 🔴 +142 (2.42)\n  ◦ Earlier changes: see full odds l
- og\nEvent: UFC 336: Van vs Kape\nSource: https://www.ufc.com/event/ufc-336
- \nMain calendar: https://staircasewit.github.io/mmacalendar/ufc.ics\nEvent
-  status: Rescheduled\; previously 31 Jan 2027
+ Title Bout\n• Prates: 24-7-0 | 33yo | Striker | -175 (1.57)\n• Morales
+ : 19-0-0 | 27yo | Striker | +145 (2.45)\n• Odds history:\n  ◦ 6 Nov: P
+ rates 🟢 -150 (1.67) | Morales 🔴 +142 (2.42)\n  ◦ 9 Nov: Prates 
+ 🟢 -167 (1.60) | Morales 🔴 +142 (2.42)\n  ◦ 18 Dec: Prates 🟢 -17
+ 5 (1.57) | Morales 🔴 +145 (2.45)\n  ◦ Earlier changes: see full odds 
+ log\nEvent: UFC 336: Van vs Kape\nSource: https://www.ufc.com/event/ufc-33
+ 6\nMain calendar: https://staircasewit.github.io/mmacalendar/ufc.ics\nEven
+ t status: Rescheduled\; previously 31 Jan 2027
 LOCATION:Scotiabank Arena\, Toronto\, Canada
 URL:https://www.ufc.com/event/ufc-336
 CATEGORIES:UFC,Estimated Fight,Main Card
@@ -725,11 +727,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ufc-fight-night-february-06-2027-fight-13240@ufc-detailed-calendar
 DTSTAMP:20261104T143757Z
-LAST-MODIFIED:20261127T164411Z
-SEQUENCE:5
-DTSTART:20270207T025000Z
-DTEND:20270207T032000Z
-SUMMARY:🥊 5. Quillan Salkilld vs. Benoît Saint Denis (estimated)
+LAST-MODIFIED:20261218T125334Z
+SEQUENCE:6
+DTSTART:20270207T031500Z
+DTEND:20270207T034500Z
+SUMMARY:🥊 8. Quillan Salkilld vs. Benoît Saint Denis (estimated)
 DESCRIPTION:Estimated bout time · UFC · card placement TBD\nThe scheduled
   time may move as earlier fights finish.\n• 155lbs/70kg Lightweight\n•
   Salkilld: 13-1-0 | 27yo | MMA | -280 (1.36)\n• Saint Denis: 17-4-0 | 31
@@ -750,11 +752,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ufc-fight-night-february-06-2027-fight-13241@ufc-detailed-calendar
 DTSTAMP:20261104T143757Z
-LAST-MODIFIED:20261125T171801Z
-SEQUENCE:5
-DTSTART:20270207T013500Z
-DTEND:20270207T020500Z
-SUMMARY:🥊 4. Bogdan Guskov vs. Robert Whittaker (estimated)
+LAST-MODIFIED:20261218T125334Z
+SEQUENCE:6
+DTSTART:20270207T023000Z
+DTEND:20270207T030000Z
+SUMMARY:🥊 7. Bogdan Guskov vs. Robert Whittaker (estimated)
 DESCRIPTION:Estimated bout time · UFC · card placement TBD\nThe scheduled
   time may move as earlier fights finish.\n• 205lbs/93kg Light Heavyweigh
  t\n• Guskov: 18-3-0 | 34yo | MMA | +120 (2.20)\n• Whittaker: 28-9-0 | 
@@ -772,12 +774,75 @@ RELATED-TO:ufc-fight-night-february-06-2027-main-card@ufc-detailed-calendar
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
+UID:ufc-fight-night-february-06-2027-fight-13322@ufc-detailed-calendar
+DTSTAMP:20261218T125334Z
+LAST-MODIFIED:20261218T125334Z
+SEQUENCE:0
+DTSTART:20270207T014500Z
+DTEND:20270207T021500Z
+SUMMARY:🥊 6. Modestas Bukauskas vs. Jimmy Crute (estimated)
+DESCRIPTION:Estimated bout time · UFC · card placement TBD\nThe scheduled
+  time may move as earlier fights finish.\n• 205lbs/93kg Light Heavyweigh
+ t\n• Bukauskas: 21-7-0 | 32yo | Kickboxer\n• Crute: 14-4-2 | 30yo | MM
+ A\n• Odds history: not checked yet\nEvent: UFC Fight Night: Salkilld vs 
+ Saint Denis\nSource: https://www.ufc.com/event/ufc-fight-night-february-06
+ -2027\nMain calendar: https://staircasewit.github.io/mmacalendar/ufc.ics\n
+ Event status: Rescheduled\; previously 6 Feb 2027
+LOCATION:Afterpay Arena\, Sydney Olympic Park\, Australia
+URL:https://www.ufc.com/event/ufc-fight-night-february-06-2027
+CATEGORIES:UFC,Estimated Fight,Main Card
+RELATED-TO:ufc-fight-night-february-06-2027-main-card@ufc-detailed-calendar
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:ufc-fight-night-february-06-2027-fight-13323@ufc-detailed-calendar
+DTSTAMP:20261218T125334Z
+LAST-MODIFIED:20261218T125334Z
+SEQUENCE:0
+DTSTART:20270207T010000Z
+DTEND:20270207T013000Z
+SUMMARY:🥊 5. Nina Milošević vs. Josiane Nunes (estimated)
+DESCRIPTION:Estimated bout time · UFC · card placement TBD\nThe scheduled
+  time may move as earlier fights finish.\n• 135lbs/61kg Women's Bantamwe
+ ight\n• Milosevic: 10-1-0 | 30yo | Freestyle\n• Nunes: 10-4-0 | 33yo |
+  Muay Thai\n• Odds history: not checked yet\nEvent: UFC Fight Night: Sal
+ killd vs Saint Denis\nSource: https://www.ufc.com/event/ufc-fight-night-fe
+ bruary-06-2027\nMain calendar: https://staircasewit.github.io/mmacalendar/
+ ufc.ics\nEvent status: Rescheduled\; previously 6 Feb 2027
+LOCATION:Afterpay Arena\, Sydney Olympic Park\, Australia
+URL:https://www.ufc.com/event/ufc-fight-night-february-06-2027
+CATEGORIES:UFC,Estimated Fight,Main Card
+RELATED-TO:ufc-fight-night-february-06-2027-main-card@ufc-detailed-calendar
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:ufc-fight-night-february-06-2027-fight-13324@ufc-detailed-calendar
+DTSTAMP:20261218T125334Z
+LAST-MODIFIED:20261218T125334Z
+SEQUENCE:0
+DTSTART:20270207T001500Z
+DTEND:20270207T004500Z
+SUMMARY:🥊 4. Ben Johnston vs. Preston La Grange (estimated)
+DESCRIPTION:Estimated bout time · UFC · card placement TBD\nThe scheduled
+  time may move as earlier fights finish.\n• 185lbs/84kg Middleweight\n
+ • Johnston: 5-2-0 | 36yo | Striker\n• La Grange: 1-0-0 | 28yo\n• Odd
+ s history: not checked yet\nEvent: UFC Fight Night: Salkilld vs Saint Deni
+ s\nSource: https://www.ufc.com/event/ufc-fight-night-february-06-2027\nMai
+ n calendar: https://staircasewit.github.io/mmacalendar/ufc.ics\nEvent stat
+ us: Rescheduled\; previously 6 Feb 2027
+LOCATION:Afterpay Arena\, Sydney Olympic Park\, Australia
+URL:https://www.ufc.com/event/ufc-fight-night-february-06-2027
+CATEGORIES:UFC,Estimated Fight,Main Card
+RELATED-TO:ufc-fight-night-february-06-2027-main-card@ufc-detailed-calendar
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
 UID:ufc-fight-night-february-06-2027-fight-13275@ufc-detailed-calendar
 DTSTAMP:20261125T171801Z
-LAST-MODIFIED:20261125T171801Z
-SEQUENCE:0
-DTSTART:20270207T002500Z
-DTEND:20270207T005500Z
+LAST-MODIFIED:20261218T125334Z
+SEQUENCE:1
+DTSTART:20270206T233000Z
+DTEND:20270207T000000Z
 SUMMARY:🥊 3. Jonathan Micallef vs. Sam Patterson (estimated)
 DESCRIPTION:Estimated bout time · UFC · card placement TBD\nThe scheduled
   time may move as earlier fights finish.\n• 170lbs/77kg Welterweight\n
@@ -795,10 +860,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ufc-fight-night-february-06-2027-fight-13243@ufc-detailed-calendar
 DTSTAMP:20261106T142126Z
-LAST-MODIFIED:20261125T171801Z
-SEQUENCE:2
-DTSTART:20270206T231000Z
-DTEND:20270206T234000Z
+LAST-MODIFIED:20261218T125334Z
+SEQUENCE:3
+DTSTART:20270206T224500Z
+DTEND:20270206T231500Z
 SUMMARY:🥊 2. Marwan Rahiki vs. JooSang Yoo (estimated)
 DESCRIPTION:Estimated bout time · UFC · card placement TBD\nThe scheduled
   time may move as earlier fights finish.\n• 145lbs/66kg Featherweight\n
@@ -1006,19 +1071,20 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ufc-337-fight-13318@ufc-detailed-calendar
 DTSTAMP:20261215T015552Z
-LAST-MODIFIED:20261216T171839Z
-SEQUENCE:1
-DTSTART:20270221T022000Z
-DTEND:20270221T025000Z
-SUMMARY:🥊 3. Sean Strickland vs. Nassourdine Imavov (estimated)
+LAST-MODIFIED:20261218T125334Z
+SEQUENCE:2
+DTSTART:20270221T033000Z
+DTEND:20270221T040000Z
+SUMMARY:🥊 10. Sean Strickland vs. Nassourdine Imavov (estimated)
 DESCRIPTION:Estimated bout time · UFC · card placement TBD\nThe scheduled
   time may move as earlier fights finish.\n• 185lbs/84kg Middleweight · 
- Title Bout\n• Strickland: 31-7-0 | 35yo | MMA | -134 (1.75)\n• Imavov:
-  17-4-0 | 30yo | Striker | +108 (2.08)\n• Odds history:\n  ◦ 15 Dec: S
- trickland 🟢 -134 (1.75) | Imavov 🔴 +108 (2.08)\nEvent: UFC 337: Stri
- ckland vs Imavov\nSource: https://www.ufc.com/event/ufc-337\nMain calendar
- : https://staircasewit.github.io/mmacalendar/ufc.ics\nEvent status: Resche
- duled\; previously 20 Feb 2027
+ Title Bout\n• Strickland: 31-7-0 | 35yo | MMA | -135 (1.74)\n• Imavov:
+  17-4-0 | 30yo | Striker | +112 (2.12)\n• Odds history:\n  ◦ 15 Dec: S
+ trickland 🟢 -134 (1.75) | Imavov 🔴 +108 (2.08)\n  ◦ 18 Dec: Strick
+ land 🟢 -135 (1.74) | Imavov 🔴 +112 (2.12)\nEvent: UFC 337: Stricklan
+ d vs Imavov 2\nSource: https://www.ufc.com/event/ufc-337\nMain calendar: h
+ ttps://staircasewit.github.io/mmacalendar/ufc.ics\nEvent status: Reschedul
+ ed\; previously 20 Feb 2027
 LOCATION:Kia Center\, Orlando\, United States
 URL:https://www.ufc.com/event/ufc-337
 CATEGORIES:UFC,Estimated Fight,Main Card
@@ -1028,17 +1094,39 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ufc-337-fight-13319@ufc-detailed-calendar
 DTSTAMP:20261215T015552Z
-LAST-MODIFIED:20261216T171839Z
-SEQUENCE:1
-DTSTART:20270221T004000Z
-DTEND:20270221T011000Z
-SUMMARY:🥊 2. Jorge Masvidal vs. Mike Perry (estimated)
+LAST-MODIFIED:20261218T125334Z
+SEQUENCE:2
+DTSTART:20270221T030000Z
+DTEND:20270221T033000Z
+SUMMARY:🥊 9. Jorge Masvidal vs. Mike Perry (estimated)
 DESCRIPTION:Estimated bout time · UFC · card placement TBD\nThe scheduled
   time may move as earlier fights finish.\n• 170lbs/77kg Welterweight\n
- • Masvidal: 35-17-0 | 42yo | Boxer | +138 (2.38)\n• Perry: 14-8-0 | 35
+ • Masvidal: 35-17-0 | 42yo | Boxer | +150 (2.50)\n• Perry: 14-8-0 | 35
  yo | Striker | -175 (1.57)\n• Odds history:\n  ◦ 15 Dec: Masvidal 🔴
-  +138 (2.38) | Perry 🟢 -175 (1.57)\nEvent: UFC 337: Strickland vs Imavo
- v\nSource: https://www.ufc.com/event/ufc-337\nMain calendar: https://stair
+  +138 (2.38) | Perry 🟢 -175 (1.57)\n  ◦ 18 Dec: Masvidal 🔴 +150 (2
+ .50) | Perry 🟢 -175 (1.57)\nEvent: UFC 337: Strickland vs Imavov 2\nSou
+ rce: https://www.ufc.com/event/ufc-337\nMain calendar: https://staircasewi
+ t.github.io/mmacalendar/ufc.ics\nEvent status: Rescheduled\; previously 20
+  Feb 2027
+LOCATION:Kia Center\, Orlando\, United States
+URL:https://www.ufc.com/event/ufc-337
+CATEGORIES:UFC,Estimated Fight,Main Card
+RELATED-TO:ufc-337-main-card@ufc-detailed-calendar
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:ufc-337-fight-13326@ufc-detailed-calendar
+DTSTAMP:20261218T125334Z
+LAST-MODIFIED:20261218T125334Z
+SEQUENCE:0
+DTSTART:20270221T023000Z
+DTEND:20270221T030000Z
+SUMMARY:🥊 8. Caio Borralho vs. Gregory Rodrigues (estimated)
+DESCRIPTION:Estimated bout time · UFC · card placement TBD\nThe scheduled
+  time may move as earlier fights finish.\n• 185lbs/84kg Middleweight\n
+ • Borralho: 19-2-0 | 34yo | MMA\n• Rodrigues: 20-6-0 | 35yo | Grappler
+ \n• Odds history: not checked yet\nEvent: UFC 337: Strickland vs Imavov 
+ 2\nSource: https://www.ufc.com/event/ufc-337\nMain calendar: https://stair
  casewit.github.io/mmacalendar/ufc.ics\nEvent status: Rescheduled\; previou
  sly 20 Feb 2027
 LOCATION:Kia Center\, Orlando\, United States
@@ -1048,20 +1136,146 @@ RELATED-TO:ufc-337-main-card@ufc-detailed-calendar
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
-UID:ufc-337-fight-charles-jourdain-rob-font@ufc-detailed-calendar
-DTSTAMP:20261216T171839Z
-LAST-MODIFIED:20261216T171839Z
+UID:ufc-337-fight-13320@ufc-detailed-calendar
+DTSTAMP:20261218T125334Z
+LAST-MODIFIED:20261218T125334Z
 SEQUENCE:0
-DTSTART:20270220T230000Z
-DTEND:20270220T233000Z
-SUMMARY:🥊 1. Charles Jourdain vs. Rob Font (estimated)
+DTSTART:20270221T020000Z
+DTEND:20270221T023000Z
+SUMMARY:🥊 7. Charles Jourdain vs. Rob Font (estimated)
 DESCRIPTION:Estimated bout time · UFC · card placement TBD\nThe scheduled
   time may move as earlier fights finish.\n• 135lbs/61kg Bantamweight\n
  • Jourdain: 18-9-1 | 31yo | Striker\n• Font: 22-10-0 | 39yo | Striker\
- n• Odds history: not checked yet\nEvent: UFC 337: Strickland vs Imavov\n
- Source: https://www.ufc.com/event/ufc-337\nMain calendar: https://staircas
- ewit.github.io/mmacalendar/ufc.ics\nEvent status: Rescheduled\; previously
-  20 Feb 2027
+ n• Odds history: not checked yet\nEvent: UFC 337: Strickland vs Imavov 2
+ \nSource: https://www.ufc.com/event/ufc-337\nMain calendar: https://stairc
+ asewit.github.io/mmacalendar/ufc.ics\nEvent status: Rescheduled\; previous
+ ly 20 Feb 2027
+LOCATION:Kia Center\, Orlando\, United States
+URL:https://www.ufc.com/event/ufc-337
+CATEGORIES:UFC,Estimated Fight,Main Card
+RELATED-TO:ufc-337-main-card@ufc-detailed-calendar
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:ufc-337-fight-13328@ufc-detailed-calendar
+DTSTAMP:20261218T125334Z
+LAST-MODIFIED:20261218T125334Z
+SEQUENCE:0
+DTSTART:20270221T013000Z
+DTEND:20270221T020000Z
+SUMMARY:🥊 6. Maycee Barber vs. Carli Judice (estimated)
+DESCRIPTION:Estimated bout time · UFC · card placement TBD\nThe scheduled
+  time may move as earlier fights finish.\n• 125lbs/57kg Women's Flyweigh
+ t\n• Barber: 15-3-0 | 28yo | Freestyle\n• Judice: 7-2-0 | 27yo\n• Od
+ ds history: not checked yet\nEvent: UFC 337: Strickland vs Imavov 2\nSourc
+ e: https://www.ufc.com/event/ufc-337\nMain calendar: https://staircasewit.
+ github.io/mmacalendar/ufc.ics\nEvent status: Rescheduled\; previously 20 F
+ eb 2027
+LOCATION:Kia Center\, Orlando\, United States
+URL:https://www.ufc.com/event/ufc-337
+CATEGORIES:UFC,Estimated Fight,Main Card
+RELATED-TO:ufc-337-main-card@ufc-detailed-calendar
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:ufc-337-fight-13329@ufc-detailed-calendar
+DTSTAMP:20261218T125334Z
+LAST-MODIFIED:20261218T125334Z
+SEQUENCE:0
+DTSTART:20270221T010000Z
+DTEND:20270221T013000Z
+SUMMARY:🥊 5. Ryan Gandra vs. Brunno Ferreira (estimated)
+DESCRIPTION:Estimated bout time · UFC · card placement TBD\nThe scheduled
+  time may move as earlier fights finish.\n• 185lbs/84kg Middleweight\n
+ • Gandra: 11-1-0 | 31yo | MMA\n• Ferreira: 15-5-0 | 34yo | Grappler\n
+ • Odds history: not checked yet\nEvent: UFC 337: Strickland vs Imavov 2\
+ nSource: https://www.ufc.com/event/ufc-337\nMain calendar: https://stairca
+ sewit.github.io/mmacalendar/ufc.ics\nEvent status: Rescheduled\; previousl
+ y 20 Feb 2027
+LOCATION:Kia Center\, Orlando\, United States
+URL:https://www.ufc.com/event/ufc-337
+CATEGORIES:UFC,Estimated Fight,Main Card
+RELATED-TO:ufc-337-main-card@ufc-detailed-calendar
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:ufc-337-fight-13330@ufc-detailed-calendar
+DTSTAMP:20261218T125334Z
+LAST-MODIFIED:20261218T125334Z
+SEQUENCE:0
+DTSTART:20270221T003000Z
+DTEND:20270221T010000Z
+SUMMARY:🥊 4. Jéssica Andrade vs. Tina Black (estimated)
+DESCRIPTION:Estimated bout time · UFC · card placement TBD\nThe scheduled
+  time may move as earlier fights finish.\n• 115lbs/52kg Women's Strawwei
+ ght\n• Andrade: 26-15-0 | 35yo | Muay Thai\n• Black: 17-4-0 | 30yo | S
+ triker\n• Odds history: not checked yet\nEvent: UFC 337: Strickland vs I
+ mavov 2\nSource: https://www.ufc.com/event/ufc-337\nMain calendar: https:/
+ /staircasewit.github.io/mmacalendar/ufc.ics\nEvent status: Rescheduled\; p
+ reviously 20 Feb 2027
+LOCATION:Kia Center\, Orlando\, United States
+URL:https://www.ufc.com/event/ufc-337
+CATEGORIES:UFC,Estimated Fight,Main Card
+RELATED-TO:ufc-337-main-card@ufc-detailed-calendar
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:ufc-337-fight-13331@ufc-detailed-calendar
+DTSTAMP:20261218T125334Z
+LAST-MODIFIED:20261218T125334Z
+SEQUENCE:0
+DTSTART:20270221T000000Z
+DTEND:20270221T003000Z
+SUMMARY:🥊 3. Luis Hernandez vs. Mickey Gall (estimated)
+DESCRIPTION:Estimated bout time · UFC · card placement TBD\nThe scheduled
+  time may move as earlier fights finish.\n• 185lbs/84kg Middleweight\n
+ • Hernandez: 9-0-0 | 30yo | MMA\n• Gall: 7-8-0 | 35yo | Brazilian Jiu-
+ Jitsu\n• Odds history: not checked yet\nEvent: UFC 337: Strickland vs Im
+ avov 2\nSource: https://www.ufc.com/event/ufc-337\nMain calendar: https://
+ staircasewit.github.io/mmacalendar/ufc.ics\nEvent status: Rescheduled\; pr
+ eviously 20 Feb 2027
+LOCATION:Kia Center\, Orlando\, United States
+URL:https://www.ufc.com/event/ufc-337
+CATEGORIES:UFC,Estimated Fight,Main Card
+RELATED-TO:ufc-337-main-card@ufc-detailed-calendar
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:ufc-337-fight-13332@ufc-detailed-calendar
+DTSTAMP:20261218T125334Z
+LAST-MODIFIED:20261218T125334Z
+SEQUENCE:0
+DTSTART:20270220T233000Z
+DTEND:20270221T000000Z
+SUMMARY:🥊 2. Billy Quarantillo vs. Adam Livingston (estimated)
+DESCRIPTION:Estimated bout time · UFC · card placement TBD\nThe scheduled
+  time may move as earlier fights finish.\n• 155lbs/70kg Lightweight\n•
+  Quarantillo: 18-8-0 | 38yo | MMA\n• Livingston: 1-1-0 | 25yo\n• Odds 
+ history: not checked yet\nEvent: UFC 337: Strickland vs Imavov 2\nSource: 
+ https://www.ufc.com/event/ufc-337\nMain calendar: https://staircasewit.git
+ hub.io/mmacalendar/ufc.ics\nEvent status: Rescheduled\; previously 20 Feb 
+ 2027
+LOCATION:Kia Center\, Orlando\, United States
+URL:https://www.ufc.com/event/ufc-337
+CATEGORIES:UFC,Estimated Fight,Main Card
+RELATED-TO:ufc-337-main-card@ufc-detailed-calendar
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:ufc-337-fight-13333@ufc-detailed-calendar
+DTSTAMP:20261218T125334Z
+LAST-MODIFIED:20261218T125334Z
+SEQUENCE:0
+DTSTART:20270220T230000Z
+DTEND:20270220T233000Z
+SUMMARY:🥊 1. Mike Davis vs. Richie Miranda (estimated)
+DESCRIPTION:Estimated bout time · UFC · card placement TBD\nThe scheduled
+  time may move as earlier fights finish.\n• 155lbs/70kg Lightweight\n•
+  Davis: 12-4-0 | 34yo | MMA\n• Miranda: 13-2-0 | 32yo | Wrestler\n• Od
+ ds history: not checked yet\nEvent: UFC 337: Strickland vs Imavov 2\nSourc
+ e: https://www.ufc.com/event/ufc-337\nMain calendar: https://staircasewit.
+ github.io/mmacalendar/ufc.ics\nEvent status: Rescheduled\; previously 20 F
+ eb 2027
 LOCATION:Kia Center\, Orlando\, United States
 URL:https://www.ufc.com/event/ufc-337
 CATEGORIES:UFC,Estimated Fight,Main Card

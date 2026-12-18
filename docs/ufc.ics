@@ -5738,8 +5738,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ufc-fight-night-january-16-2027-main-card@ufc-detailed-calendar
 DTSTAMP:20261030T130053Z
-LAST-MODIFIED:20261216T171839Z
-SEQUENCE:6
+LAST-MODIFIED:20261218T125334Z
+SEQUENCE:7
 DTSTART:20270117T010000Z
 DTEND:20270117T040000Z
 SUMMARY:Main Card – UFC Fight Night: Rodriguez vs Garcia
@@ -5748,63 +5748,69 @@ DESCRIPTION:UFC · Main Card · 6 bouts\n📍 American Airlines Center\, Da
  ----------\n𝗕𝗢𝗨𝗧𝗦\n--------------------------------\n\n🥊
   6. 𝗬𝗮𝗶𝗿 𝗥𝗼𝗱𝗿𝗶𝗴𝘂𝗲𝘇 (#8) 🇲🇽 vs
  . 𝗦𝘁𝗲𝘃𝗲 𝗚𝗮𝗿𝗰𝗶𝗮 (#10) 🇺🇸\n• 145lbs
- /66kg Featherweight\n• Rodriguez: 21-5-0 | 34yo | Freestyle\n• Garcia:
-  19-6-0 | 34yo | Freestyle\n• Odds history: not checked yet\n\n🥊 5. 
- 𝗗𝗮𝗻𝗶𝗲𝗹 𝗥𝗼𝗱𝗿𝗶𝗴𝘂𝗲𝘇 (#15) 🇺
- 🇸 vs. 𝗥𝗼𝗯𝗲𝗿𝘁𝗼 𝗦𝗼𝗹𝗱𝗶ć 🇭🇷\n•
-  170lbs/77kg Welterweight\n• Rodriguez: 20-6-0 | 40yo | Freestyle\n• S
- oldic: 22-4-0 | 31yo | MMA\n• Odds history: not checked yet\n\n🥊 4. 
- 𝗖𝗵𝗶𝗱𝗶 𝗡𝗷𝗼𝗸𝘂𝗮𝗻𝗶 🇺🇸 vs. 𝗜
- 𝗴𝗻𝗮𝗰𝗶𝗼 𝗕𝗮𝗵𝗮𝗺𝗼𝗻𝗱𝗲𝘀 🇨🇱
- \n• 170lbs/77kg Welterweight\n• Njokuani: 26-12-0 | 38yo | MMA\n• Ba
- hamondes: 18-7-0 | 29yo | Freestyle\n• Odds history: not checked yet\n\n
- 🥊 3. 𝗚𝗲𝗼𝗳𝗳 𝗡𝗲𝗮𝗹 🇺🇸 vs. 𝗖𝗵𝗿
- 𝗶𝘀 𝗖𝘂𝗿𝘁𝗶𝘀 🇺🇸\n• 170lbs/77kg Welterweight\n
- • Neal: 16-8-0 | 36yo | Striker\n• Curtis: 32-13-0 | 39yo | MMA\n• O
- dds history: not checked yet\n\n🥊 2. 𝗗𝗶𝗲𝗴𝗼 𝗙𝗲𝗿
- 𝗿𝗲𝗶𝗿𝗮 🇧🇷 vs. 𝗠𝗮𝗿𝗤𝘂𝗲𝗹 𝗠𝗲
- 𝗱𝗲𝗿𝗼𝘀 🇺🇸\n• 155lbs/70kg Lightweight\n• Ferreira: 
- 20-7-0 | 41yo | MMA\n• Mederos: 12-1-1 | 30yo | MMA\n• Odds history: n
- ot checked yet\n\n🥊 1. 𝗠𝗮𝗴𝗼𝗺𝗲𝗱 𝗭𝗮𝘆𝗻
- 𝘂𝗸𝗼𝘃 🇷🇺 vs. 𝗣𝗶𝗲𝗿𝗼 𝗚𝘂𝗮𝘆𝗹
- 𝘂𝗽𝗼 🇵🇪\n• 155lbs/70kg Lightweight\n• Zaynukov: 9-0-0 | 
- 32yo | Grappler\n• Guaylupo: 1-0-0 | 22yo\n• Odds history: not checked
-  yet\n\n--------------------------------\nSource: https://www.ufc.com/even
- t/ufc-fight-night-january-16-2027\nFull odds log: https://staircasewit.git
- hub.io/mmacalendar/odds-history.html\nEvent status: Scheduled
+ /66kg Featherweight\n• Rodriguez: 21-5-0 | 34yo | Freestyle | +105 (2.05
+ )\n• Garcia: 19-6-0 | 34yo | Freestyle | -124 (1.81)\n• Odds history:\
+ n  ◦ 18 Dec: Rodriguez 🔴 +105 (2.05) | Garcia 🟢 -124 (1.81)\n\n
+ 🥊 5. 𝗗𝗮𝗻𝗶𝗲𝗹 𝗥𝗼𝗱𝗿𝗶𝗴𝘂𝗲𝘇 (#15
+ ) 🇺🇸 vs. 𝗥𝗼𝗯𝗲𝗿𝘁𝗼 𝗦𝗼𝗹𝗱𝗶ć 🇭
+ 🇷\n• 170lbs/77kg Welterweight\n• Rodriguez: 20-6-0 | 40yo | Freesty
+ le\n• Soldic: 22-4-0 | 31yo | MMA\n• Odds history: not checked yet\n\n
+ 🥊 4. 𝗖𝗵𝗶𝗱𝗶 𝗡𝗷𝗼𝗸𝘂𝗮𝗻𝗶 🇺🇸 vs.
+  𝗜𝗴𝗻𝗮𝗰𝗶𝗼 𝗕𝗮𝗵𝗮𝗺𝗼𝗻𝗱𝗲𝘀 
+ 🇨🇱\n• 170lbs/77kg Welterweight\n• Njokuani: 26-12-0 | 38yo | MMA
+ \n• Bahamondes: 18-7-0 | 29yo | Freestyle\n• Odds history: not checked
+  yet\n\n🥊 3. 𝗚𝗲𝗼𝗳𝗳 𝗡𝗲𝗮𝗹 🇺🇸 vs. 𝗖
+ 𝗵𝗿𝗶𝘀 𝗖𝘂𝗿𝘁𝗶𝘀 🇺🇸\n• 170lbs/77kg Welter
+ weight\n• Neal: 16-8-0 | 36yo | Striker\n• Curtis: 32-13-0 | 39yo | MM
+ A\n• Odds history: not checked yet\n\n🥊 2. 𝗗𝗶𝗲𝗴𝗼 𝗙
+ 𝗲𝗿𝗿𝗲𝗶𝗿𝗮 🇧🇷 vs. 𝗠𝗮𝗿𝗤𝘂𝗲𝗹 
+ 𝗠𝗲𝗱𝗲𝗿𝗼𝘀 🇺🇸\n• 155lbs/70kg Lightweight\n• Fe
+ rreira: 20-7-0 | 41yo | MMA\n• Mederos: 12-1-1 | 30yo | MMA\n• Odds hi
+ story: not checked yet\n\n🥊 1. 𝗠𝗮𝗴𝗼𝗺𝗲𝗱 𝗭𝗮
+ 𝘆𝗻𝘂𝗸𝗼𝘃 🇷🇺 vs. 𝗣𝗶𝗲𝗿𝗼 𝗚𝘂𝗮
+ 𝘆𝗹𝘂𝗽𝗼 🇵🇪\n• 155lbs/70kg Lightweight\n• Zaynukov: 
+ 9-0-0 | 32yo | Grappler\n• Guaylupo: 1-0-0 | 22yo\n• Odds history: not
+  checked yet\n\n--------------------------------\nSource: https://www.ufc.
+ com/event/ufc-fight-night-january-16-2027\nOdds source: https://www.bestfi
+ ghtodds.com/ · best available line · checked Monday and Friday\nFull odd
+ s log: https://staircasewit.github.io/mmacalendar/odds-history.html\nEvent
+  status: Scheduled
 X-ALT-DESC;FMTTYPE=text/html:<html><body><p>UFC · Main Card · 6 bouts<br>
  📍 American Airlines Center\, Dallas\, United States<br>🕒 01:00–04:
  00 Ireland</p><p>--------------------------------<br><strong>𝗕𝗢𝗨
  𝗧𝗦</strong><br>--------------------------------</p><p><strong>🥊 6
  . 𝗬𝗮𝗶𝗿 𝗥𝗼𝗱𝗿𝗶𝗴𝘂𝗲𝘇 (#8) 🇲🇽 vs. 
  𝗦𝘁𝗲𝘃𝗲 𝗚𝗮𝗿𝗰𝗶𝗮 (#10) 🇺🇸</strong><br>
- • 145lbs/66kg Featherweight<br>• Rodriguez: 21-5-0 | 34yo | Freestyle<
- br>• Garcia: 19-6-0 | 34yo | Freestyle<br>• Odds history: not checked 
- yet</p><p><strong>🥊 5. 𝗗𝗮𝗻𝗶𝗲𝗹 𝗥𝗼𝗱𝗿𝗶
- 𝗴𝘂𝗲𝘇 (#15) 🇺🇸 vs. 𝗥𝗼𝗯𝗲𝗿𝘁𝗼 𝗦𝗼
- 𝗹𝗱𝗶ć 🇭🇷</strong><br>• 170lbs/77kg Welterweight<br>• Ro
- driguez: 20-6-0 | 40yo | Freestyle<br>• Soldic: 22-4-0 | 31yo | MMA<br>
- • Odds history: not checked yet</p><p><strong>🥊 4. 𝗖𝗵𝗶𝗱
- 𝗶 𝗡𝗷𝗼𝗸𝘂𝗮𝗻𝗶 🇺🇸 vs. 𝗜𝗴𝗻𝗮𝗰
- 𝗶𝗼 𝗕𝗮𝗵𝗮𝗺𝗼𝗻𝗱𝗲𝘀 🇨🇱</strong><br>•
-  170lbs/77kg Welterweight<br>• Njokuani: 26-12-0 | 38yo | MMA<br>• Bah
- amondes: 18-7-0 | 29yo | Freestyle<br>• Odds history: not checked yet</p
- ><p><strong>🥊 3. 𝗚𝗲𝗼𝗳𝗳 𝗡𝗲𝗮𝗹 🇺🇸 vs. 
- 𝗖𝗵𝗿𝗶𝘀 𝗖𝘂𝗿𝘁𝗶𝘀 🇺🇸</strong><br>• 170
- lbs/77kg Welterweight<br>• Neal: 16-8-0 | 36yo | Striker<br>• Curtis: 
- 32-13-0 | 39yo | MMA<br>• Odds history: not checked yet</p><p><strong>
- 🥊 2. 𝗗𝗶𝗲𝗴𝗼 𝗙𝗲𝗿𝗿𝗲𝗶𝗿𝗮 🇧🇷 vs.
-  𝗠𝗮𝗿𝗤𝘂𝗲𝗹 𝗠𝗲𝗱𝗲𝗿𝗼𝘀 🇺🇸</stron
- g><br>• 155lbs/70kg Lightweight<br>• Ferreira: 20-7-0 | 41yo | MMA<br>
- • Mederos: 12-1-1 | 30yo | MMA<br>• Odds history: not checked yet</p><
- p><strong>🥊 1. 𝗠𝗮𝗴𝗼𝗺𝗲𝗱 𝗭𝗮𝘆𝗻𝘂𝗸
- 𝗼𝘃 🇷🇺 vs. 𝗣𝗶𝗲𝗿𝗼 𝗚𝘂𝗮𝘆𝗹𝘂𝗽
- 𝗼 🇵🇪</strong><br>• 155lbs/70kg Lightweight<br>• Zaynukov: 9-0
- -0 | 32yo | Grappler<br>• Guaylupo: 1-0-0 | 22yo<br>• Odds history: no
- t checked yet</p><p>--------------------------------<br>Source: <a href="h
- ttps://www.ufc.com/event/ufc-fight-night-january-16-2027">UFC.com</a><br>F
- ull odds log: <a href="https://staircasewit.github.io/mmacalendar/odds-his
- tory.html">view history</a><br>Event status: Scheduled</p></body></html>
+ • 145lbs/66kg Featherweight<br>• Rodriguez: 21-5-0 | 34yo | Freestyle 
+ | +105 (2.05)<br>• Garcia: 19-6-0 | 34yo | Freestyle | -124 (1.81)<br>
+ • Odds history:<br>◦ 18 Dec: Rodriguez 🔴 +105 (2.05) | Garcia 🟢 
+ -124 (1.81)</p><p><strong>🥊 5. 𝗗𝗮𝗻𝗶𝗲𝗹 𝗥𝗼𝗱
+ 𝗿𝗶𝗴𝘂𝗲𝘇 (#15) 🇺🇸 vs. 𝗥𝗼𝗯𝗲𝗿𝘁𝗼 
+ 𝗦𝗼𝗹𝗱𝗶ć 🇭🇷</strong><br>• 170lbs/77kg Welterweight<b
+ r>• Rodriguez: 20-6-0 | 40yo | Freestyle<br>• Soldic: 22-4-0 | 31yo | 
+ MMA<br>• Odds history: not checked yet</p><p><strong>🥊 4. 𝗖𝗵
+ 𝗶𝗱𝗶 𝗡𝗷𝗼𝗸𝘂𝗮𝗻𝗶 🇺🇸 vs. 𝗜𝗴𝗻
+ 𝗮𝗰𝗶𝗼 𝗕𝗮𝗵𝗮𝗺𝗼𝗻𝗱𝗲𝘀 🇨🇱</strong
+ ><br>• 170lbs/77kg Welterweight<br>• Njokuani: 26-12-0 | 38yo | MMA<br
+ >• Bahamondes: 18-7-0 | 29yo | Freestyle<br>• Odds history: not checke
+ d yet</p><p><strong>🥊 3. 𝗚𝗲𝗼𝗳𝗳 𝗡𝗲𝗮𝗹 🇺🇸
+  vs. 𝗖𝗵𝗿𝗶𝘀 𝗖𝘂𝗿𝘁𝗶𝘀 🇺🇸</strong><br>
+ • 170lbs/77kg Welterweight<br>• Neal: 16-8-0 | 36yo | Striker<br>• C
+ urtis: 32-13-0 | 39yo | MMA<br>• Odds history: not checked yet</p><p><st
+ rong>🥊 2. 𝗗𝗶𝗲𝗴𝗼 𝗙𝗲𝗿𝗿𝗲𝗶𝗿𝗮 🇧
+ 🇷 vs. 𝗠𝗮𝗿𝗤𝘂𝗲𝗹 𝗠𝗲𝗱𝗲𝗿𝗼𝘀 🇺
+ 🇸</strong><br>• 155lbs/70kg Lightweight<br>• Ferreira: 20-7-0 | 41y
+ o | MMA<br>• Mederos: 12-1-1 | 30yo | MMA<br>• Odds history: not check
+ ed yet</p><p><strong>🥊 1. 𝗠𝗮𝗴𝗼𝗺𝗲𝗱 𝗭𝗮𝘆𝗻
+ 𝘂𝗸𝗼𝘃 🇷🇺 vs. 𝗣𝗶𝗲𝗿𝗼 𝗚𝘂𝗮𝘆𝗹
+ 𝘂𝗽𝗼 🇵🇪</strong><br>• 155lbs/70kg Lightweight<br>• Zaynu
+ kov: 9-0-0 | 32yo | Grappler<br>• Guaylupo: 1-0-0 | 22yo<br>• Odds his
+ tory: not checked yet</p><p>--------------------------------<br>Source: <a
+  href="https://www.ufc.com/event/ufc-fight-night-january-16-2027">UFC.com<
+ /a><br>Odds source: <a href="https://www.bestfightodds.com/">BestFightOdds
+ </a> · best available line · checked Monday and Friday<br>Full odds log:
+  <a href="https://staircasewit.github.io/mmacalendar/odds-history.html">vi
+ ew history</a><br>Event status: Scheduled</p></body></html>
 LOCATION:American Airlines Center\, Dallas\, United States
 URL:https://www.ufc.com/event/ufc-fight-night-january-16-2027
 CATEGORIES:UFC,Main Card
@@ -5844,8 +5850,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ufc-fight-night-january-23-2027-main-card@ufc-detailed-calendar
 DTSTAMP:20261116T155309Z
-LAST-MODIFIED:20261216T171839Z
-SEQUENCE:5
+LAST-MODIFIED:20261218T125334Z
+SEQUENCE:6
 DTSTART:20270124T010000Z
 DTEND:20270124T040000Z
 SUMMARY:Main Card – UFC Fight Night: Brady vs Bonfim
@@ -5855,55 +5861,56 @@ DESCRIPTION:UFC · Main Card · 12 bouts announced · placement TBD\n📍 M
  -------------------------\n𝗕𝗢𝗨𝗧𝗦\n-------------------------
  -------\n\n🥊 12. 𝗦𝗲𝗮𝗻 𝗕𝗿𝗮𝗱𝘆 (#6) 🇺🇸 vs
  . 𝗚𝗮𝗯𝗿𝗶𝗲𝗹 𝗕𝗼𝗻𝗳𝗶𝗺 (#5) 🇧🇷\n•
-  170lbs/77kg Welterweight\n• Brady: 19-2-0 | 34yo | Jiu-Jitsu | +125 (2.
- 25)\n• Bonfim: 20-1-0 | 29yo | Striker | -150 (1.67)\n• Odds history:\
+  170lbs/77kg Welterweight\n• Brady: 19-2-0 | 34yo | Jiu-Jitsu | +128 (2.
+ 28)\n• Bonfim: 20-1-0 | 29yo | Striker | -150 (1.67)\n• Odds history:\
  n  ◦ 30 Nov: Brady 🔴 +120 (2.20) | Bonfim 🟢 -150 (1.67)\n  ◦ 7 D
- ec: Brady 🔴 +125 (2.25) | Bonfim 🟢 -150 (1.67)\n\n🥊 11. 𝗣𝗮
- 𝘁 𝗦𝗮𝗯𝗮𝘁𝗶𝗻𝗶 (#13) 🇺🇸 vs. 𝗩𝗶𝗻𝗶
- 𝗰𝗶𝘂𝘀 𝗢𝗹𝗶𝘃𝗲𝗶𝗿𝗮 🇧🇷\n• 145lbs/66k
- g Featherweight\n• Sabatini: 22-5-0 | 36yo | Brazilian Jiu-Jitsu\n• Ol
- iveira: 24-4-0 | 31yo | MMA\n• Odds history: not checked yet\n\n🥊 10.
-  𝗡𝗲𝗶𝗹 𝗠𝗮𝗴𝗻𝘆 🇺🇸 vs. 𝗗𝗮𝗻𝗶𝗶
- 𝗹 𝗗𝗼𝗻𝗰𝗵𝗲𝗻𝗸𝗼 🇺🇦\n• 170lbs/77kg Welter
- weight\n• Magny: 32-15-0 | 39yo\n• Donchenko: 16-2-0 | 25yo | Kickboxe
- r\n• Odds history: not checked yet\n\n🥊 9. 𝗔𝘇𝗮𝗺𝗮𝘁 
- 𝗕𝗲𝗸𝗼𝗲𝘃 🇷🇺 vs. 𝗘𝗿𝗶𝗰 𝗠𝗰𝗖𝗼
- 𝗻𝗶𝗰𝗼 🇺🇸\n• 185lbs/84kg Middleweight\n• Bekoev: 20-5-
- 0 | 31yo | MMA\n• McConico: 11-5-1 | 36yo | Freestyle\n• Odds history:
-  not checked yet\n\n🥊 8. 𝗬𝗮𝗱𝗶𝗲𝗿 𝗱𝗲𝗹 𝗩𝗮
- 𝗹𝗹𝗲 🇨🇺 vs. 𝗘𝘇𝗿𝗮 𝗘𝗹𝗹𝗶𝗼𝘁 🇺
- 🇸\n• 145lbs/66kg Featherweight\n• del Valle: 11-1-0 | 30yo | MMA\n
- • Elliot: 8-0-0 | 26yo\n• Odds history: not checked yet\n\n🥊 7. 
- 𝗗𝗮𝗺𝗶𝗮𝗻 𝗣𝗶𝘄𝗼𝘄𝗮𝗿𝗰𝘇𝘆𝗸 🇵
- 🇱 vs. 𝗙𝗲𝗹𝗶𝗽𝗲 𝗙𝗿𝗮𝗻𝗰𝗼 🇧🇷\n• 2
- 05lbs/93kg Light Heavyweight\n• Piwowarczyk: 1-0-0 | 29yo\n• Franco: 1
- 1-3-0 | 26yo | MMA\n• Odds history: not checked yet\n\n🥊 6. 𝗧𝗿
- 𝗲𝗻𝘁 𝗠𝗶𝗹𝗹𝗲𝗿 🇺🇸 vs. 𝗡𝗶𝗰𝗸 𝗞
- 𝗹𝗲𝗶𝗻 🇺🇸\n• 185lbs/84kg Middleweight\n• Miller: 1-1-0
-  | 31yo\n• Klein: 6-4-0 | 31yo | Freestyle\n• Odds history: not checke
- d yet\n\n🥊 5. 𝗥𝗮𝗺𝗼𝗻 𝗧𝗮𝘃𝗲𝗿𝗮𝘀 🇺
- 🇸 vs. 𝗥𝗼𝗺𝗮𝗻 𝗣𝘂𝗴𝗮 🇺🇸\n• 145lbs/66kg F
- eatherweight\n• Taveras: 10-4-0 | 33yo | MMA\n• Puga: 1-0-0 | 30yo\n
- • Odds history: not checked yet\n\n🥊 4. 𝗝𝗮𝗺𝗮𝗹𝗹 𝗘
- 𝗺𝗺𝗲𝗿𝘀 🇺🇸 vs. 𝗥𝗮𝗺𝗶𝗿𝗼 𝗝𝗶𝗺
- 𝗲𝗻𝗲𝘇 🇲🇽\n• 145lbs/66kg Featherweight\n• Emmers: 23-8
- -0 | 37yo | Kickboxer\n• Jimenez: 1-0-0 | 28yo\n• Odds history: not ch
- ecked yet\n\n🥊 3. 𝗔𝗻𝗻𝗮 𝗠𝗲𝗹𝗶𝘀𝗮𝗻𝗼 
- 🇺🇸 vs. 𝗠𝗮𝗿𝗶𝗻𝗮 𝗦𝗽𝗮𝘀𝗶ć 🇷🇸\n•
-  115lbs/52kg Women's Strawweight\n• Melisano: 6-2-0 | 29yo | Striker\n
- • Spasic: 7-2-0 | 32yo | Striker\n• Odds history: not checked yet\n\n
- 🥊 2. 𝗧𝘆 𝗠𝗶𝗹𝗹𝗲𝗿 🇺🇸 vs. 𝗖𝗵𝗿𝗶
- 𝘀𝘁𝗼𝗽𝗵𝗲𝗿 𝗔𝗹𝘃𝗶𝗱𝗿𝗲𝘇 🇺🇸\n
- • 170lbs/77kg Welterweight\n• Miller: 8-0-0 | 26yo | Boxing\n• Alvid
- rez: 1-0-0 | 30yo\n• Odds history: not checked yet\n\n🥊 1. 𝗦𝗺
- 𝗶𝗹𝗹𝗮 𝗦𝘂𝗻𝗱𝗲𝗹𝗹 🇸🇪 vs. 𝗠𝗲𝗹
- 𝗶𝘀𝘀𝗮 𝗠𝘂𝗹𝗹𝗶𝗻𝘀 🇪🇳\n• 135lbs/61kg Wo
- men's Bantamweight\n• Sundell: 1-0-0 | 22yo\n• Mullins: 7-3-0 | 35yo |
-  MMA\n• Odds history: not checked yet\n\n-------------------------------
- -\nSource: https://www.ufc.com/event/ufc-fight-night-january-23-2027\nOdds
-  source: https://www.bestfightodds.com/ · best available line · checked 
- Monday and Friday\nFull odds log: https://staircasewit.github.io/mmacalend
- ar/odds-history.html\nEvent status: Rescheduled\; previously 23 Jan 2027
+ ec: Brady 🔴 +125 (2.25) | Bonfim 🟢 -150 (1.67)\n  ◦ 18 Dec: Brady 
+ 🔴 +128 (2.28) | Bonfim 🟢 -150 (1.67)\n\n🥊 11. 𝗣𝗮𝘁 𝗦
+ 𝗮𝗯𝗮𝘁𝗶𝗻𝗶 (#13) 🇺🇸 vs. 𝗩𝗶𝗻𝗶𝗰𝗶
+ 𝘂𝘀 𝗢𝗹𝗶𝘃𝗲𝗶𝗿𝗮 🇧🇷\n• 145lbs/66kg Feathe
+ rweight\n• Sabatini: 22-5-0 | 36yo | Brazilian Jiu-Jitsu\n• Oliveira: 
+ 24-4-0 | 31yo | MMA\n• Odds history: not checked yet\n\n🥊 10. 𝗡
+ 𝗲𝗶𝗹 𝗠𝗮𝗴𝗻𝘆 🇺🇸 vs. 𝗗𝗮𝗻𝗶𝗶𝗹 
+ 𝗗𝗼𝗻𝗰𝗵𝗲𝗻𝗸𝗼 🇺🇦\n• 170lbs/77kg Welterweigh
+ t\n• Magny: 32-15-0 | 39yo\n• Donchenko: 16-2-0 | 25yo | Kickboxer\n
+ • Odds history: not checked yet\n\n🥊 9. 𝗔𝘇𝗮𝗺𝗮𝘁 𝗕
+ 𝗲𝗸𝗼𝗲𝘃 🇷🇺 vs. 𝗘𝗿𝗶𝗰 𝗠𝗰𝗖𝗼𝗻
+ 𝗶𝗰𝗼 🇺🇸\n• 185lbs/84kg Middleweight\n• Bekoev: 20-5-0 | 
+ 31yo | MMA\n• McConico: 11-5-1 | 36yo | Freestyle\n• Odds history: not
+  checked yet\n\n🥊 8. 𝗬𝗮𝗱𝗶𝗲𝗿 𝗱𝗲𝗹 𝗩𝗮𝗹
+ 𝗹𝗲 🇨🇺 vs. 𝗘𝘇𝗿𝗮 𝗘𝗹𝗹𝗶𝗼𝘁 🇺🇸\n
+ • 145lbs/66kg Featherweight\n• del Valle: 11-1-0 | 30yo | MMA\n• Ell
+ iot: 8-0-0 | 26yo\n• Odds history: not checked yet\n\n🥊 7. 𝗗𝗮
+ 𝗺𝗶𝗮𝗻 𝗣𝗶𝘄𝗼𝘄𝗮𝗿𝗰𝘇𝘆𝗸 🇵🇱 vs.
+  𝗙𝗲𝗹𝗶𝗽𝗲 𝗙𝗿𝗮𝗻𝗰𝗼 🇧🇷\n• 205lbs/93
+ kg Light Heavyweight\n• Piwowarczyk: 1-0-0 | 29yo\n• Franco: 11-3-0 | 
+ 26yo | MMA\n• Odds history: not checked yet\n\n🥊 6. 𝗧𝗿𝗲𝗻
+ 𝘁 𝗠𝗶𝗹𝗹𝗲𝗿 🇺🇸 vs. 𝗡𝗶𝗰𝗸 𝗞𝗹𝗲
+ 𝗶𝗻 🇺🇸\n• 185lbs/84kg Middleweight\n• Miller: 1-1-0 | 31yo\
+ n• Klein: 6-4-0 | 31yo | Freestyle\n• Odds history: not checked yet\n\
+ n🥊 5. 𝗥𝗮𝗺𝗼𝗻 𝗧𝗮𝘃𝗲𝗿𝗮𝘀 🇺🇸 vs. 
+ 𝗥𝗼𝗺𝗮𝗻 𝗣𝘂𝗴𝗮 🇺🇸\n• 145lbs/66kg Featherwei
+ ght\n• Taveras: 10-4-0 | 33yo | MMA\n• Puga: 1-0-0 | 30yo\n• Odds hi
+ story: not checked yet\n\n🥊 4. 𝗝𝗮𝗺𝗮𝗹𝗹 𝗘𝗺𝗺
+ 𝗲𝗿𝘀 🇺🇸 vs. 𝗥𝗮𝗺𝗶𝗿𝗼 𝗝𝗶𝗺𝗲𝗻
+ 𝗲𝘇 🇲🇽\n• 145lbs/66kg Featherweight\n• Emmers: 23-8-0 | 37y
+ o | Kickboxer\n• Jimenez: 1-0-0 | 28yo\n• Odds history: not checked ye
+ t\n\n🥊 3. 𝗔𝗻𝗻𝗮 𝗠𝗲𝗹𝗶𝘀𝗮𝗻𝗼 🇺🇸 vs
+ . 𝗠𝗮𝗿𝗶𝗻𝗮 𝗦𝗽𝗮𝘀𝗶ć 🇷🇸\n• 115lbs/52k
+ g Women's Strawweight\n• Melisano: 6-2-0 | 29yo | Striker\n• Spasic: 7
+ -2-0 | 32yo | Striker\n• Odds history: not checked yet\n\n🥊 2. 𝗧
+ 𝘆 𝗠𝗶𝗹𝗹𝗲𝗿 🇺🇸 vs. 𝗖𝗵𝗿𝗶𝘀𝘁𝗼
+ 𝗽𝗵𝗲𝗿 𝗔𝗹𝘃𝗶𝗱𝗿𝗲𝘇 🇺🇸\n• 170lbs/77k
+ g Welterweight\n• Miller: 8-0-0 | 26yo | Boxing\n• Alvidrez: 1-0-0 | 3
+ 0yo\n• Odds history: not checked yet\n\n🥊 1. 𝗦𝗺𝗶𝗹𝗹𝗮
+  𝗦𝘂𝗻𝗱𝗲𝗹𝗹 🇸🇪 vs. 𝗠𝗲𝗹𝗶𝘀𝘀𝗮 
+ 𝗠𝘂𝗹𝗹𝗶𝗻𝘀 🇪🇳\n• 135lbs/61kg Women's Bantamweigh
+ t\n• Sundell: 1-0-0 | 22yo\n• Mullins: 7-3-0 | 35yo | MMA\n• Odds hi
+ story: not checked yet\n\n--------------------------------\nSource: https:
+ //www.ufc.com/event/ufc-fight-night-january-23-2027\nOdds source: https://
+ www.bestfightodds.com/ · best available line · checked Monday and Friday
+ \nFull odds log: https://staircasewit.github.io/mmacalendar/odds-history.h
+ tml\nEvent status: Rescheduled\; previously 23 Jan 2027
 X-ALT-DESC;FMTTYPE=text/html:<html><body><p>UFC · Main Card · 12 bouts an
  nounced · placement TBD<br>📍 Meta APEX\, Las Vegas\, United States<br>
  🕒 01:00–04:00 Ireland<br>This provisional entry updates automatically
@@ -5912,60 +5919,61 @@ X-ALT-DESC;FMTTYPE=text/html:<html><body><p>UFC · Main Card · 12 bouts an
  p><strong>🥊 12. 𝗦𝗲𝗮𝗻 𝗕𝗿𝗮𝗱𝘆 (#6) 🇺🇸 vs.
   𝗚𝗮𝗯𝗿𝗶𝗲𝗹 𝗕𝗼𝗻𝗳𝗶𝗺 (#5) 🇧🇷</stro
  ng><br>• 170lbs/77kg Welterweight<br>• Brady: 19-2-0 | 34yo | Jiu-Jits
- u | +125 (2.25)<br>• Bonfim: 20-1-0 | 29yo | Striker | -150 (1.67)<br>
+ u | +128 (2.28)<br>• Bonfim: 20-1-0 | 29yo | Striker | -150 (1.67)<br>
  • Odds history:<br>◦ 30 Nov: Brady 🔴 +120 (2.20) | Bonfim 🟢 -150
-  (1.67)<br>◦ 7 Dec: Brady 🔴 +125 (2.25) | Bonfim 🟢 -150 (1.67)</p>
- <p><strong>🥊 11. 𝗣𝗮𝘁 𝗦𝗮𝗯𝗮𝘁𝗶𝗻𝗶 (#13) 
- 🇺🇸 vs. 𝗩𝗶𝗻𝗶𝗰𝗶𝘂𝘀 𝗢𝗹𝗶𝘃𝗲𝗶𝗿
- 𝗮 🇧🇷</strong><br>• 145lbs/66kg Featherweight<br>• Sabatini: 2
- 2-5-0 | 36yo | Brazilian Jiu-Jitsu<br>• Oliveira: 24-4-0 | 31yo | MMA<br
- >• Odds history: not checked yet</p><p><strong>🥊 10. 𝗡𝗲𝗶𝗹
-  𝗠𝗮𝗴𝗻𝘆 🇺🇸 vs. 𝗗𝗮𝗻𝗶𝗶𝗹 𝗗𝗼𝗻
- 𝗰𝗵𝗲𝗻𝗸𝗼 🇺🇦</strong><br>• 170lbs/77kg Welterweight
- <br>• Magny: 32-15-0 | 39yo<br>• Donchenko: 16-2-0 | 25yo | Kickboxer<
- br>• Odds history: not checked yet</p><p><strong>🥊 9. 𝗔𝘇𝗮
- 𝗺𝗮𝘁 𝗕𝗲𝗸𝗼𝗲𝘃 🇷🇺 vs. 𝗘𝗿𝗶𝗰 𝗠
- 𝗰𝗖𝗼𝗻𝗶𝗰𝗼 🇺🇸</strong><br>• 185lbs/84kg Middlewe
- ight<br>• Bekoev: 20-5-0 | 31yo | MMA<br>• McConico: 11-5-1 | 36yo | F
- reestyle<br>• Odds history: not checked yet</p><p><strong>🥊 8. 𝗬
- 𝗮𝗱𝗶𝗲𝗿 𝗱𝗲𝗹 𝗩𝗮𝗹𝗹𝗲 🇨🇺 vs. 𝗘
- 𝘇𝗿𝗮 𝗘𝗹𝗹𝗶𝗼𝘁 🇺🇸</strong><br>• 145lbs/66kg
-  Featherweight<br>• del Valle: 11-1-0 | 30yo | MMA<br>• Elliot: 8-0-0 
- | 26yo<br>• Odds history: not checked yet</p><p><strong>🥊 7. 𝗗𝗮
- 𝗺𝗶𝗮𝗻 𝗣𝗶𝘄𝗼𝘄𝗮𝗿𝗰𝘇𝘆𝗸 🇵🇱 vs.
-  𝗙𝗲𝗹𝗶𝗽𝗲 𝗙𝗿𝗮𝗻𝗰𝗼 🇧🇷</strong><br>
- • 205lbs/93kg Light Heavyweight<br>• Piwowarczyk: 1-0-0 | 29yo<br>• 
- Franco: 11-3-0 | 26yo | MMA<br>• Odds history: not checked yet</p><p><st
- rong>🥊 6. 𝗧𝗿𝗲𝗻𝘁 𝗠𝗶𝗹𝗹𝗲𝗿 🇺🇸 vs. 
- 𝗡𝗶𝗰𝗸 𝗞𝗹𝗲𝗶𝗻 🇺🇸</strong><br>• 185lbs/84kg
-  Middleweight<br>• Miller: 1-1-0 | 31yo<br>• Klein: 6-4-0 | 31yo | Fre
- estyle<br>• Odds history: not checked yet</p><p><strong>🥊 5. 𝗥𝗮
- 𝗺𝗼𝗻 𝗧𝗮𝘃𝗲𝗿𝗮𝘀 🇺🇸 vs. 𝗥𝗼𝗺𝗮
- 𝗻 𝗣𝘂𝗴𝗮 🇺🇸</strong><br>• 145lbs/66kg Featherweight<b
- r>• Taveras: 10-4-0 | 33yo | MMA<br>• Puga: 1-0-0 | 30yo<br>• Odds h
- istory: not checked yet</p><p><strong>🥊 4. 𝗝𝗮𝗺𝗮𝗹𝗹 
- 𝗘𝗺𝗺𝗲𝗿𝘀 🇺🇸 vs. 𝗥𝗮𝗺𝗶𝗿𝗼 𝗝𝗶
- 𝗺𝗲𝗻𝗲𝘇 🇲🇽</strong><br>• 145lbs/66kg Featherweight<br
- >• Emmers: 23-8-0 | 37yo | Kickboxer<br>• Jimenez: 1-0-0 | 28yo<br>•
-  Odds history: not checked yet</p><p><strong>🥊 3. 𝗔𝗻𝗻𝗮 𝗠
- 𝗲𝗹𝗶𝘀𝗮𝗻𝗼 🇺🇸 vs. 𝗠𝗮𝗿𝗶𝗻𝗮 𝗦
- 𝗽𝗮𝘀𝗶ć 🇷🇸</strong><br>• 115lbs/52kg Women&#39\;s Straw
- weight<br>• Melisano: 6-2-0 | 29yo | Striker<br>• Spasic: 7-2-0 | 32yo
-  | Striker<br>• Odds history: not checked yet</p><p><strong>🥊 2. 𝗧
- 𝘆 𝗠𝗶𝗹𝗹𝗲𝗿 🇺🇸 vs. 𝗖𝗵𝗿𝗶𝘀𝘁𝗼
- 𝗽𝗵𝗲𝗿 𝗔𝗹𝘃𝗶𝗱𝗿𝗲𝘇 🇺🇸</strong><br>•
-  170lbs/77kg Welterweight<br>• Miller: 8-0-0 | 26yo | Boxing<br>• Alvi
- drez: 1-0-0 | 30yo<br>• Odds history: not checked yet</p><p><strong>🥊
-  1. 𝗦𝗺𝗶𝗹𝗹𝗮 𝗦𝘂𝗻𝗱𝗲𝗹𝗹 🇸🇪 vs. 
- 𝗠𝗲𝗹𝗶𝘀𝘀𝗮 𝗠𝘂𝗹𝗹𝗶𝗻𝘀 🇪🇳</strong
- ><br>• 135lbs/61kg Women&#39\;s Bantamweight<br>• Sundell: 1-0-0 | 22y
- o<br>• Mullins: 7-3-0 | 35yo | MMA<br>• Odds history: not checked yet<
- /p><p>--------------------------------<br>Source: <a href="https://www.ufc
- .com/event/ufc-fight-night-january-23-2027">UFC.com</a><br>Odds source: <a
-  href="https://www.bestfightodds.com/">BestFightOdds</a> · best available
-  line · checked Monday and Friday<br>Full odds log: <a href="https://stai
- rcasewit.github.io/mmacalendar/odds-history.html">view history</a><br>Even
- t status: Rescheduled\; previously 23 Jan 2027</p></body></html>
+  (1.67)<br>◦ 7 Dec: Brady 🔴 +125 (2.25) | Bonfim 🟢 -150 (1.67)<br>
+ ◦ 18 Dec: Brady 🔴 +128 (2.28) | Bonfim 🟢 -150 (1.67)</p><p><strong
+ >🥊 11. 𝗣𝗮𝘁 𝗦𝗮𝗯𝗮𝘁𝗶𝗻𝗶 (#13) 🇺🇸 vs.
+  𝗩𝗶𝗻𝗶𝗰𝗶𝘂𝘀 𝗢𝗹𝗶𝘃𝗲𝗶𝗿𝗮 🇧
+ 🇷</strong><br>• 145lbs/66kg Featherweight<br>• Sabatini: 22-5-0 | 3
+ 6yo | Brazilian Jiu-Jitsu<br>• Oliveira: 24-4-0 | 31yo | MMA<br>• Odds
+  history: not checked yet</p><p><strong>🥊 10. 𝗡𝗲𝗶𝗹 𝗠𝗮
+ 𝗴𝗻𝘆 🇺🇸 vs. 𝗗𝗮𝗻𝗶𝗶𝗹 𝗗𝗼𝗻𝗰𝗵
+ 𝗲𝗻𝗸𝗼 🇺🇦</strong><br>• 170lbs/77kg Welterweight<br>• 
+ Magny: 32-15-0 | 39yo<br>• Donchenko: 16-2-0 | 25yo | Kickboxer<br>• O
+ dds history: not checked yet</p><p><strong>🥊 9. 𝗔𝘇𝗮𝗺𝗮
+ 𝘁 𝗕𝗲𝗸𝗼𝗲𝘃 🇷🇺 vs. 𝗘𝗿𝗶𝗰 𝗠𝗰𝗖
+ 𝗼𝗻𝗶𝗰𝗼 🇺🇸</strong><br>• 185lbs/84kg Middleweight<br>
+ • Bekoev: 20-5-0 | 31yo | MMA<br>• McConico: 11-5-1 | 36yo | Freestyle
+ <br>• Odds history: not checked yet</p><p><strong>🥊 8. 𝗬𝗮𝗱
+ 𝗶𝗲𝗿 𝗱𝗲𝗹 𝗩𝗮𝗹𝗹𝗲 🇨🇺 vs. 𝗘𝘇𝗿
+ 𝗮 𝗘𝗹𝗹𝗶𝗼𝘁 🇺🇸</strong><br>• 145lbs/66kg Feather
+ weight<br>• del Valle: 11-1-0 | 30yo | MMA<br>• Elliot: 8-0-0 | 26yo<b
+ r>• Odds history: not checked yet</p><p><strong>🥊 7. 𝗗𝗮𝗺𝗶
+ 𝗮𝗻 𝗣𝗶𝘄𝗼𝘄𝗮𝗿𝗰𝘇𝘆𝗸 🇵🇱 vs. 𝗙
+ 𝗲𝗹𝗶𝗽𝗲 𝗙𝗿𝗮𝗻𝗰𝗼 🇧🇷</strong><br>• 205
+ lbs/93kg Light Heavyweight<br>• Piwowarczyk: 1-0-0 | 29yo<br>• Franco:
+  11-3-0 | 26yo | MMA<br>• Odds history: not checked yet</p><p><strong>
+ 🥊 6. 𝗧𝗿𝗲𝗻𝘁 𝗠𝗶𝗹𝗹𝗲𝗿 🇺🇸 vs. 𝗡
+ 𝗶𝗰𝗸 𝗞𝗹𝗲𝗶𝗻 🇺🇸</strong><br>• 185lbs/84kg Mid
+ dleweight<br>• Miller: 1-1-0 | 31yo<br>• Klein: 6-4-0 | 31yo | Freesty
+ le<br>• Odds history: not checked yet</p><p><strong>🥊 5. 𝗥𝗮𝗺
+ 𝗼𝗻 𝗧𝗮𝘃𝗲𝗿𝗮𝘀 🇺🇸 vs. 𝗥𝗼𝗺𝗮𝗻 
+ 𝗣𝘂𝗴𝗮 🇺🇸</strong><br>• 145lbs/66kg Featherweight<br>•
+  Taveras: 10-4-0 | 33yo | MMA<br>• Puga: 1-0-0 | 30yo<br>• Odds histor
+ y: not checked yet</p><p><strong>🥊 4. 𝗝𝗮𝗺𝗮𝗹𝗹 𝗘𝗺
+ 𝗺𝗲𝗿𝘀 🇺🇸 vs. 𝗥𝗮𝗺𝗶𝗿𝗼 𝗝𝗶𝗺𝗲
+ 𝗻𝗲𝘇 🇲🇽</strong><br>• 145lbs/66kg Featherweight<br>• Emm
+ ers: 23-8-0 | 37yo | Kickboxer<br>• Jimenez: 1-0-0 | 28yo<br>• Odds hi
+ story: not checked yet</p><p><strong>🥊 3. 𝗔𝗻𝗻𝗮 𝗠𝗲𝗹
+ 𝗶𝘀𝗮𝗻𝗼 🇺🇸 vs. 𝗠𝗮𝗿𝗶𝗻𝗮 𝗦𝗽𝗮
+ 𝘀𝗶ć 🇷🇸</strong><br>• 115lbs/52kg Women&#39\;s Strawweight<b
+ r>• Melisano: 6-2-0 | 29yo | Striker<br>• Spasic: 7-2-0 | 32yo | Strik
+ er<br>• Odds history: not checked yet</p><p><strong>🥊 2. 𝗧𝘆 
+ 𝗠𝗶𝗹𝗹𝗲𝗿 🇺🇸 vs. 𝗖𝗵𝗿𝗶𝘀𝘁𝗼𝗽𝗵
+ 𝗲𝗿 𝗔𝗹𝘃𝗶𝗱𝗿𝗲𝘇 🇺🇸</strong><br>• 170lbs/
+ 77kg Welterweight<br>• Miller: 8-0-0 | 26yo | Boxing<br>• Alvidrez: 1-
+ 0-0 | 30yo<br>• Odds history: not checked yet</p><p><strong>🥊 1. 𝗦
+ 𝗺𝗶𝗹𝗹𝗮 𝗦𝘂𝗻𝗱𝗲𝗹𝗹 🇸🇪 vs. 𝗠𝗲
+ 𝗹𝗶𝘀𝘀𝗮 𝗠𝘂𝗹𝗹𝗶𝗻𝘀 🇪🇳</strong><br>•
+  135lbs/61kg Women&#39\;s Bantamweight<br>• Sundell: 1-0-0 | 22yo<br>•
+  Mullins: 7-3-0 | 35yo | MMA<br>• Odds history: not checked yet</p><p>--
+ ------------------------------<br>Source: <a href="https://www.ufc.com/eve
+ nt/ufc-fight-night-january-23-2027">UFC.com</a><br>Odds source: <a href="h
+ ttps://www.bestfightodds.com/">BestFightOdds</a> · best available line ·
+  checked Monday and Friday<br>Full odds log: <a href="https://staircasewit
+ .github.io/mmacalendar/odds-history.html">view history</a><br>Event status
+ : Rescheduled\; previously 23 Jan 2027</p></body></html>
 LOCATION:Meta APEX\, Las Vegas\, United States
 URL:https://www.ufc.com/event/ufc-fight-night-january-23-2027
 CATEGORIES:UFC,Main Card
@@ -6033,8 +6041,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ufc-336-main-card@ufc-detailed-calendar
 DTSTAMP:20261021T115556Z
-LAST-MODIFIED:20261216T171839Z
-SEQUENCE:10
+LAST-MODIFIED:20261218T125334Z
+SEQUENCE:11
 DTSTART:20270131T010000Z
 DTEND:20270131T040000Z
 SUMMARY:Main Card – UFC 336: Van vs Kape
@@ -6045,17 +6053,17 @@ DESCRIPTION:UFC · Main Card · 9 bouts announced · placement TBD\n📍 Sc
  ----\n\n🥊 9. 𝗝𝗼𝘀𝗵𝘂𝗮 𝗩𝗮𝗻 (C) 🇲🇲 vs. 
  𝗠𝗮𝗻𝗲𝗹 𝗞𝗮𝗽𝗲 (#1) 🇵🇹\n• 125lbs/57kg Flywe
  ight · Title Bout\n• Van: 18-2-0 | 25yo | Freestyle | -125 (1.80)\n• 
- Kape: 23-7-0 | 33yo | MMA | +108 (2.08)\n• Odds history:\n  ◦ 9 Nov: V
- an 🟢 -121 (1.83) | Kape 🔴 +110 (2.10)\n  ◦ 30 Nov: Van 🟢 -121 (
- 1.83) | Kape 🔴 +108 (2.08)\n  ◦ 15 Dec: Van 🟢 -125 (1.80) | Kape 
- 🔴 +108 (2.08)\n  ◦ Earlier changes: see full odds log\n\n🥊 8. 𝗖
+ Kape: 23-7-0 | 33yo | MMA | +110 (2.10)\n• Odds history:\n  ◦ 30 Nov: 
+ Van 🟢 -121 (1.83) | Kape 🔴 +108 (2.08)\n  ◦ 15 Dec: Van 🟢 -125 
+ (1.80) | Kape 🔴 +108 (2.08)\n  ◦ 18 Dec: Van 🟢 -125 (1.80) | Kape 
+ 🔴 +110 (2.10)\n  ◦ Earlier changes: see full odds log\n\n🥊 8. 𝗖
  𝗮𝗿𝗹𝗼𝘀 𝗣𝗿𝗮𝘁𝗲𝘀 (#2) 🇧🇷 vs. 𝗠𝗶
  𝗰𝗵𝗮𝗲𝗹 𝗠𝗼𝗿𝗮𝗹𝗲𝘀 (#3) 🇪🇨\n• 170lb
  s/77kg Welterweight · Title Bout\n• Prates: 24-7-0 | 33yo | Striker | -
- 167 (1.60)\n• Morales: 19-0-0 | 27yo | Striker | +142 (2.42)\n• Odds h
- istory:\n  ◦ 30 Oct: Prates 🟢 -138 (1.72) | Morales 🔴 +142 (2.42)\
- n  ◦ 6 Nov: Prates 🟢 -150 (1.67) | Morales 🔴 +142 (2.42)\n  ◦ 9 
- Nov: Prates 🟢 -167 (1.60) | Morales 🔴 +142 (2.42)\n  ◦ Earlier cha
+ 175 (1.57)\n• Morales: 19-0-0 | 27yo | Striker | +145 (2.45)\n• Odds h
+ istory:\n  ◦ 6 Nov: Prates 🟢 -150 (1.67) | Morales 🔴 +142 (2.42)\n
+   ◦ 9 Nov: Prates 🟢 -167 (1.60) | Morales 🔴 +142 (2.42)\n  ◦ 18 
+ Dec: Prates 🟢 -175 (1.57) | Morales 🔴 +145 (2.45)\n  ◦ Earlier cha
  nges: see full odds log\n\n🥊 7. 𝗚𝗮𝗯𝗹𝗲 𝗦𝘁𝗲𝘃
  𝗲𝘀𝗼𝗻 🇺🇸 vs. 𝗧𝗲𝗿𝗿𝗮𝗻𝗰𝗲 𝗖𝗵
  𝗮𝘁𝗺𝗮𝗻 🇺🇸\n• 265lbs/120kg Heavyweight\n• Steveson:
@@ -6095,23 +6103,23 @@ X-ALT-DESC;FMTTYPE=text/html:<html><body><p>UFC · Main Card · 9 bouts ann
  p><strong>🥊 9. 𝗝𝗼𝘀𝗵𝘂𝗮 𝗩𝗮𝗻 (C) 🇲🇲 vs. 
  𝗠𝗮𝗻𝗲𝗹 𝗞𝗮𝗽𝗲 (#1) 🇵🇹</strong><br>• 125lbs
  /57kg Flyweight · Title Bout<br>• Van: 18-2-0 | 25yo | Freestyle | -125
-  (1.80)<br>• Kape: 23-7-0 | 33yo | MMA | +108 (2.08)<br>• Odds history
- :<br>◦ 9 Nov: Van 🟢 -121 (1.83) | Kape 🔴 +110 (2.10)<br>◦ 30 Nov
- : Van 🟢 -121 (1.83) | Kape 🔴 +108 (2.08)<br>◦ 15 Dec: Van 🟢 -12
- 5 (1.80) | Kape 🔴 +108 (2.08)<br>◦ Earlier changes: see full odds log
- </p><p><strong>🥊 8. 𝗖𝗮𝗿𝗹𝗼𝘀 𝗣𝗿𝗮𝘁𝗲𝘀 (
- #2) 🇧🇷 vs. 𝗠𝗶𝗰𝗵𝗮𝗲𝗹 𝗠𝗼𝗿𝗮𝗹𝗲𝘀
-  (#3) 🇪🇨</strong><br>• 170lbs/77kg Welterweight · Title Bout<br>
- • Prates: 24-7-0 | 33yo | Striker | -167 (1.60)<br>• Morales: 19-0-0 |
-  27yo | Striker | +142 (2.42)<br>• Odds history:<br>◦ 30 Oct: Prates 
- 🟢 -138 (1.72) | Morales 🔴 +142 (2.42)<br>◦ 6 Nov: Prates 🟢 -150
-  (1.67) | Morales 🔴 +142 (2.42)<br>◦ 9 Nov: Prates 🟢 -167 (1.60) |
-  Morales 🔴 +142 (2.42)<br>◦ Earlier changes: see full odds log</p><p>
- <strong>🥊 7. 𝗚𝗮𝗯𝗹𝗲 𝗦𝘁𝗲𝘃𝗲𝘀𝗼𝗻 🇺
- 🇸 vs. 𝗧𝗲𝗿𝗿𝗮𝗻𝗰𝗲 𝗖𝗵𝗮𝘁𝗺𝗮𝗻 
- 🇺🇸</strong><br>• 265lbs/120kg Heavyweight<br>• Steveson: 4-1-0 |
-  26yo | Wrestler<br>• Chatman: 5-2-0 | 29yo<br>• Odds history: not che
- cked yet</p><p><strong>🥊 6. 𝗟𝗮𝗻𝗰𝗲 𝗚𝗶𝗯𝘀𝗼
+  (1.80)<br>• Kape: 23-7-0 | 33yo | MMA | +110 (2.10)<br>• Odds history
+ :<br>◦ 30 Nov: Van 🟢 -121 (1.83) | Kape 🔴 +108 (2.08)<br>◦ 15 De
+ c: Van 🟢 -125 (1.80) | Kape 🔴 +108 (2.08)<br>◦ 18 Dec: Van 🟢 -1
+ 25 (1.80) | Kape 🔴 +110 (2.10)<br>◦ Earlier changes: see full odds lo
+ g</p><p><strong>🥊 8. 𝗖𝗮𝗿𝗹𝗼𝘀 𝗣𝗿𝗮𝘁𝗲𝘀 
+ (#2) 🇧🇷 vs. 𝗠𝗶𝗰𝗵𝗮𝗲𝗹 𝗠𝗼𝗿𝗮𝗹𝗲
+ 𝘀 (#3) 🇪🇨</strong><br>• 170lbs/77kg Welterweight · Title Bout<
+ br>• Prates: 24-7-0 | 33yo | Striker | -175 (1.57)<br>• Morales: 19-0-
+ 0 | 27yo | Striker | +145 (2.45)<br>• Odds history:<br>◦ 6 Nov: Prates
+  🟢 -150 (1.67) | Morales 🔴 +142 (2.42)<br>◦ 9 Nov: Prates 🟢 -16
+ 7 (1.60) | Morales 🔴 +142 (2.42)<br>◦ 18 Dec: Prates 🟢 -175 (1.57)
+  | Morales 🔴 +145 (2.45)<br>◦ Earlier changes: see full odds log</p><
+ p><strong>🥊 7. 𝗚𝗮𝗯𝗹𝗲 𝗦𝘁𝗲𝘃𝗲𝘀𝗼𝗻 
+ 🇺🇸 vs. 𝗧𝗲𝗿𝗿𝗮𝗻𝗰𝗲 𝗖𝗵𝗮𝘁𝗺𝗮𝗻
+  🇺🇸</strong><br>• 265lbs/120kg Heavyweight<br>• Steveson: 4-1-0 
+ | 26yo | Wrestler<br>• Chatman: 5-2-0 | 29yo<br>• Odds history: not ch
+ ecked yet</p><p><strong>🥊 6. 𝗟𝗮𝗻𝗰𝗲 𝗚𝗶𝗯𝘀𝗼
  𝗻 𝗝𝗿. 🇨🇦 vs. 𝗠𝗶𝗰𝗵𝗮𝗲𝗹 𝗝𝗼𝗵𝗻
  𝘀𝗼𝗻 🇺🇸</strong><br>• 155lbs/70kg Lightweight<br>• Gibso
  n Jr.: 10-2-0 | 31yo<br>• Johnson: 25-20-0 | 40yo | Boxing<br>• Odds h
@@ -6180,60 +6188,72 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ufc-fight-night-february-06-2027-main-card@ufc-detailed-calendar
 DTSTAMP:20260930T124052Z
-LAST-MODIFIED:20261127T164411Z
-SEQUENCE:8
+LAST-MODIFIED:20261218T125334Z
+SEQUENCE:9
 DTSTART:20270207T010000Z
 DTEND:20270207T040000Z
 SUMMARY:Main Card – UFC Fight Night: Salkilld vs Saint Denis
-DESCRIPTION:UFC · Main Card · 5 bouts announced · placement TBD\n📍 Af
+DESCRIPTION:UFC · Main Card · 8 bouts announced · placement TBD\n📍 Af
  terpay Arena\, Sydney Olympic Park\, Australia\n🕒 01:00–04:00 Ireland
  \nThis provisional entry updates automatically as UFC finalises the card.\
  n\n--------------------------------\n𝗕𝗢𝗨𝗧𝗦\n---------------
- -----------------\n\n🥊 5. 𝗤𝘂𝗶𝗹𝗹𝗮𝗻 𝗦𝗮𝗹𝗸
- 𝗶𝗹𝗹𝗱 (#7) 🇦🇺 vs. 𝗕𝗲𝗻𝗼î𝘁 𝗦𝗮𝗶𝗻
- 𝘁 𝗗𝗲𝗻𝗶𝘀 (#6) 🇫🇷\n• 155lbs/70kg Lightweight\n• 
+ -----------------\n\n🥊 8. 𝗤𝘂𝗶𝗹𝗹𝗮𝗻 𝗦𝗮𝗹𝗸
+ 𝗶𝗹𝗹𝗱 (#8) 🇦🇺 vs. 𝗕𝗲𝗻𝗼î𝘁 𝗦𝗮𝗶𝗻
+ 𝘁 𝗗𝗲𝗻𝗶𝘀 (#7) 🇫🇷\n• 155lbs/70kg Lightweight\n• 
  Salkilld: 13-1-0 | 27yo | MMA | -280 (1.36)\n• Saint Denis: 17-4-0 | 31y
  o | MMA | +255 (3.55)\n• Odds history:\n  ◦ 16 Nov: Salkilld 🟢 -275
   (1.36) | Saint Denis 🔴 +210 (3.10)\n  ◦ 20 Nov: Salkilld 🟢 -275 (
  1.36) | Saint Denis 🔴 +255 (3.55)\n  ◦ 27 Nov: Salkilld 🟢 -280 (1.
  36) | Saint Denis 🔴 +255 (3.55)\n  ◦ Earlier changes: see full odds l
- og\n\n🥊 4. 𝗕𝗼𝗴𝗱𝗮𝗻 𝗚𝘂𝘀𝗸𝗼𝘃 (#8) 🇺
+ og\n\n🥊 7. 𝗕𝗼𝗴𝗱𝗮𝗻 𝗚𝘂𝘀𝗸𝗼𝘃 (#8) 🇺
  🇿 vs. 𝗥𝗼𝗯𝗲𝗿𝘁 𝗪𝗵𝗶𝘁𝘁𝗮𝗸𝗲𝗿 (#1
  0) 🇦🇺\n• 205lbs/93kg Light Heavyweight\n• Guskov: 18-3-0 | 34yo 
  | MMA | +120 (2.20)\n• Whittaker: 28-9-0 | 36yo | Brazilian Jiu-Jitsu | 
  -138 (1.72)\n• Odds history:\n  ◦ 13 Nov: Guskov 🔴 +110 (2.10) | Wh
  ittaker 🟢 -138 (1.72)\n  ◦ 16 Nov: Guskov 🔴 +118 (2.18) | Whittake
  r 🟢 -138 (1.72)\n  ◦ 20 Nov: Guskov 🔴 +120 (2.20) | Whittaker 🟢
-  -138 (1.72)\n\n🥊 3. 𝗝𝗼𝗻𝗮𝘁𝗵𝗮𝗻 𝗠𝗶𝗰𝗮
- 𝗹𝗹𝗲𝗳 🇦🇺 vs. 𝗦𝗮𝗺 𝗣𝗮𝘁𝘁𝗲𝗿𝘀
- 𝗼𝗻 🇪🇳\n• 170lbs/77kg Welterweight\n• Micallef: 10-1-0 | 27
- yo | MMA\n• Patterson: 15-3-1 | 30yo | MMA\n• Odds history: not checke
- d yet\n\n🥊 2. 𝗠𝗮𝗿𝘄𝗮𝗻 𝗥𝗮𝗵𝗶𝗸𝗶 🇲
- 🇦 vs. 𝗝𝗼𝗼𝗦𝗮𝗻𝗴 𝗬𝗼𝗼 🇰🇷\n• 145lbs/66
- kg Featherweight\n• Rahiki: 9-1-0 | 24yo | Striker\n• Yoo: 9-2-0 | 33y
- o | Freestyle\n• Odds history: not checked yet\n\n🥊 1. 𝗞𝗮𝗮
- 𝗻 𝗢𝗳𝗹𝗶 🇦🇺 vs. 𝗝𝗼𝗮𝗻𝗱𝗲𝗿𝘀𝗼
- 𝗻 𝗕𝗿𝗶𝘁𝗼 🇧🇷\n• 145lbs/66kg Featherweight\n• Ofl
- i: 15-4-1 | 33yo | Freestyle\n• Brito: 20-5-1 | 31yo | Striker\n• Odds
-  history: not checked yet\n\n--------------------------------\nSource: htt
- ps://www.ufc.com/event/ufc-fight-night-february-06-2027\nOdds source: http
- s://www.bestfightodds.com/ · best available line · checked Monday and Fr
- iday\nFull odds log: https://staircasewit.github.io/mmacalendar/odds-histo
- ry.html\nEvent status: Rescheduled\; previously 6 Feb 2027
-X-ALT-DESC;FMTTYPE=text/html:<html><body><p>UFC · Main Card · 5 bouts ann
+  -138 (1.72)\n\n🥊 6. 𝗠𝗼𝗱𝗲𝘀𝘁𝗮𝘀 𝗕𝘂𝗸𝗮
+ 𝘂𝘀𝗸𝗮𝘀 🇱🇹 vs. 𝗝𝗶𝗺𝗺𝘆 𝗖𝗿𝘂𝘁
+ 𝗲 🇦🇺\n• 205lbs/93kg Light Heavyweight\n• Bukauskas: 21-7-0 | 
+ 32yo | Kickboxer\n• Crute: 14-4-2 | 30yo | MMA\n• Odds history: not ch
+ ecked yet\n\n🥊 5. 𝗡𝗶𝗻𝗮 𝗠𝗶𝗹𝗼š𝗲𝘃𝗶ć 
+ 🇷🇸 vs. 𝗝𝗼𝘀𝗶𝗮𝗻𝗲 𝗡𝘂𝗻𝗲𝘀 🇧🇷\n
+ • 135lbs/61kg Women's Bantamweight\n• Milosevic: 10-1-0 | 30yo | Frees
+ tyle\n• Nunes: 10-4-0 | 33yo | Muay Thai\n• Odds history: not checked 
+ yet\n\n🥊 4. 𝗕𝗲𝗻 𝗝𝗼𝗵𝗻𝘀𝘁𝗼𝗻 🇦🇺 vs. 
+ 𝗣𝗿𝗲𝘀𝘁𝗼𝗻 𝗟𝗮 𝗚𝗿𝗮𝗻𝗴𝗲\n• 185lbs
+ /84kg Middleweight\n• Johnston: 5-2-0 | 36yo | Striker\n• La Grange: 1
+ -0-0 | 28yo\n• Odds history: not checked yet\n\n🥊 3. 𝗝𝗼𝗻𝗮
+ 𝘁𝗵𝗮𝗻 𝗠𝗶𝗰𝗮𝗹𝗹𝗲𝗳 🇦🇺 vs. 𝗦𝗮
+ 𝗺 𝗣𝗮𝘁𝘁𝗲𝗿𝘀𝗼𝗻 🇪🇳\n• 170lbs/77kg Welter
+ weight\n• Micallef: 10-1-0 | 27yo | MMA\n• Patterson: 15-3-1 | 30yo | 
+ MMA\n• Odds history: not checked yet\n\n🥊 2. 𝗠𝗮𝗿𝘄𝗮𝗻
+  𝗥𝗮𝗵𝗶𝗸𝗶 🇲🇦 vs. 𝗝𝗼𝗼𝗦𝗮𝗻𝗴 𝗬
+ 𝗼𝗼 🇰🇷\n• 145lbs/66kg Featherweight\n• Rahiki: 9-1-0 | 24yo
+  | Striker\n• Yoo: 9-2-0 | 33yo | Freestyle\n• Odds history: not check
+ ed yet\n\n🥊 1. 𝗞𝗮𝗮𝗻 𝗢𝗳𝗹𝗶 🇦🇺 vs. 𝗝𝗼
+ 𝗮𝗻𝗱𝗲𝗿𝘀𝗼𝗻 𝗕𝗿𝗶𝘁𝗼 🇧🇷\n• 145lbs
+ /66kg Featherweight\n• Ofli: 15-4-1 | 33yo | Freestyle\n• Brito: 20-5-
+ 1 | 31yo | Striker\n• Odds history: not checked yet\n\n-----------------
+ ---------------\nSource: https://www.ufc.com/event/ufc-fight-night-februar
+ y-06-2027\nOdds source: https://www.bestfightodds.com/ · best available l
+ ine · checked Monday and Friday\nFull odds log: https://staircasewit.gith
+ ub.io/mmacalendar/odds-history.html\nEvent status: Rescheduled\; previousl
+ y 6 Feb 2027
+X-ALT-DESC;FMTTYPE=text/html:<html><body><p>UFC · Main Card · 8 bouts ann
  ounced · placement TBD<br>📍 Afterpay Arena\, Sydney Olympic Park\, Aus
  tralia<br>🕒 01:00–04:00 Ireland<br>This provisional entry updates aut
  omatically as UFC finalises the card.</p><p>------------------------------
  --<br><strong>𝗕𝗢𝗨𝗧𝗦</strong><br>---------------------------
- -----</p><p><strong>🥊 5. 𝗤𝘂𝗶𝗹𝗹𝗮𝗻 𝗦𝗮𝗹𝗸
- 𝗶𝗹𝗹𝗱 (#7) 🇦🇺 vs. 𝗕𝗲𝗻𝗼î𝘁 𝗦𝗮𝗶𝗻
- 𝘁 𝗗𝗲𝗻𝗶𝘀 (#6) 🇫🇷</strong><br>• 155lbs/70kg Lightw
+ -----</p><p><strong>🥊 8. 𝗤𝘂𝗶𝗹𝗹𝗮𝗻 𝗦𝗮𝗹𝗸
+ 𝗶𝗹𝗹𝗱 (#8) 🇦🇺 vs. 𝗕𝗲𝗻𝗼î𝘁 𝗦𝗮𝗶𝗻
+ 𝘁 𝗗𝗲𝗻𝗶𝘀 (#7) 🇫🇷</strong><br>• 155lbs/70kg Lightw
  eight<br>• Salkilld: 13-1-0 | 27yo | MMA | -280 (1.36)<br>• Saint Deni
  s: 17-4-0 | 31yo | MMA | +255 (3.55)<br>• Odds history:<br>◦ 16 Nov: S
  alkilld 🟢 -275 (1.36) | Saint Denis 🔴 +210 (3.10)<br>◦ 20 Nov: Sal
  killd 🟢 -275 (1.36) | Saint Denis 🔴 +255 (3.55)<br>◦ 27 Nov: Salki
  lld 🟢 -280 (1.36) | Saint Denis 🔴 +255 (3.55)<br>◦ Earlier changes
- : see full odds log</p><p><strong>🥊 4. 𝗕𝗼𝗴𝗱𝗮𝗻 𝗚
+ : see full odds log</p><p><strong>🥊 7. 𝗕𝗼𝗴𝗱𝗮𝗻 𝗚
  𝘂𝘀𝗸𝗼𝘃 (#8) 🇺🇿 vs. 𝗥𝗼𝗯𝗲𝗿𝘁 𝗪𝗵
  𝗶𝘁𝘁𝗮𝗸𝗲𝗿 (#10) 🇦🇺</strong><br>• 205lbs/93kg Li
  ght Heavyweight<br>• Guskov: 18-3-0 | 34yo | MMA | +120 (2.20)<br>• Wh
@@ -6241,24 +6261,37 @@ X-ALT-DESC;FMTTYPE=text/html:<html><body><p>UFC · Main Card · 5 bouts ann
  tory:<br>◦ 13 Nov: Guskov 🔴 +110 (2.10) | Whittaker 🟢 -138 (1.72)<
  br>◦ 16 Nov: Guskov 🔴 +118 (2.18) | Whittaker 🟢 -138 (1.72)<br>◦
   20 Nov: Guskov 🔴 +120 (2.20) | Whittaker 🟢 -138 (1.72)</p><p><stron
- g>🥊 3. 𝗝𝗼𝗻𝗮𝘁𝗵𝗮𝗻 𝗠𝗶𝗰𝗮𝗹𝗹𝗲
- 𝗳 🇦🇺 vs. 𝗦𝗮𝗺 𝗣𝗮𝘁𝘁𝗲𝗿𝘀𝗼𝗻 🇪
- 🇳</strong><br>• 170lbs/77kg Welterweight<br>• Micallef: 10-1-0 | 27
- yo | MMA<br>• Patterson: 15-3-1 | 30yo | MMA<br>• Odds history: not ch
- ecked yet</p><p><strong>🥊 2. 𝗠𝗮𝗿𝘄𝗮𝗻 𝗥𝗮𝗵𝗶
- 𝗸𝗶 🇲🇦 vs. 𝗝𝗼𝗼𝗦𝗮𝗻𝗴 𝗬𝗼𝗼 🇰🇷</
- strong><br>• 145lbs/66kg Featherweight<br>• Rahiki: 9-1-0 | 24yo | Str
- iker<br>• Yoo: 9-2-0 | 33yo | Freestyle<br>• Odds history: not checked
-  yet</p><p><strong>🥊 1. 𝗞𝗮𝗮𝗻 𝗢𝗳𝗹𝗶 🇦🇺 vs. 
- 𝗝𝗼𝗮𝗻𝗱𝗲𝗿𝘀𝗼𝗻 𝗕𝗿𝗶𝘁𝗼 🇧🇷</st
- rong><br>• 145lbs/66kg Featherweight<br>• Ofli: 15-4-1 | 33yo | Freest
- yle<br>• Brito: 20-5-1 | 31yo | Striker<br>• Odds history: not checked
-  yet</p><p>--------------------------------<br>Source: <a href="https://ww
- w.ufc.com/event/ufc-fight-night-february-06-2027">UFC.com</a><br>Odds sour
- ce: <a href="https://www.bestfightodds.com/">BestFightOdds</a> · best ava
- ilable line · checked Monday and Friday<br>Full odds log: <a href="https:
- //staircasewit.github.io/mmacalendar/odds-history.html">view history</a><b
- r>Event status: Rescheduled\; previously 6 Feb 2027</p></body></html>
+ g>🥊 6. 𝗠𝗼𝗱𝗲𝘀𝘁𝗮𝘀 𝗕𝘂𝗸𝗮𝘂𝘀𝗸
+ 𝗮𝘀 🇱🇹 vs. 𝗝𝗶𝗺𝗺𝘆 𝗖𝗿𝘂𝘁𝗲 🇦🇺</
+ strong><br>• 205lbs/93kg Light Heavyweight<br>• Bukauskas: 21-7-0 | 32
+ yo | Kickboxer<br>• Crute: 14-4-2 | 30yo | MMA<br>• Odds history: not 
+ checked yet</p><p><strong>🥊 5. 𝗡𝗶𝗻𝗮 𝗠𝗶𝗹𝗼š𝗲
+ 𝘃𝗶ć 🇷🇸 vs. 𝗝𝗼𝘀𝗶𝗮𝗻𝗲 𝗡𝘂𝗻𝗲𝘀 
+ 🇧🇷</strong><br>• 135lbs/61kg Women&#39\;s Bantamweight<br>• Milo
+ sevic: 10-1-0 | 30yo | Freestyle<br>• Nunes: 10-4-0 | 33yo | Muay Thai<b
+ r>• Odds history: not checked yet</p><p><strong>🥊 4. 𝗕𝗲𝗻 
+ 𝗝𝗼𝗵𝗻𝘀𝘁𝗼𝗻 🇦🇺 vs. 𝗣𝗿𝗲𝘀𝘁𝗼𝗻
+  𝗟𝗮 𝗚𝗿𝗮𝗻𝗴𝗲</strong><br>• 185lbs/84kg Middleweigh
+ t<br>• Johnston: 5-2-0 | 36yo | Striker<br>• La Grange: 1-0-0 | 28yo<b
+ r>• Odds history: not checked yet</p><p><strong>🥊 3. 𝗝𝗼𝗻𝗮
+ 𝘁𝗵𝗮𝗻 𝗠𝗶𝗰𝗮𝗹𝗹𝗲𝗳 🇦🇺 vs. 𝗦𝗮
+ 𝗺 𝗣𝗮𝘁𝘁𝗲𝗿𝘀𝗼𝗻 🇪🇳</strong><br>• 170lbs/
+ 77kg Welterweight<br>• Micallef: 10-1-0 | 27yo | MMA<br>• Patterson: 1
+ 5-3-1 | 30yo | MMA<br>• Odds history: not checked yet</p><p><strong>🥊
+  2. 𝗠𝗮𝗿𝘄𝗮𝗻 𝗥𝗮𝗵𝗶𝗸𝗶 🇲🇦 vs. 𝗝
+ 𝗼𝗼𝗦𝗮𝗻𝗴 𝗬𝗼𝗼 🇰🇷</strong><br>• 145lbs/66kg
+  Featherweight<br>• Rahiki: 9-1-0 | 24yo | Striker<br>• Yoo: 9-2-0 | 3
+ 3yo | Freestyle<br>• Odds history: not checked yet</p><p><strong>🥊 1.
+  𝗞𝗮𝗮𝗻 𝗢𝗳𝗹𝗶 🇦🇺 vs. 𝗝𝗼𝗮𝗻𝗱𝗲
+ 𝗿𝘀𝗼𝗻 𝗕𝗿𝗶𝘁𝗼 🇧🇷</strong><br>• 145lbs/66kg
+  Featherweight<br>• Ofli: 15-4-1 | 33yo | Freestyle<br>• Brito: 20-5-1
+  | 31yo | Striker<br>• Odds history: not checked yet</p><p>-------------
+ -------------------<br>Source: <a href="https://www.ufc.com/event/ufc-figh
+ t-night-february-06-2027">UFC.com</a><br>Odds source: <a href="https://www
+ .bestfightodds.com/">BestFightOdds</a> · best available line · checked M
+ onday and Friday<br>Full odds log: <a href="https://staircasewit.github.io
+ /mmacalendar/odds-history.html">view history</a><br>Event status: Reschedu
+ led\; previously 6 Feb 2027</p></body></html>
 LOCATION:Afterpay Arena\, Sydney Olympic Park\, Australia
 URL:https://www.ufc.com/event/ufc-fight-night-february-06-2027
 CATEGORIES:UFC,Main Card
@@ -6390,11 +6423,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ufc-337-prelims@ufc-detailed-calendar
 DTSTAMP:20261120T153140Z
-LAST-MODIFIED:20261215T015552Z
-SEQUENCE:1
+LAST-MODIFIED:20261218T125334Z
+SEQUENCE:2
 DTSTART:20270220T230000Z
 DTEND:20270221T010000Z
-SUMMARY:Prelims – UFC 337: Strickland vs Imavov
+SUMMARY:Prelims – UFC 337: Strickland vs Imavov 2
 DESCRIPTION:UFC · Prelims · fight card TBD\n📍 Kia Center\, Orlando\, U
  nited States\n🕒 23:00–Sun 01:00 Ireland\nThis provisional entry updat
  es automatically as UFC finalises the card.\n\n---------------------------
@@ -6419,59 +6452,119 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ufc-337-main-card@ufc-detailed-calendar
 DTSTAMP:20261120T153140Z
-LAST-MODIFIED:20261216T171839Z
-SEQUENCE:2
+LAST-MODIFIED:20261218T125334Z
+SEQUENCE:3
 DTSTART:20270221T010000Z
 DTEND:20270221T040000Z
-SUMMARY:Main Card – UFC 337: Strickland vs Imavov
-DESCRIPTION:UFC · Main Card · 3 bouts announced · placement TBD\n📍 Ki
- a Center\, Orlando\, United States\n🕒 01:00–04:00 Ireland\nThis provi
- sional entry updates automatically as UFC finalises the card.\n\n---------
- -----------------------\n𝗕𝗢𝗨𝗧𝗦\n---------------------------
- -----\n\n🥊 3. 𝗦𝗲𝗮𝗻 𝗦𝘁𝗿𝗶𝗰𝗸𝗹𝗮𝗻𝗱
-  (C) 🇺🇸 vs. 𝗡𝗮𝘀𝘀𝗼𝘂𝗿𝗱𝗶𝗻𝗲 𝗜𝗺
- 𝗮𝘃𝗼𝘃 (#3) 🇫🇷\n• 185lbs/84kg Middleweight · Title Bout
- \n• Strickland: 31-7-0 | 35yo | MMA | -134 (1.75)\n• Imavov: 17-4-0 | 
- 30yo | Striker | +108 (2.08)\n• Odds history:\n  ◦ 15 Dec: Strickland 
- 🟢 -134 (1.75) | Imavov 🔴 +108 (2.08)\n\n🥊 2. 𝗝𝗼𝗿𝗴𝗲
+SUMMARY:Main Card – UFC 337: Strickland vs Imavov 2
+DESCRIPTION:UFC · Main Card · 10 bouts announced · placement TBD\n📍 K
+ ia Center\, Orlando\, United States\n🕒 01:00–04:00 Ireland\nThis prov
+ isional entry updates automatically as UFC finalises the card.\n\n--------
+ ------------------------\n𝗕𝗢𝗨𝗧𝗦\n--------------------------
+ ------\n\n🥊 10. 𝗦𝗲𝗮𝗻 𝗦𝘁𝗿𝗶𝗰𝗸𝗹𝗮𝗻
+ 𝗱 (C) 🇺🇸 vs. 𝗡𝗮𝘀𝘀𝗼𝘂𝗿𝗱𝗶𝗻𝗲 𝗜
+ 𝗺𝗮𝘃𝗼𝘃 (#3) 🇫🇷\n• 185lbs/84kg Middleweight · Title 
+ Bout\n• Strickland: 31-7-0 | 35yo | MMA | -135 (1.74)\n• Imavov: 17-4-
+ 0 | 30yo | Striker | +112 (2.12)\n• Odds history:\n  ◦ 15 Dec: Strickl
+ and 🟢 -134 (1.75) | Imavov 🔴 +108 (2.08)\n  ◦ 18 Dec: Strickland 
+ 🟢 -135 (1.74) | Imavov 🔴 +112 (2.12)\n\n🥊 9. 𝗝𝗼𝗿𝗴𝗲
   𝗠𝗮𝘀𝘃𝗶𝗱𝗮𝗹 🇺🇸 vs. 𝗠𝗶𝗸𝗲 𝗣𝗲
  𝗿𝗿𝘆 🇺🇸\n• 170lbs/77kg Welterweight\n• Masvidal: 35-17-0
-  | 42yo | Boxer | +138 (2.38)\n• Perry: 14-8-0 | 35yo | Striker | -175 (
+  | 42yo | Boxer | +150 (2.50)\n• Perry: 14-8-0 | 35yo | Striker | -175 (
  1.57)\n• Odds history:\n  ◦ 15 Dec: Masvidal 🔴 +138 (2.38) | Perry 
- 🟢 -175 (1.57)\n\n🥊 1. 𝗖𝗵𝗮𝗿𝗹𝗲𝘀 𝗝𝗼𝘂𝗿
+ 🟢 -175 (1.57)\n  ◦ 18 Dec: Masvidal 🔴 +150 (2.50) | Perry 🟢 -17
+ 5 (1.57)\n\n🥊 8. 𝗖𝗮𝗶𝗼 𝗕𝗼𝗿𝗿𝗮𝗹𝗵𝗼 (#5)
+  🇧🇷 vs. 𝗚𝗿𝗲𝗴𝗼𝗿𝘆 𝗥𝗼𝗱𝗿𝗶𝗴𝘂
+ 𝗲𝘀 (#7) 🇧🇷\n• 185lbs/84kg Middleweight\n• Borralho: 19-2-0
+  | 34yo | MMA\n• Rodrigues: 20-6-0 | 35yo | Grappler\n• Odds history: 
+ not checked yet\n\n🥊 7. 𝗖𝗵𝗮𝗿𝗹𝗲𝘀 𝗝𝗼𝘂𝗿
  𝗱𝗮𝗶𝗻 🇨🇦 vs. 𝗥𝗼𝗯 𝗙𝗼𝗻𝘁 🇵🇷\n• 
  135lbs/61kg Bantamweight\n• Jourdain: 18-9-1 | 31yo | Striker\n• Font:
-  22-10-0 | 39yo | Striker\n• Odds history: not checked yet\n\n----------
- ----------------------\nSource: https://www.ufc.com/event/ufc-337\nOdds so
- urce: https://www.bestfightodds.com/ · best available line · checked Mon
- day and Friday\nFull odds log: https://staircasewit.github.io/mmacalendar/
- odds-history.html\nEvent status: Rescheduled\; previously 20 Feb 2027
-X-ALT-DESC;FMTTYPE=text/html:<html><body><p>UFC · Main Card · 3 bouts ann
- ounced · placement TBD<br>📍 Kia Center\, Orlando\, United States<br>
+  22-10-0 | 39yo | Striker\n• Odds history: not checked yet\n\n🥊 6. 
+ 𝗠𝗮𝘆𝗰𝗲𝗲 𝗕𝗮𝗿𝗯𝗲𝗿 (#7) 🇺🇸 vs. 𝗖
+ 𝗮𝗿𝗹𝗶 𝗝𝘂𝗱𝗶𝗰𝗲 🇺🇸\n• 125lbs/57kg Women'
+ s Flyweight\n• Barber: 15-3-0 | 28yo | Freestyle\n• Judice: 7-2-0 | 27
+ yo\n• Odds history: not checked yet\n\n🥊 5. 𝗥𝘆𝗮𝗻 𝗚𝗮
+ 𝗻𝗱𝗿𝗮 🇧🇷 vs. 𝗕𝗿𝘂𝗻𝗻𝗼 𝗙𝗲𝗿𝗿
+ 𝗲𝗶𝗿𝗮 🇧🇷\n• 185lbs/84kg Middleweight\n• Gandra: 11-1-
+ 0 | 31yo | MMA\n• Ferreira: 15-5-0 | 34yo | Grappler\n• Odds history: 
+ not checked yet\n\n🥊 4. 𝗝é𝘀𝘀𝗶𝗰𝗮 𝗔𝗻𝗱𝗿𝗮
+ 𝗱𝗲 (#11) 🇧🇷 vs. 𝗧𝗶𝗻𝗮 𝗕𝗹𝗮𝗰𝗸 🇧🇷
+ \n• 115lbs/52kg Women's Strawweight\n• Andrade: 26-15-0 | 35yo | Muay 
+ Thai\n• Black: 17-4-0 | 30yo | Striker\n• Odds history: not checked ye
+ t\n\n🥊 3. 𝗟𝘂𝗶𝘀 𝗛𝗲𝗿𝗻𝗮𝗻𝗱𝗲𝘇 🇺
+ 🇸 vs. 𝗠𝗶𝗰𝗸𝗲𝘆 𝗚𝗮𝗹𝗹 🇺🇸\n• 185lbs/84
+ kg Middleweight\n• Hernandez: 9-0-0 | 30yo | MMA\n• Gall: 7-8-0 | 35yo
+  | Brazilian Jiu-Jitsu\n• Odds history: not checked yet\n\n🥊 2. 𝗕
+ 𝗶𝗹𝗹𝘆 𝗤𝘂𝗮𝗿𝗮𝗻𝘁𝗶𝗹𝗹𝗼 🇺🇸 vs.
+  𝗔𝗱𝗮𝗺 𝗟𝗶𝘃𝗶𝗻𝗴𝘀𝘁𝗼𝗻 🇺🇸\n• 1
+ 55lbs/70kg Lightweight\n• Quarantillo: 18-8-0 | 38yo | MMA\n• Livingst
+ on: 1-1-0 | 25yo\n• Odds history: not checked yet\n\n🥊 1. 𝗠𝗶
+ 𝗸𝗲 𝗗𝗮𝘃𝗶𝘀 🇺🇸 vs. 𝗥𝗶𝗰𝗵𝗶𝗲 𝗠
+ 𝗶𝗿𝗮𝗻𝗱𝗮 🇺🇸\n• 155lbs/70kg Lightweight\n• Davis:
+  12-4-0 | 34yo | MMA\n• Miranda: 13-2-0 | 32yo | Wrestler\n• Odds hist
+ ory: not checked yet\n\n--------------------------------\nSource: https://
+ www.ufc.com/event/ufc-337\nOdds source: https://www.bestfightodds.com/ · 
+ best available line · checked Monday and Friday\nFull odds log: https://s
+ taircasewit.github.io/mmacalendar/odds-history.html\nEvent status: Resched
+ uled\; previously 20 Feb 2027
+X-ALT-DESC;FMTTYPE=text/html:<html><body><p>UFC · Main Card · 10 bouts an
+ nounced · placement TBD<br>📍 Kia Center\, Orlando\, United States<br>
  🕒 01:00–04:00 Ireland<br>This provisional entry updates automatically
   as UFC finalises the card.</p><p>--------------------------------<br><str
  ong>𝗕𝗢𝗨𝗧𝗦</strong><br>--------------------------------</p><
- p><strong>🥊 3. 𝗦𝗲𝗮𝗻 𝗦𝘁𝗿𝗶𝗰𝗸𝗹𝗮𝗻
+ p><strong>🥊 10. 𝗦𝗲𝗮𝗻 𝗦𝘁𝗿𝗶𝗰𝗸𝗹𝗮𝗻
  𝗱 (C) 🇺🇸 vs. 𝗡𝗮𝘀𝘀𝗼𝘂𝗿𝗱𝗶𝗻𝗲 𝗜
  𝗺𝗮𝘃𝗼𝘃 (#3) 🇫🇷</strong><br>• 185lbs/84kg Middleweigh
- t · Title Bout<br>• Strickland: 31-7-0 | 35yo | MMA | -134 (1.75)<br>
- • Imavov: 17-4-0 | 30yo | Striker | +108 (2.08)<br>• Odds history:<br>
- ◦ 15 Dec: Strickland 🟢 -134 (1.75) | Imavov 🔴 +108 (2.08)</p><p><s
- trong>🥊 2. 𝗝𝗼𝗿𝗴𝗲 𝗠𝗮𝘀𝘃𝗶𝗱𝗮𝗹 🇺
- 🇸 vs. 𝗠𝗶𝗸𝗲 𝗣𝗲𝗿𝗿𝘆 🇺🇸</strong><br>• 17
- 0lbs/77kg Welterweight<br>• Masvidal: 35-17-0 | 42yo | Boxer | +138 (2.3
- 8)<br>• Perry: 14-8-0 | 35yo | Striker | -175 (1.57)<br>• Odds history
- :<br>◦ 15 Dec: Masvidal 🔴 +138 (2.38) | Perry 🟢 -175 (1.57)</p><p>
- <strong>🥊 1. 𝗖𝗵𝗮𝗿𝗹𝗲𝘀 𝗝𝗼𝘂𝗿𝗱𝗮𝗶
- 𝗻 🇨🇦 vs. 𝗥𝗼𝗯 𝗙𝗼𝗻𝘁 🇵🇷</strong><br>• 1
- 35lbs/61kg Bantamweight<br>• Jourdain: 18-9-1 | 31yo | Striker<br>• Fo
- nt: 22-10-0 | 39yo | Striker<br>• Odds history: not checked yet</p><p>--
- ------------------------------<br>Source: <a href="https://www.ufc.com/eve
- nt/ufc-337">UFC.com</a><br>Odds source: <a href="https://www.bestfightodds
- .com/">BestFightOdds</a> · best available line · checked Monday and Frid
- ay<br>Full odds log: <a href="https://staircasewit.github.io/mmacalendar/o
- dds-history.html">view history</a><br>Event status: Rescheduled\; previous
- ly 20 Feb 2027</p></body></html>
+ t · Title Bout<br>• Strickland: 31-7-0 | 35yo | MMA | -135 (1.74)<br>
+ • Imavov: 17-4-0 | 30yo | Striker | +112 (2.12)<br>• Odds history:<br>
+ ◦ 15 Dec: Strickland 🟢 -134 (1.75) | Imavov 🔴 +108 (2.08)<br>◦ 1
+ 8 Dec: Strickland 🟢 -135 (1.74) | Imavov 🔴 +112 (2.12)</p><p><strong
+ >🥊 9. 𝗝𝗼𝗿𝗴𝗲 𝗠𝗮𝘀𝘃𝗶𝗱𝗮𝗹 🇺🇸 vs
+ . 𝗠𝗶𝗸𝗲 𝗣𝗲𝗿𝗿𝘆 🇺🇸</strong><br>• 170lbs/77
+ kg Welterweight<br>• Masvidal: 35-17-0 | 42yo | Boxer | +150 (2.50)<br>
+ • Perry: 14-8-0 | 35yo | Striker | -175 (1.57)<br>• Odds history:<br>
+ ◦ 15 Dec: Masvidal 🔴 +138 (2.38) | Perry 🟢 -175 (1.57)<br>◦ 18 D
+ ec: Masvidal 🔴 +150 (2.50) | Perry 🟢 -175 (1.57)</p><p><strong>🥊 
+ 8. 𝗖𝗮𝗶𝗼 𝗕𝗼𝗿𝗿𝗮𝗹𝗵𝗼 (#5) 🇧🇷 vs. 
+ 𝗚𝗿𝗲𝗴𝗼𝗿𝘆 𝗥𝗼𝗱𝗿𝗶𝗴𝘂𝗲𝘀 (#7) 
+ 🇧🇷</strong><br>• 185lbs/84kg Middleweight<br>• Borralho: 19-2-0 
+ | 34yo | MMA<br>• Rodrigues: 20-6-0 | 35yo | Grappler<br>• Odds histor
+ y: not checked yet</p><p><strong>🥊 7. 𝗖𝗵𝗮𝗿𝗹𝗲𝘀 𝗝
+ 𝗼𝘂𝗿𝗱𝗮𝗶𝗻 🇨🇦 vs. 𝗥𝗼𝗯 𝗙𝗼𝗻𝘁 
+ 🇵🇷</strong><br>• 135lbs/61kg Bantamweight<br>• Jourdain: 18-9-1 
+ | 31yo | Striker<br>• Font: 22-10-0 | 39yo | Striker<br>• Odds history
+ : not checked yet</p><p><strong>🥊 6. 𝗠𝗮𝘆𝗰𝗲𝗲 𝗕𝗮
+ 𝗿𝗯𝗲𝗿 (#7) 🇺🇸 vs. 𝗖𝗮𝗿𝗹𝗶 𝗝𝘂𝗱𝗶
+ 𝗰𝗲 🇺🇸</strong><br>• 125lbs/57kg Women&#39\;s Flyweight<br>
+ • Barber: 15-3-0 | 28yo | Freestyle<br>• Judice: 7-2-0 | 27yo<br>• O
+ dds history: not checked yet</p><p><strong>🥊 5. 𝗥𝘆𝗮𝗻 𝗚
+ 𝗮𝗻𝗱𝗿𝗮 🇧🇷 vs. 𝗕𝗿𝘂𝗻𝗻𝗼 𝗙𝗲𝗿
+ 𝗿𝗲𝗶𝗿𝗮 🇧🇷</strong><br>• 185lbs/84kg Middleweight<br>
+ • Gandra: 11-1-0 | 31yo | MMA<br>• Ferreira: 15-5-0 | 34yo | Grappler<
+ br>• Odds history: not checked yet</p><p><strong>🥊 4. 𝗝é𝘀𝘀
+ 𝗶𝗰𝗮 𝗔𝗻𝗱𝗿𝗮𝗱𝗲 (#11) 🇧🇷 vs. 𝗧𝗶𝗻
+ 𝗮 𝗕𝗹𝗮𝗰𝗸 🇧🇷</strong><br>• 115lbs/52kg Women&#39\;
+ s Strawweight<br>• Andrade: 26-15-0 | 35yo | Muay Thai<br>• Black: 17-
+ 4-0 | 30yo | Striker<br>• Odds history: not checked yet</p><p><strong>
+ 🥊 3. 𝗟𝘂𝗶𝘀 𝗛𝗲𝗿𝗻𝗮𝗻𝗱𝗲𝘇 🇺🇸 vs.
+  𝗠𝗶𝗰𝗸𝗲𝘆 𝗚𝗮𝗹𝗹 🇺🇸</strong><br>• 185lbs
+ /84kg Middleweight<br>• Hernandez: 9-0-0 | 30yo | MMA<br>• Gall: 7-8-0
+  | 35yo | Brazilian Jiu-Jitsu<br>• Odds history: not checked yet</p><p><
+ strong>🥊 2. 𝗕𝗶𝗹𝗹𝘆 𝗤𝘂𝗮𝗿𝗮𝗻𝘁𝗶𝗹
+ 𝗹𝗼 🇺🇸 vs. 𝗔𝗱𝗮𝗺 𝗟𝗶𝘃𝗶𝗻𝗴𝘀𝘁
+ 𝗼𝗻 🇺🇸</strong><br>• 155lbs/70kg Lightweight<br>• Quarantil
+ lo: 18-8-0 | 38yo | MMA<br>• Livingston: 1-1-0 | 25yo<br>• Odds histor
+ y: not checked yet</p><p><strong>🥊 1. 𝗠𝗶𝗸𝗲 𝗗𝗮𝘃𝗶
+ 𝘀 🇺🇸 vs. 𝗥𝗶𝗰𝗵𝗶𝗲 𝗠𝗶𝗿𝗮𝗻𝗱𝗮 
+ 🇺🇸</strong><br>• 155lbs/70kg Lightweight<br>• Davis: 12-4-0 | 34
+ yo | MMA<br>• Miranda: 13-2-0 | 32yo | Wrestler<br>• Odds history: not
+  checked yet</p><p>--------------------------------<br>Source: <a href="ht
+ tps://www.ufc.com/event/ufc-337">UFC.com</a><br>Odds source: <a href="http
+ s://www.bestfightodds.com/">BestFightOdds</a> · best available line · ch
+ ecked Monday and Friday<br>Full odds log: <a href="https://staircasewit.gi
+ thub.io/mmacalendar/odds-history.html">view history</a><br>Event status: R
+ escheduled\; previously 20 Feb 2027</p></body></html>
 LOCATION:Kia Center\, Orlando\, United States
 URL:https://www.ufc.com/event/ufc-337
 CATEGORIES:UFC,Main Card
