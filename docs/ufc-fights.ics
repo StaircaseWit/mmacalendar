@@ -1071,11 +1071,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ufc-337-fight-13318@ufc-detailed-calendar
 DTSTAMP:20261215T015552Z
-LAST-MODIFIED:20261218T125334Z
-SEQUENCE:2
-DTSTART:20270221T033000Z
-DTEND:20270221T040000Z
-SUMMARY:🥊 10. Sean Strickland vs. Nassourdine Imavov (estimated)
+LAST-MODIFIED:20261221T153242Z
+SEQUENCE:3
+DTSTART:20270221T033500Z
+DTEND:20270221T040500Z
+SUMMARY:🥊 11. Sean Strickland vs. Nassourdine Imavov (estimated)
 DESCRIPTION:Estimated bout time · UFC · card placement TBD\nThe scheduled
   time may move as earlier fights finish.\n• 185lbs/84kg Middleweight · 
  Title Bout\n• Strickland: 31-7-0 | 35yo | MMA | -135 (1.74)\n• Imavov:
@@ -1094,11 +1094,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ufc-337-fight-13319@ufc-detailed-calendar
 DTSTAMP:20261215T015552Z
-LAST-MODIFIED:20261218T125334Z
-SEQUENCE:2
-DTSTART:20270221T030000Z
-DTEND:20270221T033000Z
-SUMMARY:🥊 9. Jorge Masvidal vs. Mike Perry (estimated)
+LAST-MODIFIED:20261221T153242Z
+SEQUENCE:3
+DTSTART:20270221T030500Z
+DTEND:20270221T033500Z
+SUMMARY:🥊 10. Jorge Masvidal vs. Mike Perry (estimated)
 DESCRIPTION:Estimated bout time · UFC · card placement TBD\nThe scheduled
   time may move as earlier fights finish.\n• 170lbs/77kg Welterweight\n
  • Masvidal: 35-17-0 | 42yo | Boxer | +150 (2.50)\n• Perry: 14-8-0 | 35
@@ -1117,11 +1117,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ufc-337-fight-13326@ufc-detailed-calendar
 DTSTAMP:20261218T125334Z
-LAST-MODIFIED:20261218T125334Z
-SEQUENCE:0
-DTSTART:20270221T023000Z
-DTEND:20270221T030000Z
-SUMMARY:🥊 8. Caio Borralho vs. Gregory Rodrigues (estimated)
+LAST-MODIFIED:20261221T153242Z
+SEQUENCE:1
+DTSTART:20270221T024000Z
+DTEND:20270221T031000Z
+SUMMARY:🥊 9. Caio Borralho vs. Gregory Rodrigues (estimated)
 DESCRIPTION:Estimated bout time · UFC · card placement TBD\nThe scheduled
   time may move as earlier fights finish.\n• 185lbs/84kg Middleweight\n
  • Borralho: 19-2-0 | 34yo | MMA\n• Rodrigues: 20-6-0 | 35yo | Grappler
@@ -1136,12 +1136,32 @@ RELATED-TO:ufc-337-main-card@ufc-detailed-calendar
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
+UID:ufc-337-fight-13327@ufc-detailed-calendar
+DTSTAMP:20261221T153242Z
+LAST-MODIFIED:20261221T153242Z
+SEQUENCE:0
+DTSTART:20270221T021000Z
+DTEND:20270221T024000Z
+SUMMARY:🥊 8. Anthony Wint vs. Allen Frye Jr. (estimated)
+DESCRIPTION:Estimated bout time · UFC · card placement TBD\nThe scheduled
+  time may move as earlier fights finish.\n• 265lbs/120kg Heavyweight\n
+ • Wint: 9-0-0 | 31yo\n• Frye Jr.: 7-1-0 | 28yo\n• Odds history: not 
+ checked yet\nEvent: UFC 337: Strickland vs Imavov 2\nSource: https://www.u
+ fc.com/event/ufc-337\nMain calendar: https://staircasewit.github.io/mmacal
+ endar/ufc.ics\nEvent status: Rescheduled\; previously 20 Feb 2027
+LOCATION:Kia Center\, Orlando\, United States
+URL:https://www.ufc.com/event/ufc-337
+CATEGORIES:UFC,Estimated Fight,Main Card
+RELATED-TO:ufc-337-main-card@ufc-detailed-calendar
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
 UID:ufc-337-fight-13320@ufc-detailed-calendar
 DTSTAMP:20261218T125334Z
-LAST-MODIFIED:20261218T125334Z
-SEQUENCE:0
-DTSTART:20270221T020000Z
-DTEND:20270221T023000Z
+LAST-MODIFIED:20261221T153242Z
+SEQUENCE:1
+DTSTART:20270221T014500Z
+DTEND:20270221T021500Z
 SUMMARY:🥊 7. Charles Jourdain vs. Rob Font (estimated)
 DESCRIPTION:Estimated bout time · UFC · card placement TBD\nThe scheduled
   time may move as earlier fights finish.\n• 135lbs/61kg Bantamweight\n
@@ -1159,10 +1179,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ufc-337-fight-13328@ufc-detailed-calendar
 DTSTAMP:20261218T125334Z
-LAST-MODIFIED:20261218T125334Z
-SEQUENCE:0
-DTSTART:20270221T013000Z
-DTEND:20270221T020000Z
+LAST-MODIFIED:20261221T153242Z
+SEQUENCE:1
+DTSTART:20270221T011500Z
+DTEND:20270221T014500Z
 SUMMARY:🥊 6. Maycee Barber vs. Carli Judice (estimated)
 DESCRIPTION:Estimated bout time · UFC · card placement TBD\nThe scheduled
   time may move as earlier fights finish.\n• 125lbs/57kg Women's Flyweigh
@@ -1180,10 +1200,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ufc-337-fight-13329@ufc-detailed-calendar
 DTSTAMP:20261218T125334Z
-LAST-MODIFIED:20261218T125334Z
-SEQUENCE:0
-DTSTART:20270221T010000Z
-DTEND:20270221T013000Z
+LAST-MODIFIED:20261221T153242Z
+SEQUENCE:1
+DTSTART:20270221T005000Z
+DTEND:20270221T012000Z
 SUMMARY:🥊 5. Ryan Gandra vs. Brunno Ferreira (estimated)
 DESCRIPTION:Estimated bout time · UFC · card placement TBD\nThe scheduled
   time may move as earlier fights finish.\n• 185lbs/84kg Middleweight\n
@@ -1201,10 +1221,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ufc-337-fight-13330@ufc-detailed-calendar
 DTSTAMP:20261218T125334Z
-LAST-MODIFIED:20261218T125334Z
-SEQUENCE:0
-DTSTART:20270221T003000Z
-DTEND:20270221T010000Z
+LAST-MODIFIED:20261221T153242Z
+SEQUENCE:1
+DTSTART:20270221T002000Z
+DTEND:20270221T005000Z
 SUMMARY:🥊 4. Jéssica Andrade vs. Tina Black (estimated)
 DESCRIPTION:Estimated bout time · UFC · card placement TBD\nThe scheduled
   time may move as earlier fights finish.\n• 115lbs/52kg Women's Strawwei
@@ -1222,10 +1242,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ufc-337-fight-13331@ufc-detailed-calendar
 DTSTAMP:20261218T125334Z
-LAST-MODIFIED:20261218T125334Z
-SEQUENCE:0
-DTSTART:20270221T000000Z
-DTEND:20270221T003000Z
+LAST-MODIFIED:20261221T153242Z
+SEQUENCE:1
+DTSTART:20270220T235500Z
+DTEND:20270221T002500Z
 SUMMARY:🥊 3. Luis Hernandez vs. Mickey Gall (estimated)
 DESCRIPTION:Estimated bout time · UFC · card placement TBD\nThe scheduled
   time may move as earlier fights finish.\n• 185lbs/84kg Middleweight\n
@@ -1243,10 +1263,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ufc-337-fight-13332@ufc-detailed-calendar
 DTSTAMP:20261218T125334Z
-LAST-MODIFIED:20261218T125334Z
-SEQUENCE:0
-DTSTART:20270220T233000Z
-DTEND:20270221T000000Z
+LAST-MODIFIED:20261221T153242Z
+SEQUENCE:1
+DTSTART:20270220T232500Z
+DTEND:20270220T235500Z
 SUMMARY:🥊 2. Billy Quarantillo vs. Adam Livingston (estimated)
 DESCRIPTION:Estimated bout time · UFC · card placement TBD\nThe scheduled
   time may move as earlier fights finish.\n• 155lbs/70kg Lightweight\n•

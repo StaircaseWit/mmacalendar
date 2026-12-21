@@ -3075,31 +3075,7 @@
     "timeIsTentative": true,
     "bouts": [
       {
-        "order": 19,
-        "section": "Main Card",
-        "red": {
-          "name": "Razhabali Shaidulloev",
-          "profileUrl": "https://jp.rizinff.com/_tags/%E3%83%A9%E3%82%B8%E3%83%A3%E3%83%96%E3%82%A2%E3%83%AA%E3%83%BB%E3%82%B7%E3%82%A7%E3%82%A4%E3%83%89%E3%82%A5%E3%83%A9%E3%82%A8%E3%83%95",
-          "style": "All-rounder",
-          "countryCode": "KG",
-          "birthDate": "2000-10-11",
-          "record": "8-0-0",
-          "odds": null
-        },
-        "blue": {
-          "name": "Kyoma Akimoto",
-          "profileUrl": "https://jp.rizinff.com/_tags/%E7%A7%8B%E5%85%83%E5%BC%B7%E7%9C%9F",
-          "style": "All-rounder",
-          "countryCode": "JP",
-          "birthDate": "2006-03-08",
-          "record": "8-1-0",
-          "odds": null
-        },
-        "details": "66kg Featherweight · RIZIN MMA · 3 × 5 min rounds · Title bout",
-        "oddsHistory": []
-      },
-      {
-        "order": 18,
+        "order": 15,
         "section": "Main Card",
         "red": {
           "name": "Luiz Gustavo",
@@ -3123,31 +3099,31 @@
         "oddsHistory": []
       },
       {
-        "order": 17,
+        "order": 14,
         "section": "Main Card",
         "red": {
-          "name": "Shinya Aoki",
-          "profileUrl": "https://jp.rizinff.com/_tags/%E9%9D%92%E6%9C%A8%E7%9C%9F%E4%B9%9F",
-          "style": "Grappler",
-          "countryCode": "JP",
-          "birthDate": "1983-05-09",
-          "record": "1-1-0",
+          "name": "Razhabali Shaidulloev",
+          "profileUrl": "https://jp.rizinff.com/_tags/%E3%83%A9%E3%82%B8%E3%83%A3%E3%83%96%E3%82%A2%E3%83%AA%E3%83%BB%E3%82%B7%E3%82%A7%E3%82%A4%E3%83%89%E3%82%A5%E3%83%A9%E3%82%A8%E3%83%95",
+          "style": "All-rounder",
+          "countryCode": "KG",
+          "birthDate": "2000-10-11",
+          "record": "8-0-0",
           "odds": null
         },
         "blue": {
-          "name": "Taisei Sakuraba",
-          "profileUrl": "https://jp.rizinff.com/_tags/%E6%A1%9C%E5%BA%AD%E5%A4%A7%E4%B8%96",
+          "name": "Kyoma Akimoto",
+          "profileUrl": "https://jp.rizinff.com/_tags/%E7%A7%8B%E5%85%83%E5%BC%B7%E7%9C%9F",
           "style": "All-rounder",
           "countryCode": "JP",
-          "birthDate": "1998-11-12",
-          "record": "2-2-0",
+          "birthDate": "2006-03-08",
+          "record": "8-1-0",
           "odds": null
         },
-        "details": "71kg Lightweight · RIZIN MMA · 3 × 5 min rounds",
+        "details": "66kg Featherweight · RIZIN MMA · 3 × 5 min rounds · Title bout",
         "oddsHistory": []
       },
       {
-        "order": 16,
+        "order": 13,
         "section": "Main Card",
         "red": {
           "name": "Danny Sabatello",
@@ -3171,7 +3147,7 @@
         "oddsHistory": []
       },
       {
-        "order": 15,
+        "order": 12,
         "section": "Main Card",
         "red": {
           "name": "Chihiro Suzuki",
@@ -3195,31 +3171,31 @@
         "oddsHistory": []
       },
       {
-        "order": 14,
+        "order": 11,
         "section": "Main Card",
         "red": {
-          "name": "Saori Oshima",
-          "profileUrl": "https://jp.rizinff.com/_tags/%E5%A4%A7%E5%B3%B6%E6%B2%99%E7%B7%92%E9%87%8C",
+          "name": "Shinya Aoki",
+          "profileUrl": "https://jp.rizinff.com/_tags/%E9%9D%92%E6%9C%A8%E7%9C%9F%E4%B9%9F",
           "style": "Grappler",
           "countryCode": "JP",
-          "birthDate": "1994-11-14",
-          "record": "6-1-0",
+          "birthDate": "1983-05-09",
+          "record": "1-1-0",
           "odds": null
         },
         "blue": {
-          "name": "Natasha Kuziutina",
-          "profileUrl": "https://jp.rizinff.com/_tags/%E3%83%8A%E3%82%BF%E3%83%BC%E3%82%B7%E3%83%A3%E3%83%BB%E3%82%AF%E3%82%B8%E3%83%A5%E3%83%86%E3%82%A3%E3%83%8A",
+          "name": "Taisei Sakuraba",
+          "profileUrl": "https://jp.rizinff.com/_tags/%E6%A1%9C%E5%BA%AD%E5%A4%A7%E4%B8%96",
           "style": "All-rounder",
-          "countryCode": "RU",
-          "birthDate": "1989-05-08",
-          "record": "2-0-0",
+          "countryCode": "JP",
+          "birthDate": "1998-11-12",
+          "record": "2-2-0",
           "odds": null
         },
-        "details": "49kg Women's Super Atomweight · RIZIN MMA · 3 × 5 min rounds · Title bout",
+        "details": "71kg Lightweight · RIZIN MMA · 3 × 5 min rounds",
         "oddsHistory": []
       },
       {
-        "order": 13,
+        "order": 10,
         "section": "Main Card",
         "red": {
           "name": "Tsuyoshi Sudario",
@@ -3243,31 +3219,31 @@
         "oddsHistory": []
       },
       {
-        "order": 12,
+        "order": 9,
         "section": "Main Card",
         "red": {
-          "name": "Vugar Karamov",
-          "profileUrl": "https://jp.rizinff.com/_tags/%E3%83%B4%E3%82%AC%E3%83%BC%E3%83%AB%E3%83%BB%E3%82%B1%E3%83%A9%E3%83%A2%E3%83%95",
-          "style": "All-rounder",
-          "countryCode": "AZ",
-          "birthDate": "1992-02-20",
-          "record": "8-4-0",
+          "name": "Saori Oshima",
+          "profileUrl": "https://jp.rizinff.com/_tags/%E5%A4%A7%E5%B3%B6%E6%B2%99%E7%B7%92%E9%87%8C",
+          "style": "Grappler",
+          "countryCode": "JP",
+          "birthDate": "1994-11-14",
+          "record": "6-1-0",
           "odds": null
         },
         "blue": {
-          "name": "Shunki Mitsui",
-          "profileUrl": "https://jp.rizinff.com/_tags/%E4%B8%89%E4%BA%95%E4%BF%8A%E5%B8%8C",
+          "name": "Natasha Kuziutina",
+          "profileUrl": "https://jp.rizinff.com/_tags/%E3%83%8A%E3%82%BF%E3%83%BC%E3%82%B7%E3%83%A3%E3%83%BB%E3%82%AF%E3%82%B8%E3%83%A5%E3%83%86%E3%82%A3%E3%83%8A",
           "style": "All-rounder",
-          "countryCode": "JP",
-          "birthDate": "2004-08-26",
-          "record": null,
+          "countryCode": "RU",
+          "birthDate": "1989-05-08",
+          "record": "2-0-0",
           "odds": null
         },
-        "details": "66kg Featherweight · RIZIN MMA · 3 × 5 min rounds",
+        "details": "49kg Women's Super Atomweight · RIZIN MMA · 3 × 5 min rounds · Title bout",
         "oddsHistory": []
       },
       {
-        "order": 11,
+        "order": 8,
         "section": "Main Card",
         "red": {
           "name": "Kleber Koike",
@@ -3291,7 +3267,31 @@
         "oddsHistory": []
       },
       {
-        "order": 10,
+        "order": 7,
+        "section": "Main Card",
+        "red": {
+          "name": "Vugar Karamov",
+          "profileUrl": "https://jp.rizinff.com/_tags/%E3%83%B4%E3%82%AC%E3%83%BC%E3%83%AB%E3%83%BB%E3%82%B1%E3%83%A9%E3%83%A2%E3%83%95",
+          "style": "All-rounder",
+          "countryCode": "AZ",
+          "birthDate": "1992-02-20",
+          "record": "8-4-0",
+          "odds": null
+        },
+        "blue": {
+          "name": "Shunki Mitsui",
+          "profileUrl": "https://jp.rizinff.com/_tags/%E4%B8%89%E4%BA%95%E4%BF%8A%E5%B8%8C",
+          "style": "All-rounder",
+          "countryCode": "JP",
+          "birthDate": "2004-08-26",
+          "record": null,
+          "odds": null
+        },
+        "details": "66kg Featherweight · RIZIN MMA · 3 × 5 min rounds",
+        "oddsHistory": []
+      },
+      {
+        "order": 6,
         "section": "Main Card",
         "red": {
           "name": "Jose Torres",
@@ -3315,7 +3315,7 @@
         "oddsHistory": []
       },
       {
-        "order": 9,
+        "order": 5,
         "section": "Main Card",
         "red": {
           "name": "Hiroya",
@@ -3339,55 +3339,7 @@
         "oddsHistory": []
       },
       {
-        "order": 8,
-        "section": "Main Card",
-        "red": {
-          "name": "Hinotori",
-          "profileUrl": "https://jp.rizinff.com/_tags/%E7%81%AB%E3%81%AE%E9%B3%A5",
-          "style": "All-rounder",
-          "countryCode": "JP",
-          "birthDate": "1994-03-22",
-          "record": "3-0-0",
-          "odds": null
-        },
-        "blue": {
-          "name": "Tatsuki Shinotsuka",
-          "profileUrl": "https://jp.rizinff.com/_tags/%E7%AF%A0%E5%A1%9A%E8%BE%B0%E6%A8%B9",
-          "style": "All-rounder",
-          "countryCode": "JP",
-          "birthDate": "1998-05-07",
-          "record": "4-1-0",
-          "odds": null
-        },
-        "details": "57kg Flyweight · RIZIN MMA · 3 × 5 min rounds",
-        "oddsHistory": []
-      },
-      {
-        "order": 7,
-        "section": "Main Card",
-        "red": {
-          "name": "Yutaro Muramoto",
-          "profileUrl": "https://jp.rizinff.com/_tags/%E6%9D%91%E5%85%83%E5%8F%8B%E5%A4%AA%E9%83%8E",
-          "style": "All-rounder",
-          "countryCode": "JP",
-          "birthDate": "1994-10-03",
-          "record": "2-4-0",
-          "odds": null
-        },
-        "blue": {
-          "name": "Erson Yamamoto",
-          "profileUrl": "https://jp.rizinff.com/_tags/%E5%B1%B1%E6%9C%AC%E3%82%A2%E3%83%BC%E3%82%BB%E3%83%B3",
-          "style": "Grappler",
-          "countryCode": "JP",
-          "birthDate": "1996-09-08",
-          "record": "6-8-0",
-          "odds": null
-        },
-        "details": "57kg Flyweight · RIZIN MMA · 3 × 5 min rounds",
-        "oddsHistory": []
-      },
-      {
-        "order": 6,
+        "order": 4,
         "section": "Main Card",
         "red": {
           "name": "Daichi Tomizawa",
@@ -3411,7 +3363,55 @@
         "oddsHistory": []
       },
       {
-        "order": 5,
+        "order": 3,
+        "section": "Main Card",
+        "red": {
+          "name": "Yutaro Muramoto",
+          "profileUrl": "https://jp.rizinff.com/_tags/%E6%9D%91%E5%85%83%E5%8F%8B%E5%A4%AA%E9%83%8E",
+          "style": "All-rounder",
+          "countryCode": "JP",
+          "birthDate": "1994-10-03",
+          "record": "2-4-0",
+          "odds": null
+        },
+        "blue": {
+          "name": "Erson Yamamoto",
+          "profileUrl": "https://jp.rizinff.com/_tags/%E5%B1%B1%E6%9C%AC%E3%82%A2%E3%83%BC%E3%82%BB%E3%83%B3",
+          "style": "Grappler",
+          "countryCode": "JP",
+          "birthDate": "1996-09-08",
+          "record": "6-8-0",
+          "odds": null
+        },
+        "details": "57kg Flyweight · RIZIN MMA · 3 × 5 min rounds",
+        "oddsHistory": []
+      },
+      {
+        "order": 2,
+        "section": "Main Card",
+        "red": {
+          "name": "Hinotori",
+          "profileUrl": "https://jp.rizinff.com/_tags/%E7%81%AB%E3%81%AE%E9%B3%A5",
+          "style": "All-rounder",
+          "countryCode": "JP",
+          "birthDate": "1994-03-22",
+          "record": "3-0-0",
+          "odds": null
+        },
+        "blue": {
+          "name": "Tatsuki Shinotsuka",
+          "profileUrl": "https://jp.rizinff.com/_tags/%E7%AF%A0%E5%A1%9A%E8%BE%B0%E6%A8%B9",
+          "style": "All-rounder",
+          "countryCode": "JP",
+          "birthDate": "1998-05-07",
+          "record": "4-1-0",
+          "odds": null
+        },
+        "details": "57kg Flyweight · RIZIN MMA · 3 × 5 min rounds",
+        "oddsHistory": []
+      },
+      {
+        "order": 1,
         "section": "Main Card",
         "red": {
           "name": "Genji Umeno",
@@ -3438,20 +3438,20 @@
         "order": 4,
         "section": "Main Card",
         "red": {
-          "name": "Alan“Hiro”Yamaniha",
-          "profileUrl": "https://jp.rizinff.com/_tags/%E3%82%A2%E3%83%A9%E3%83%B3%E2%80%9C%E3%83%92%E3%83%AD%E2%80%9D%E3%83%A4%E3%83%9E%E3%83%8B%E3%83%8F",
-          "style": "All-rounder",
-          "countryCode": "BR",
-          "birthDate": "1986-04-04",
-          "record": "6-2-0",
+          "name": "Christian Akira Matsuo",
+          "profileUrl": "https://jp.rizinff.com/_tags/%E6%9D%BE%E5%B0%BE%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%81%E3%83%A3%E3%83%B3%E3%82%A2%E3%82%AD%E3%83%A9",
+          "style": "Grappler",
+          "countryCode": "JP",
+          "birthDate": "2008-09-19",
+          "record": null,
           "odds": null
         },
         "blue": {
-          "name": "Arihito Yamamoto",
-          "profileUrl": "https://jp.rizinff.com/_tags/%E5%B1%B1%E6%9C%AC%E6%9C%89%E4%BA%BA",
-          "style": null,
+          "name": "Sora Kaneko",
+          "profileUrl": "https://jp.rizinff.com/_tags/%E9%87%91%E5%AD%90%E8%92%BC%E7%A9%BA",
+          "style": "All-rounder",
           "countryCode": "JP",
-          "birthDate": "1993-09-04",
+          "birthDate": "2010-03-26",
           "record": null,
           "odds": null
         },
@@ -3460,30 +3460,6 @@
       },
       {
         "order": 3,
-        "section": "Main Card",
-        "red": {
-          "name": "Soul Hamaguchi",
-          "profileUrl": "https://jp.rizinff.com/_tags/%E6%BF%B1%E5%8F%A3%E5%A5%8F%E7%90%89",
-          "style": "All-rounder",
-          "countryCode": "JP",
-          "birthDate": "2003-03-03",
-          "record": "1-0-0",
-          "odds": null
-        },
-        "blue": {
-          "name": "Daisuke Kobayashi",
-          "profileUrl": "https://jp.rizinff.com/_tags/%E5%B0%8F%E6%9E%97%E5%A4%A7%E4%BB%8B",
-          "style": null,
-          "countryCode": "JP",
-          "birthDate": "1994-04-19",
-          "record": "1-0-0",
-          "odds": null
-        },
-        "details": "57kg Flyweight · RIZIN MMA · 2 × 5 min rounds",
-        "oddsHistory": []
-      },
-      {
-        "order": 2,
         "section": "Main Card",
         "red": {
           "name": "Masashi Inada",
@@ -3507,27 +3483,51 @@
         "oddsHistory": []
       },
       {
-        "order": 1,
+        "order": 2,
         "section": "Main Card",
         "red": {
-          "name": "Christian Akira Matsuo",
-          "profileUrl": "https://jp.rizinff.com/_tags/%E6%9D%BE%E5%B0%BE%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%81%E3%83%A3%E3%83%B3%E3%82%A2%E3%82%AD%E3%83%A9",
-          "style": "Grappler",
-          "countryCode": "JP",
-          "birthDate": "2008-09-19",
-          "record": null,
+          "name": "Alan“Hiro”Yamaniha",
+          "profileUrl": "https://jp.rizinff.com/_tags/%E3%82%A2%E3%83%A9%E3%83%B3%E2%80%9C%E3%83%92%E3%83%AD%E2%80%9D%E3%83%A4%E3%83%9E%E3%83%8B%E3%83%8F",
+          "style": "All-rounder",
+          "countryCode": "BR",
+          "birthDate": "1986-04-04",
+          "record": "6-2-0",
           "odds": null
         },
         "blue": {
-          "name": "Sora Kaneko",
-          "profileUrl": "https://jp.rizinff.com/_tags/%E9%87%91%E5%AD%90%E8%92%BC%E7%A9%BA",
-          "style": "All-rounder",
+          "name": "Arihito Yamamoto",
+          "profileUrl": "https://jp.rizinff.com/_tags/%E5%B1%B1%E6%9C%AC%E6%9C%89%E4%BA%BA",
+          "style": null,
           "countryCode": "JP",
-          "birthDate": "2010-03-26",
+          "birthDate": "1993-09-04",
           "record": null,
           "odds": null
         },
         "details": "61kg Bantamweight · RIZIN MMA · 2 × 5 min rounds",
+        "oddsHistory": []
+      },
+      {
+        "order": 1,
+        "section": "Main Card",
+        "red": {
+          "name": "Soul Hamaguchi",
+          "profileUrl": "https://jp.rizinff.com/_tags/%E6%BF%B1%E5%8F%A3%E5%A5%8F%E7%90%89",
+          "style": "All-rounder",
+          "countryCode": "JP",
+          "birthDate": "2003-03-03",
+          "record": "1-0-0",
+          "odds": null
+        },
+        "blue": {
+          "name": "Daisuke Kobayashi",
+          "profileUrl": "https://jp.rizinff.com/_tags/%E5%B0%8F%E6%9E%97%E5%A4%A7%E4%BB%8B",
+          "style": null,
+          "countryCode": "JP",
+          "birthDate": "1994-04-19",
+          "record": "1-0-0",
+          "odds": null
+        },
+        "details": "57kg Flyweight · RIZIN MMA · 2 × 5 min rounds",
         "oddsHistory": []
       }
     ],
