@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T13:54:54.605Z",
-  "overall": "healthy",
+  "generatedAt": "2026-12-25T13:55:36.218Z",
+  "overall": "degraded",
   "sources": {
     "ufc": {
       "status": "fresh",
-      "checkedAt": "2026-12-23T13:54:54.605Z",
-      "lastSuccessAt": "2026-12-23T13:54:54.605Z",
+      "checkedAt": "2026-12-25T13:55:36.218Z",
+      "lastSuccessAt": "2026-12-25T13:55:36.218Z",
       "eventCount": 26,
       "boutCount": 258,
       "previousEventCount": 26,
@@ -14,17 +14,17 @@
     },
     "one": {
       "status": "fresh",
-      "checkedAt": "2026-12-23T13:54:54.605Z",
-      "lastSuccessAt": "2026-12-23T13:54:54.605Z",
+      "checkedAt": "2026-12-25T13:55:36.218Z",
+      "lastSuccessAt": "2026-12-25T13:55:36.218Z",
       "eventCount": 88,
       "boutCount": 433,
-      "previousEventCount": 52,
-      "previousBoutCount": 420
+      "previousEventCount": 86,
+      "previousBoutCount": 411
     },
     "rizin": {
       "status": "fresh",
-      "checkedAt": "2026-12-23T13:54:54.605Z",
-      "lastSuccessAt": "2026-12-23T13:54:54.605Z",
+      "checkedAt": "2026-12-25T13:55:36.218Z",
+      "lastSuccessAt": "2026-12-25T13:55:36.218Z",
       "eventCount": 6,
       "boutCount": 85,
       "previousEventCount": 7,
@@ -32,19 +32,20 @@
     },
     "pfl": {
       "status": "fresh",
-      "checkedAt": "2026-12-23T13:54:54.605Z",
-      "lastSuccessAt": "2026-12-23T13:54:54.605Z",
-      "eventCount": 14,
-      "boutCount": 150,
-      "previousEventCount": 16,
-      "previousBoutCount": 196
+      "checkedAt": "2026-12-25T13:55:36.218Z",
+      "lastSuccessAt": "2026-12-25T13:55:36.218Z",
+      "eventCount": 13,
+      "boutCount": 141,
+      "previousEventCount": 15,
+      "previousBoutCount": 187
     },
     "bestfightodds": {
-      "status": "skipped",
-      "checkedAt": "2026-12-23T13:54:54.605Z",
+      "status": "cached",
+      "checkedAt": "2026-12-25T13:55:36.218Z",
       "lastSuccessAt": "2026-12-21T15:32:42.119Z",
-      "message": "Twice-weekly refresh is not due yet",
-      "boutCount": 325
+      "message": "BestFightOdds market count fell from 325 to 43",
+      "boutCount": 325,
+      "previousBoutCount": 325
     }
   },
   "feeds": {
