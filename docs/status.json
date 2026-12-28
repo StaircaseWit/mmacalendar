@@ -1,21 +1,21 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T13:55:36.218Z",
+  "generatedAt": "2026-12-28T16:48:15.622Z",
   "overall": "degraded",
   "sources": {
     "ufc": {
       "status": "fresh",
-      "checkedAt": "2026-12-25T13:55:36.218Z",
-      "lastSuccessAt": "2026-12-25T13:55:36.218Z",
-      "eventCount": 26,
-      "boutCount": 258,
-      "previousEventCount": 26,
-      "previousBoutCount": 286
+      "checkedAt": "2026-12-28T16:48:15.622Z",
+      "lastSuccessAt": "2026-12-28T16:48:15.622Z",
+      "eventCount": 24,
+      "boutCount": 243,
+      "previousEventCount": 24,
+      "previousBoutCount": 271
     },
     "one": {
       "status": "fresh",
-      "checkedAt": "2026-12-25T13:55:36.218Z",
-      "lastSuccessAt": "2026-12-25T13:55:36.218Z",
+      "checkedAt": "2026-12-28T16:48:15.622Z",
+      "lastSuccessAt": "2026-12-28T16:48:15.622Z",
       "eventCount": 88,
       "boutCount": 433,
       "previousEventCount": 86,
@@ -23,8 +23,8 @@
     },
     "rizin": {
       "status": "fresh",
-      "checkedAt": "2026-12-25T13:55:36.218Z",
-      "lastSuccessAt": "2026-12-25T13:55:36.218Z",
+      "checkedAt": "2026-12-28T16:48:15.622Z",
+      "lastSuccessAt": "2026-12-28T16:48:15.622Z",
       "eventCount": 6,
       "boutCount": 85,
       "previousEventCount": 7,
@@ -32,8 +32,8 @@
     },
     "pfl": {
       "status": "fresh",
-      "checkedAt": "2026-12-25T13:55:36.218Z",
-      "lastSuccessAt": "2026-12-25T13:55:36.218Z",
+      "checkedAt": "2026-12-28T16:48:15.622Z",
+      "lastSuccessAt": "2026-12-28T16:48:15.622Z",
       "eventCount": 13,
       "boutCount": 141,
       "previousEventCount": 15,
@@ -41,9 +41,9 @@
     },
     "bestfightodds": {
       "status": "cached",
-      "checkedAt": "2026-12-25T13:55:36.218Z",
+      "checkedAt": "2026-12-28T16:48:15.622Z",
       "lastSuccessAt": "2026-12-21T15:32:42.119Z",
-      "message": "BestFightOdds market count fell from 325 to 43",
+      "message": "BestFightOdds market count fell from 325 to 28",
       "boutCount": 325,
       "previousBoutCount": 325
     }
@@ -72,7 +72,7 @@
     "rizin.ics": {
       "status": "valid",
       "eventCount": 10,
-      "bytes": 49845
+      "bytes": 49594
     },
     "pfl.ics": {
       "status": "valid",
