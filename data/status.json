@@ -1,30 +1,30 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T16:48:15.622Z",
+  "generatedAt": "2026-12-30T14:26:23.179Z",
   "overall": "degraded",
   "sources": {
     "ufc": {
       "status": "fresh",
-      "checkedAt": "2026-12-28T16:48:15.622Z",
-      "lastSuccessAt": "2026-12-28T16:48:15.622Z",
+      "checkedAt": "2026-12-30T14:26:23.179Z",
+      "lastSuccessAt": "2026-12-30T14:26:23.179Z",
       "eventCount": 24,
-      "boutCount": 243,
+      "boutCount": 245,
       "previousEventCount": 24,
       "previousBoutCount": 271
     },
     "one": {
       "status": "fresh",
-      "checkedAt": "2026-12-28T16:48:15.622Z",
-      "lastSuccessAt": "2026-12-28T16:48:15.622Z",
+      "checkedAt": "2026-12-30T14:26:23.179Z",
+      "lastSuccessAt": "2026-12-30T14:26:23.179Z",
       "eventCount": 88,
-      "boutCount": 433,
+      "boutCount": 410,
       "previousEventCount": 86,
       "previousBoutCount": 411
     },
     "rizin": {
       "status": "fresh",
-      "checkedAt": "2026-12-28T16:48:15.622Z",
-      "lastSuccessAt": "2026-12-28T16:48:15.622Z",
+      "checkedAt": "2026-12-30T14:26:23.179Z",
+      "lastSuccessAt": "2026-12-30T14:26:23.179Z",
       "eventCount": 6,
       "boutCount": 85,
       "previousEventCount": 7,
@@ -32,8 +32,8 @@
     },
     "pfl": {
       "status": "fresh",
-      "checkedAt": "2026-12-28T16:48:15.622Z",
-      "lastSuccessAt": "2026-12-28T16:48:15.622Z",
+      "checkedAt": "2026-12-30T14:26:23.179Z",
+      "lastSuccessAt": "2026-12-30T14:26:23.179Z",
       "eventCount": 13,
       "boutCount": 141,
       "previousEventCount": 15,
@@ -41,9 +41,9 @@
     },
     "bestfightodds": {
       "status": "cached",
-      "checkedAt": "2026-12-28T16:48:15.622Z",
+      "checkedAt": "2026-12-30T14:26:23.179Z",
       "lastSuccessAt": "2026-12-21T15:32:42.119Z",
-      "message": "BestFightOdds market count fell from 325 to 28",
+      "message": "BestFightOdds market count fell from 325 to 37",
       "boutCount": 325,
       "previousBoutCount": 325
     }
@@ -52,22 +52,22 @@
     "ufc.ics": {
       "status": "valid",
       "eventCount": 84,
-      "bytes": 466346
+      "bytes": 467596
     },
     "ufc-combined.ics": {
       "status": "valid",
       "eventCount": 39,
-      "bytes": 390250
+      "bytes": 391514
     },
     "ufc-fights.ics": {
       "status": "valid",
-      "eventCount": 61,
-      "bytes": 62414
+      "eventCount": 63,
+      "bytes": 64471
     },
     "one.ics": {
       "status": "valid",
-      "eventCount": 106,
-      "bytes": 280136
+      "eventCount": 108,
+      "bytes": 281666
     },
     "rizin.ics": {
       "status": "valid",

@@ -13474,17 +13474,6 @@
     "detailsUrl": "https://www.onefc.com/events/onefightnight50/"
   },
   {
-    "uid": "6ae99e5e3c7b93b092468663",
-    "start": "20270109T020032Z",
-    "end": "20270109T080032Z",
-    "summary": "ONE Fight Night 51",
-    "location": "Lumpinee Stadium, Bangkok",
-    "description": "Join us for an electrifying night of action at https://watch.onefc.com/events/one-fight-night-51\n\nDownload the ONE Super App Now!",
-    "url": "https://watch.onefc.com/events/one-fight-night-51",
-    "status": "CONFIRMED",
-    "bouts": []
-  },
-  {
     "uid": "6aec2b96f2afe807f904b2b0",
     "start": "20270116T083033Z",
     "end": "20270116T143033Z",
@@ -13594,6 +13583,17 @@
     "location": "Lumpinee Stadium, Bangkok",
     "description": "Join us for an electrifying night of action at https://watch.onefc.com/events/one-friday-fights-185\n\nDownload the ONE Super App Now!",
     "url": "https://watch.onefc.com/events/one-friday-fights-185",
+    "status": "CONFIRMED",
+    "bouts": []
+  },
+  {
+    "uid": "6ae99e5e3c7b93b092468663",
+    "start": "20270130T020032Z",
+    "end": "20270130T080032Z",
+    "summary": "ONE Fight Night 51",
+    "location": "Lumpinee Stadium, Bangkok",
+    "description": "Join us for an electrifying night of action at https://watch.onefc.com/events/one-fight-night-51\n\nDownload the ONE Super App Now!",
+    "url": "https://watch.onefc.com/events/one-fight-night-51",
     "status": "CONFIRMED",
     "bouts": []
   },
@@ -14100,6 +14100,28 @@
     "location": "Yokohama Buntai, Yokohama",
     "description": "Join us for an electrifying night of action at https://watch.onefc.com/events/one-samurai-12\n\nDownload the ONE Super App Now!",
     "url": "https://watch.onefc.com/events/one-samurai-12",
+    "status": "CONFIRMED",
+    "bouts": []
+  },
+  {
+    "uid": "6b2b7fd3a82fb31f1a0c540c",
+    "start": "20270625T113053Z",
+    "end": "20270625T133053Z",
+    "summary": "The Inner Circle 64",
+    "location": "Lumpinee Stadium, Bangkok",
+    "description": "Join us for an electrifying night of action at https://watch.onefc.com/events/the-inner-circle-64\n\nDownload the ONE Super App Now!",
+    "url": "https://watch.onefc.com/events/the-inner-circle-64",
+    "status": "CONFIRMED",
+    "bouts": []
+  },
+  {
+    "uid": "6b2b60848e28293a4d056022",
+    "start": "20270625T133002Z",
+    "end": "20270625T163002Z",
+    "summary": "ONE Friday Fights 204",
+    "location": "Lumpinee Stadium, Bangkok",
+    "description": "Join us for an electrifying night of action at https://watch.onefc.com/events/one-friday-fights-204\n\nDownload the ONE Super App Now!",
+    "url": "https://watch.onefc.com/events/one-friday-fights-204",
     "status": "CONFIRMED",
     "bouts": []
   }

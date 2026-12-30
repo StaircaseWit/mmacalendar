@@ -282,11 +282,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ufc-fight-night-january-23-2027-fight-13265@ufc-detailed-calendar
 DTSTAMP:20261116T155309Z
-LAST-MODIFIED:20261218T125334Z
-SEQUENCE:6
+LAST-MODIFIED:20261230T142623Z
+SEQUENCE:7
 DTSTART:20270124T033000Z
 DTEND:20270124T040000Z
-SUMMARY:🥊 12. Sean Brady vs. Gabriel Bonfim (estimated)
+SUMMARY:🥊 13. Sean Brady vs. Gabriel Bonfim (estimated)
 DESCRIPTION:Estimated bout time · UFC · card placement TBD\nThe scheduled
   time may move as earlier fights finish.\n• 170lbs/77kg Welterweight\n
  • Brady: 19-2-0 | 34yo | Jiu-Jitsu | +128 (2.28)\n• Bonfim: 20-1-0 | 2
@@ -306,11 +306,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ufc-fight-night-january-23-2027-fight-13294@ufc-detailed-calendar
 DTSTAMP:20261203T073227Z
-LAST-MODIFIED:20261216T171839Z
-SEQUENCE:1
-DTSTART:20270124T030000Z
-DTEND:20270124T033000Z
-SUMMARY:🥊 11. Pat Sabatini vs. Vinicius Oliveira (estimated)
+LAST-MODIFIED:20261230T142623Z
+SEQUENCE:2
+DTSTART:20270124T030500Z
+DTEND:20270124T033500Z
+SUMMARY:🥊 12. Pat Sabatini vs. Vinicius Oliveira (estimated)
 DESCRIPTION:Estimated bout time · UFC · card placement TBD\nThe scheduled
   time may move as earlier fights finish.\n• 145lbs/66kg Featherweight\n
  • Sabatini: 22-5-0 | 36yo | Brazilian Jiu-Jitsu\n• Oliveira: 24-4-0 | 
@@ -325,12 +325,33 @@ RELATED-TO:ufc-fight-night-january-23-2027-main-card@ufc-detailed-calendar
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
+UID:ufc-fight-night-january-23-2027-fight-13334@ufc-detailed-calendar
+DTSTAMP:20261230T142623Z
+LAST-MODIFIED:20261230T142623Z
+SEQUENCE:0
+DTSTART:20270124T023500Z
+DTEND:20270124T030500Z
+SUMMARY:🥊 11. Curtis Blaydes vs. Tyrell Fortune (estimated)
+DESCRIPTION:Estimated bout time · UFC · card placement TBD\nThe scheduled
+  time may move as earlier fights finish.\n• 265lbs/120kg Heavyweight\n
+ • Blaydes: 20-6-0 | 35yo | MMA\n• Fortune: 18-4-0 | 36yo\n• Odds his
+ tory: not checked yet\nEvent: UFC Fight Night: Brady vs Bonfim\nSource: ht
+ tps://www.ufc.com/event/ufc-fight-night-january-23-2027\nMain calendar: ht
+ tps://staircasewit.github.io/mmacalendar/ufc.ics\nEvent status: Reschedule
+ d\; previously 23 Jan 2027
+LOCATION:Meta APEX\, Las Vegas\, United States
+URL:https://www.ufc.com/event/ufc-fight-night-january-23-2027
+CATEGORIES:UFC,Estimated Fight,Main Card
+RELATED-TO:ufc-fight-night-january-23-2027-main-card@ufc-detailed-calendar
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
 UID:ufc-fight-night-january-23-2027-fight-13295@ufc-detailed-calendar
 DTSTAMP:20261203T073227Z
-LAST-MODIFIED:20261216T171839Z
-SEQUENCE:1
-DTSTART:20270124T023000Z
-DTEND:20270124T030000Z
+LAST-MODIFIED:20261230T142623Z
+SEQUENCE:2
+DTSTART:20270124T021000Z
+DTEND:20270124T024000Z
 SUMMARY:🥊 10. Neil Magny vs. Daniil Donchenko (estimated)
 DESCRIPTION:Estimated bout time · UFC · card placement TBD\nThe scheduled
   time may move as earlier fights finish.\n• 170lbs/77kg Welterweight\n
@@ -348,10 +369,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ufc-fight-night-january-23-2027-fight-13296@ufc-detailed-calendar
 DTSTAMP:20261203T073227Z
-LAST-MODIFIED:20261216T171839Z
-SEQUENCE:1
-DTSTART:20270124T020000Z
-DTEND:20270124T023000Z
+LAST-MODIFIED:20261230T142623Z
+SEQUENCE:2
+DTSTART:20270124T014000Z
+DTEND:20270124T021000Z
 SUMMARY:🥊 9. Azamat Bekoev vs. Eric McConico (estimated)
 DESCRIPTION:Estimated bout time · UFC · card placement TBD\nThe scheduled
   time may move as earlier fights finish.\n• 185lbs/84kg Middleweight\n
@@ -369,10 +390,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ufc-fight-night-january-23-2027-fight-13297@ufc-detailed-calendar
 DTSTAMP:20261203T073227Z
-LAST-MODIFIED:20261216T171839Z
-SEQUENCE:1
-DTSTART:20270124T013000Z
-DTEND:20270124T020000Z
+LAST-MODIFIED:20261230T142623Z
+SEQUENCE:2
+DTSTART:20270124T011500Z
+DTEND:20270124T014500Z
 SUMMARY:🥊 8. Yadier del Valle vs. Ezra Elliot (estimated)
 DESCRIPTION:Estimated bout time · UFC · card placement TBD\nThe scheduled
   time may move as earlier fights finish.\n• 145lbs/66kg Featherweight\n
@@ -390,10 +411,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ufc-fight-night-january-23-2027-fight-13321@ufc-detailed-calendar
 DTSTAMP:20261223T135454Z
-LAST-MODIFIED:20261223T135454Z
-SEQUENCE:0
-DTSTART:20270124T010000Z
-DTEND:20270124T013000Z
+LAST-MODIFIED:20261230T142623Z
+SEQUENCE:1
+DTSTART:20270124T004500Z
+DTEND:20270124T011500Z
 SUMMARY:🥊 7. Damian Piwowarczyk vs. Felipe Franco (estimated)
 DESCRIPTION:Estimated bout time · UFC · card placement TBD\nThe scheduled
   time may move as earlier fights finish.\n• 205lbs/93kg Light Heavyweigh
@@ -411,10 +432,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ufc-fight-night-january-23-2027-fight-13298@ufc-detailed-calendar
 DTSTAMP:20261203T073227Z
-LAST-MODIFIED:20261216T171839Z
-SEQUENCE:1
-DTSTART:20270124T003000Z
-DTEND:20270124T010000Z
+LAST-MODIFIED:20261230T142623Z
+SEQUENCE:2
+DTSTART:20270124T002000Z
+DTEND:20270124T005000Z
 SUMMARY:🥊 6. Trent Miller vs. Nick Klein (estimated)
 DESCRIPTION:Estimated bout time · UFC · card placement TBD\nThe scheduled
   time may move as earlier fights finish.\n• 185lbs/84kg Middleweight\n
@@ -432,10 +453,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ufc-fight-night-january-23-2027-fight-13299@ufc-detailed-calendar
 DTSTAMP:20261203T073227Z
-LAST-MODIFIED:20261216T171839Z
-SEQUENCE:1
-DTSTART:20270124T000000Z
-DTEND:20270124T003000Z
+LAST-MODIFIED:20261230T142623Z
+SEQUENCE:2
+DTSTART:20270123T235000Z
+DTEND:20270124T002000Z
 SUMMARY:🥊 5. Ramon Taveras vs. Roman Puga (estimated)
 DESCRIPTION:Estimated bout time · UFC · card placement TBD\nThe scheduled
   time may move as earlier fights finish.\n• 145lbs/66kg Featherweight\n
@@ -453,10 +474,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ufc-fight-night-january-23-2027-fight-13300@ufc-detailed-calendar
 DTSTAMP:20261203T073227Z
-LAST-MODIFIED:20261216T171839Z
-SEQUENCE:1
-DTSTART:20270123T233000Z
-DTEND:20270124T000000Z
+LAST-MODIFIED:20261230T142623Z
+SEQUENCE:2
+DTSTART:20270123T232500Z
+DTEND:20270123T235500Z
 SUMMARY:🥊 4. Jamall Emmers vs. Ramiro Jimenez (estimated)
 DESCRIPTION:Estimated bout time · UFC · card placement TBD\nThe scheduled
   time may move as earlier fights finish.\n• 145lbs/66kg Featherweight\n
@@ -474,10 +495,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ufc-fight-night-january-23-2027-fight-13301@ufc-detailed-calendar
 DTSTAMP:20261203T073227Z
-LAST-MODIFIED:20261216T171839Z
-SEQUENCE:1
-DTSTART:20270123T230000Z
-DTEND:20270123T233000Z
+LAST-MODIFIED:20261230T142623Z
+SEQUENCE:2
+DTSTART:20270123T225500Z
+DTEND:20270123T232500Z
 SUMMARY:🥊 3. Anna Melisano vs. Marina Spasić (estimated)
 DESCRIPTION:Estimated bout time · UFC · card placement TBD\nThe scheduled
   time may move as earlier fights finish.\n• 115lbs/52kg Women's Strawwei
@@ -1299,6 +1320,28 @@ LOCATION:Kia Center\, Orlando\, United States
 URL:https://www.ufc.com/event/ufc-337
 CATEGORIES:UFC,Estimated Fight,Main Card
 RELATED-TO:ufc-337-main-card@ufc-detailed-calendar
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:ufc-fight-night-february-27-2027-fight-esteban-ribovics-rafael-fiziev@u
+ fc-detailed-calendar
+DTSTAMP:20261230T142623Z
+LAST-MODIFIED:20261230T142623Z
+SEQUENCE:0
+DTSTART:20270227T220000Z
+DTEND:20270227T223000Z
+SUMMARY:🥊 1. Rafael Fiziev vs. Esteban Ribovics (estimated)
+DESCRIPTION:Estimated bout time · UFC · card placement TBD\nThe scheduled
+  time may move as earlier fights finish.\n• 155lbs/70kg Lightweight\n•
+  Fiziev: 14-5-0 | 33yo | Muay Thai\n• Ribovics: 17-3-0 | 30yo | Striker\
+ n• Odds history: not checked yet\nEvent: UFC Fight Night: Fiziev vs Ribo
+ vics\nSource: https://www.ufc.com/event/ufc-fight-night-february-27-2027\n
+ Main calendar: https://staircasewit.github.io/mmacalendar/ufc.ics\nEvent s
+ tatus: Scheduled
+LOCATION:Meta APEX\, Las Vegas\, United States
+URL:https://www.ufc.com/event/ufc-fight-night-february-27-2027
+CATEGORIES:UFC,Estimated Fight,Main Card
+RELATED-TO:ufc-fight-night-february-27-2027-main-card@ufc-detailed-calendar
 STATUS:TENTATIVE
 END:VEVENT
 END:VCALENDAR

@@ -3626,25 +3626,6 @@ CATEGORIES:ONE Championship
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:6ae99e5e3c7b93b092468663@mma-calendar-one
-DTSTAMP:20261104T143757Z
-LAST-MODIFIED:20261104T143757Z
-SEQUENCE:0
-DTSTART:20270109T020032Z
-DTEND:20270109T080032Z
-SUMMARY:ONE Fight Night 51
-DESCRIPTION:ONE Championship · Complete Event · card details to be announ
- ced\n📍 Lumpinee Stadium\, Bangkok\nTimes display automatically in your 
- calendar time zone.\n\n--------------------------------\n𝗕𝗢𝗨𝗧
- 𝗦\n--------------------------------\n\nNo bouts announced yet.\n\n-----
- ---------------------------\nSource: https://watch.onefc.com/events/one-fi
- ght-night-51
-LOCATION:Lumpinee Stadium\, Bangkok
-URL:https://watch.onefc.com/events/one-fight-night-51
-CATEGORIES:ONE Championship
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:6aec2b96f2afe807f904b2b0@mma-calendar-one
 DTSTAMP:20261203T073227Z
 LAST-MODIFIED:20261223T135454Z
@@ -3730,6 +3711,25 @@ DESCRIPTION:ONE Championship · Complete Event · card details to be announ
  iday-fights-185
 LOCATION:Lumpinee Stadium\, Bangkok
 URL:https://watch.onefc.com/events/one-friday-fights-185
+CATEGORIES:ONE Championship
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:6ae99e5e3c7b93b092468663@mma-calendar-one
+DTSTAMP:20261104T143757Z
+LAST-MODIFIED:20261230T142623Z
+SEQUENCE:1
+DTSTART:20270130T020032Z
+DTEND:20270130T080032Z
+SUMMARY:ONE Fight Night 51
+DESCRIPTION:ONE Championship · Complete Event · card details to be announ
+ ced\n📍 Lumpinee Stadium\, Bangkok\nTimes display automatically in your 
+ calendar time zone.\n\n--------------------------------\n𝗕𝗢𝗨𝗧
+ 𝗦\n--------------------------------\n\nNo bouts announced yet.\n\n-----
+ ---------------------------\nSource: https://watch.onefc.com/events/one-fi
+ ght-night-51
+LOCATION:Lumpinee Stadium\, Bangkok
+URL:https://watch.onefc.com/events/one-fight-night-51
 CATEGORIES:ONE Championship
 STATUS:CONFIRMED
 END:VEVENT
@@ -4602,6 +4602,44 @@ DESCRIPTION:ONE Championship · Complete Event · card details to be announ
  murai-12
 LOCATION:Yokohama Buntai\, Yokohama
 URL:https://watch.onefc.com/events/one-samurai-12
+CATEGORIES:ONE Championship
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2b7fd3a82fb31f1a0c540c@mma-calendar-one
+DTSTAMP:20261230T142623Z
+LAST-MODIFIED:20261230T142623Z
+SEQUENCE:0
+DTSTART:20270625T113053Z
+DTEND:20270625T133053Z
+SUMMARY:The Inner Circle 64
+DESCRIPTION:ONE Championship · Complete Event · card details to be announ
+ ced\n📍 Lumpinee Stadium\, Bangkok\nTimes display automatically in your 
+ calendar time zone.\n\n--------------------------------\n𝗕𝗢𝗨𝗧
+ 𝗦\n--------------------------------\n\nNo bouts announced yet.\n\n-----
+ ---------------------------\nSource: https://watch.onefc.com/events/the-in
+ ner-circle-64
+LOCATION:Lumpinee Stadium\, Bangkok
+URL:https://watch.onefc.com/events/the-inner-circle-64
+CATEGORIES:ONE Championship
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2b60848e28293a4d056022@mma-calendar-one
+DTSTAMP:20261230T142623Z
+LAST-MODIFIED:20261230T142623Z
+SEQUENCE:0
+DTSTART:20270625T133002Z
+DTEND:20270625T163002Z
+SUMMARY:ONE Friday Fights 204
+DESCRIPTION:ONE Championship · Complete Event · card details to be announ
+ ced\n📍 Lumpinee Stadium\, Bangkok\nTimes display automatically in your 
+ calendar time zone.\n\n--------------------------------\n𝗕𝗢𝗨𝗧
+ 𝗦\n--------------------------------\n\nNo bouts announced yet.\n\n-----
+ ---------------------------\nSource: https://watch.onefc.com/events/one-fr
+ iday-fights-204
+LOCATION:Lumpinee Stadium\, Bangkok
+URL:https://watch.onefc.com/events/one-friday-fights-204
 CATEGORIES:ONE Championship
 STATUS:CONFIRMED
 END:VEVENT
