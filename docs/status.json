@@ -1,49 +1,50 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T14:26:23.179Z",
+  "generatedAt": "2027-01-01T15:01:34.980Z",
   "overall": "degraded",
   "sources": {
     "ufc": {
       "status": "fresh",
-      "checkedAt": "2026-12-30T14:26:23.179Z",
-      "lastSuccessAt": "2026-12-30T14:26:23.179Z",
+      "checkedAt": "2027-01-01T15:01:34.980Z",
+      "lastSuccessAt": "2027-01-01T15:01:34.980Z",
       "eventCount": 24,
       "boutCount": 245,
       "previousEventCount": 24,
-      "previousBoutCount": 271
+      "previousBoutCount": 273
     },
     "one": {
       "status": "fresh",
-      "checkedAt": "2026-12-30T14:26:23.179Z",
-      "lastSuccessAt": "2026-12-30T14:26:23.179Z",
+      "checkedAt": "2027-01-01T15:01:34.980Z",
+      "lastSuccessAt": "2027-01-01T15:01:34.980Z",
       "eventCount": 88,
       "boutCount": 410,
-      "previousEventCount": 86,
+      "previousEventCount": 88,
       "previousBoutCount": 411
     },
     "rizin": {
       "status": "fresh",
-      "checkedAt": "2026-12-30T14:26:23.179Z",
-      "lastSuccessAt": "2026-12-30T14:26:23.179Z",
-      "eventCount": 6,
-      "boutCount": 85,
+      "checkedAt": "2027-01-01T15:01:34.980Z",
+      "lastSuccessAt": "2027-01-01T15:01:34.980Z",
+      "eventCount": 7,
+      "boutCount": 89,
       "previousEventCount": 7,
       "previousBoutCount": 88
     },
     "pfl": {
-      "status": "fresh",
-      "checkedAt": "2026-12-30T14:26:23.179Z",
+      "status": "cached",
+      "checkedAt": "2027-01-01T15:01:34.980Z",
       "lastSuccessAt": "2026-12-30T14:26:23.179Z",
-      "eventCount": 13,
-      "boutCount": 141,
-      "previousEventCount": 15,
-      "previousBoutCount": 187
+      "message": "pfl event 2026-chicago2 lost all 13 active bouts",
+      "eventCount": 25,
+      "boutCount": 303,
+      "previousEventCount": 13,
+      "previousBoutCount": 141
     },
     "bestfightodds": {
       "status": "cached",
-      "checkedAt": "2026-12-30T14:26:23.179Z",
+      "checkedAt": "2027-01-01T15:01:34.980Z",
       "lastSuccessAt": "2026-12-21T15:32:42.119Z",
-      "message": "BestFightOdds market count fell from 325 to 37",
+      "message": "BestFightOdds market count fell from 325 to 36",
       "boutCount": 325,
       "previousBoutCount": 325
     }
@@ -71,8 +72,8 @@
     },
     "rizin.ics": {
       "status": "valid",
-      "eventCount": 10,
-      "bytes": 49594
+      "eventCount": 11,
+      "bytes": 51602
     },
     "pfl.ics": {
       "status": "valid",

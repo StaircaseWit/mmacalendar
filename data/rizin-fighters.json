@@ -52,7 +52,7 @@
       "birthDate": "1995-12-28",
       "record": "8-10-0",
       "style": "All-rounder",
-      "checkedAt": "2026-09-13T12:47:10.519Z"
+      "checkedAt": "2027-01-01T15:01:34.980Z"
     },
     "https://jp.rizinff.com/_tags/%E3%82%A2%E3%83%90%E3%82%A4%E3%82%B8%E3%83%A3%E3%83%BB%E3%82%AB%E3%83%AC%E3%82%AA%E3%83%BB%E3%83%A1%E3%83%98%E3%82%A6%E3%83%A9": {
       "name": "Abijah Kaleo Meheula",
@@ -295,7 +295,7 @@
       "birthDate": "1995-03-27",
       "record": "4-1-0",
       "style": "All-rounder",
-      "checkedAt": "2026-09-13T12:47:10.519Z"
+      "checkedAt": "2027-01-01T15:01:34.980Z"
     },
     "https://jp.rizinff.com/_tags/%E5%B9%B3%E6%9C%AC%E8%93%AE": {
       "name": "Ren Hiramoto",
@@ -563,9 +563,9 @@
       "origin": "カナダ オンタリオ州",
       "countryCode": "CA",
       "birthDate": "1999-01-06",
-      "record": "4-1-0",
+      "record": "5-1-0",
       "style": "All-rounder",
-      "checkedAt": "2026-10-14T11:58:30.931Z"
+      "checkedAt": "2027-01-01T15:01:34.980Z"
     },
     "https://jp.rizinff.com/_tags/%E6%89%87%E4%B9%85%E4%BF%9D%E5%8D%9A%E6%AD%A3": {
       "name": "Hiromasa Ougikubo",
@@ -761,9 +761,9 @@
       "origin": "カザフスタン",
       "countryCode": "KZ",
       "birthDate": "1993-12-07",
-      "record": "5-1-0",
+      "record": "5-2-0",
       "style": "All-rounder",
-      "checkedAt": "2026-09-13T12:47:10.519Z"
+      "checkedAt": "2027-01-01T15:01:34.980Z"
     },
     "https://jp.rizinff.com/_tags/%E9%B9%BF%E5%BF%97%E6%9D%91%E4%BB%81%E4%B9%8B%E4%BB%8B": {
       "name": "Jinnosuke Kashimura",
@@ -1051,7 +1051,7 @@
       "birthDate": "1997-04-19",
       "record": "11-3-0",
       "style": "All-rounder",
-      "checkedAt": "2026-09-13T12:47:10.519Z"
+      "checkedAt": "2027-01-01T15:01:34.980Z"
     },
     "https://jp.rizinff.com/_tags/%E3%82%A2%E3%83%AA%E3%83%99%E3%82%AF%E3%83%BB%E3%82%AC%E3%82%B8%E3%83%A3%E3%83%9E%E3%83%88%E3%83%95": {
       "name": "Alibek Gadzhammatov",
@@ -1103,9 +1103,9 @@
       "origin": "日本 愛媛県",
       "countryCode": "JP",
       "birthDate": "1997-10-11",
-      "record": "2-0-0",
+      "record": "2-1-0",
       "style": "All-rounder",
-      "checkedAt": "2026-09-13T12:47:10.519Z"
+      "checkedAt": "2027-01-01T15:01:34.980Z"
     },
     "https://jp.rizinff.com/_tags/%E3%83%9B%E3%83%99%E3%83%AB%E3%83%88%E3%83%BB%E3%82%B5%E3%83%88%E3%82%B7%E3%83%BB%E3%82%BD%E3%82%A6%E3%82%B6": {
       "name": "Roberto Satoshi Souza",
@@ -1355,9 +1355,9 @@
       "origin": "日本 東京都",
       "countryCode": "JP",
       "birthDate": "2001-06-03",
-      "record": null,
+      "record": "1-0-0",
       "style": "All-rounder",
-      "checkedAt": "2026-10-19T13:24:27.664Z"
+      "checkedAt": "2027-01-01T15:01:34.980Z"
     },
     "https://jp.rizinff.com/_tags/%E7%9B%B8%E6%9C%AC%E5%AE%97%E8%BC%9D": {
       "name": "Kazuki Aimoto",
@@ -1665,6 +1665,15 @@
       "record": null,
       "style": "Striker",
       "checkedAt": "2026-12-16T17:18:39.230Z"
+    },
+    "https://jp.rizinff.com/_tags/%E6%9C%A8%E6%9D%91%E6%9F%8A%E4%B9%9F": {
+      "name": "Shuya Kimura",
+      "origin": "日本 徳島県",
+      "countryCode": "JP",
+      "birthDate": "2000-06-10",
+      "record": "1-3-0",
+      "style": "All-rounder",
+      "checkedAt": "2027-01-01T15:01:34.980Z"
     }
   }
 }
